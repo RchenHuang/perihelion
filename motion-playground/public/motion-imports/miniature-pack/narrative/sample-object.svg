@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+ <rect width="600" height="360" fill="#d8cec0"/><path d="M0 268H600V360H0Z" fill="#c5b9a7"/>
+ <ellipse cx="310" cy="275" rx="145" ry="24" fill="#776d60" opacity=".18"/>
+ <g transform="translate(300 166)" fill="#b59a58" stroke="#91743d" stroke-width="5"><path d="M-18-108H18L24-83 46-74 68-88 93-63 80-41 89-18 114-12V24L89 30 80 52 93 74 68 99 46 86 24 95 18 120H-18L-24 95-46 86-68 99-93 74-80 52-89 30-114 24V-12L-89-18-80-41-93-63-68-88-46-74-24-83Z"/><circle cy="6" r="54" fill="#d8cec0"/><circle cy="6" r="22" fill="#17212c"/></g>
+ <text x="28" y="333" fill="#766e63" font-family="monospace" font-size="13" letter-spacing="3">DEMO / REPLACE YOUR IMAGE</text>
+</svg>

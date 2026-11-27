@@ -1,0 +1,18 @@
+.market-reaction { font-family: var(--mr-font, 'Microsoft YaHei', sans-serif); }
+.market-reaction .mr-header { translate: 0 var(--header-enter-y, 0px); }
+.market-reaction .mr-header-panel { width: 466px; height: 64px; rx: 32px; stroke-width: 1.8; }
+.market-reaction .mr-header-dot { fill: var(--mr-title); filter: drop-shadow(0 0 4px var(--mr-title)); }
+.market-reaction .mr-title { fill: var(--mr-title); font-size: calc(18px * var(--mr-font-scale)); letter-spacing: 2px; font-weight: 800; }
+.market-reaction .mr-subtitle { fill: var(--mr-text); font-size: calc(22px * var(--mr-font-scale)); font-weight: 600; letter-spacing: 1px; }
+.market-reaction .mr-headline { scale: var(--headline-scale); transform-origin: 0px 110px; }
+.market-reaction .mr-headline-value { fill: var(--mr-positive); font-size: calc(74px * var(--mr-font-scale)); font-weight: 900; paint-order: stroke fill; stroke: #473517; stroke-opacity: 0.45; stroke-width: 2px; font-variant-numeric: tabular-nums; }
+.market-reaction .mr-headline-label { fill: var(--mr-text); font-size: calc(25px * var(--mr-font-scale)); font-weight: 700; }
+.market-reaction .mr-row { translate: 0 calc(190px + var(--row-index) * 63px + var(--row-enter-y)); }
+.market-reaction .mr-row-label { fill: var(--mr-text); font-size: calc(25px * var(--mr-font-scale)); font-weight: 700; }
+.market-reaction .mr-row-value { fill: var(--row-color); text-anchor: end; font-size: calc(27px * var(--mr-font-scale)); font-weight: 800; font-variant-numeric: tabular-nums; }
+.market-reaction .mr-track { x: 44px; y: 35px; width: 488px; height: 10px; rx: 5px; fill: #fff8ff; fill-opacity: 0.04; stroke: #e9deeb; stroke-opacity: 0.52; stroke-width: 1.5; }
+.market-reaction .mr-bar { x: 44px; y: 35px; height: 10px; rx: 5px; fill: var(--row-color); filter: drop-shadow(0 0 3px var(--row-color)); }
+.market-reaction .mr-bar-sheen { fill: none; stroke: white; stroke-opacity: 0.45; stroke-width: 2px; stroke-linecap: round; }
+.market-reaction .mr-bar-cap { stroke: #ffffff; stroke-opacity: 0.92; stroke-width: 2px; }
+.market-reaction .mr-bank-icon { fill: none; stroke: #dfdbe5; stroke-width: 2px; stroke-linecap: round; stroke-linejoin: round; }
+.market-reaction .mr-source { fill: #b4a5b7; font-size: calc(17px * var(--mr-font-scale)); font-weight: 500; }

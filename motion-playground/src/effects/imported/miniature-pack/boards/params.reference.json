@@ -1,0 +1,25 @@
+{
+  "source": "录屏2026-10-28 23.18.59.mov",
+  "note": "按48–56秒结构重建，原片美术未烘入；人物为通用示意，时间为画面观察的局部参考时点。",
+  "rail48to56": {
+    "kind": "miniature-paper-rail",
+    "start": 48,
+    "end": 56,
+    "params": {
+      "cards": "0|前一张结构卡|grid|\n0|小世界地图|map|\n5.4|角色多视图|views|",
+      "nodes": "1.4|书山|book|675|610\n1.4|台灯|lamp|875|465\n3.4|咖啡塔|coffee|1095|550\n3.4|大楼|building|1305|500\n4.1|键盘广场|keyboard|1025|740",
+      "viewItems": "6.2|3|侧面||side\n6.7|3|正面||front\n7.2|3|背面||back\n7.55|3|其他角色||group",
+      "viewDuration": 0.3,
+      "showTitles": false
+    }
+  },
+  "mapOnly": {
+    "kind": "miniature-map-board",
+    "start": 0,
+    "end": 6,
+    "params": {
+      "nodes": "1.4|书山|book|675|610\n1.4|台灯|lamp|875|465\n3.4|咖啡塔|coffee|1095|550\n3.4|大楼|building|1305|500\n4.1|键盘广场|keyboard|1025|740",
+      "title": ""
+    }
+  }
+}

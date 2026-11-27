@@ -1,0 +1,11 @@
+import {semanticFeatureStackDef} from './semantic-feature-stack.effect';
+export {semanticFeatureStackDef};
+import {keywordImpactDef} from './keyword-impact.effect';
+export {keywordImpactDef};
+import {focusAgendaDef} from './focus-agenda.effect';
+export {focusAgendaDef};
+import {storageContrastDef} from './storage-contrast.effect';
+export {storageContrastDef};
+import {guidedSetupStepsDef} from './guided-setup-steps.effect';
+export {guidedSetupStepsDef};
+export const insightPackEffects=[semanticFeatureStackDef,keywordImpactDef,focusAgendaDef,storageContrastDef,guidedSetupStepsDef];

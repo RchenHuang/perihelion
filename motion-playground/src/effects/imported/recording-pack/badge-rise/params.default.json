@@ -1,0 +1,18 @@
+{
+  "title": "区域聚焦",
+  "subtitle": "放大细节 · 突出重点",
+  "accent": "#f5a43e",
+  "panelColor": "#171d29",
+  "textColor": "#f4f4ef",
+  "mutedColor": "#a3a9b5",
+  "position": "reference",
+  "offsetX": 0,
+  "offsetY": 0,
+  "scale": 1,
+  "width": 300,
+  "enterAt": 1.36,
+  "enterDuration": 0.34,
+  "rise": 112,
+  "overshoot": 13,
+  "duration": 2
+}

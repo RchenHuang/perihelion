@@ -1,0 +1,22 @@
+{
+  "steps": "准备素材|收集真实依据\n整理要点|确认核心结构\n生成画面|调整表达关系\n预览导出|核对最终结果",
+  "stepAt": "0|0.20|0.55|0.90",
+  "revealDuration": 0.22,
+  "enterDuration": 0.18,
+  "width": 1490,
+  "height": 204,
+  "railY": 800,
+  "radius": 18,
+  "position": "reference",
+  "accent": "#e9a451",
+  "textColor": "#f6f5ef",
+  "panelColor": "#151719",
+  "panelOpacity": 0.5,
+  "trackColor": "#17181a",
+  "stepFontSize": 21,
+  "titleFontSize": 30,
+  "descriptionFontSize": 22,
+  "offsetX": 0,
+  "offsetY": 0,
+  "scale": 1
+}

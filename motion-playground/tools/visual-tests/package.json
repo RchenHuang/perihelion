@@ -1,0 +1,8 @@
+{
+  "name": "overlay-visual-tests",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@midscene/web": "1.17.5"
+  }
+}

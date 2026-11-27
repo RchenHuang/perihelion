@@ -1,0 +1,9 @@
+.row-list-control { display: grid; gap: 9px; }
+.row-list-item { border: 1px solid var(--line, #353941); border-radius: 7px; padding: 8px 10px 12px; margin: 0; min-width: 0; display: grid; gap: 8px; }
+.row-list-item legend { padding: 0 5px; font-size: 11px; color: var(--ink-2, #aab0bd); }
+.row-list-actions { display: flex; justify-content: flex-end; gap: 5px; }
+.row-list-actions button { font: inherit; font-size: 11px; padding: 3px 9px; background: var(--bg-2, #262a31); color: inherit; border: 1px solid var(--line, #353941); border-radius: 4px; cursor: pointer; }
+.row-list-actions button:disabled { opacity: .3; cursor: default; }
+.row-list-field { display: grid; gap: 4px; font-size: 11px; min-width: 0; }
+.row-list-field > span { opacity: .7; }
+.row-list-field .ctrl-input { width: 100%; box-sizing: border-box; }

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "overlay-framework-smoke-v1",
+  "cases": [
+    {"id":"writer-source","name":"原文数字与单位保持准确","stage":"writer","source":"synthetic","smokeOutput":{"analysis":{"quote":"累计90条"}},"checks":[{"name":"保留原文单位","path":"analysis.quote","op":"equals","value":"累计90条"}]},
+    {"id":"storyboard-blank","name":"指定留空范围保持透明","stage":"storyboard","source":"synthetic","smokeOutput":{"blankRange":{"cardCount":0}},"checks":[{"name":"留空范围没有卡片","path":"blankRange.cardCount","op":"equals","value":0}]},
+    {"id":"review-evidence","name":"审片问题包含真实证据引用","stage":"reviewer","source":"synthetic","smokeOutput":{"issue":{"evidenceRefs":["frame-01"],"verdict":"supported"}},"checks":[{"name":"问题有画面依据","path":"issue.evidenceRefs","op":"length","value":1},{"name":"区分确定与不确定问题","path":"issue.verdict","op":"equals","value":"supported"}]},
+    {"id":"repair-boundary","name":"局部返工保留用户选择","stage":"dispatcher","source":"synthetic","smokeOutput":{"repair":{"templateChanged":false,"fixed":true}},"checks":[{"name":"未经确认不换模板","path":"repair.templateChanged","op":"equals","value":false},{"name":"目标问题已修复","path":"repair.fixed","op":"equals","value":true}]},
+    {"id":"memory-confirmation","name":"记忆推断保持候选状态","stage":"memory","source":"synthetic","smokeOutput":{"rule":{"status":"candidate","origin":"user_manual"}},"checks":[{"name":"不自动确认偏好","path":"rule.status","op":"equals","value":"candidate"}]},
+    {"id":"export-completeness","name":"交付文件齐备后才学习","stage":"export","source":"synthetic","smokeOutput":{"delivery":{"files":["motion.mov","subtitle.mov","captions.srt"],"learningAllowed":true}},"checks":[{"name":"包含三个交付文件","path":"delivery.files","op":"length","value":3}]}
+  ]
+}

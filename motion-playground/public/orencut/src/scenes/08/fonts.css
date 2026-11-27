@@ -1,0 +1,15 @@
+@font-face {
+  font-family: FredHead;
+  src: url('../../../public/fonts/RuiZi.ttf') format('truetype');
+  font-weight: 400; font-style: normal; font-display: block;
+}
+@font-face {
+  font-family: FredSub;
+  src: url('../../../public/fonts/SmileySans-Oblique.ttf') format('truetype');
+  font-weight: 400; font-style: normal; font-display: block;
+}
+@font-face {
+  font-family: FT08Mi;
+  src: url('../../../public/fonts/MiSans-Medium.otf') format('opentype');
+  font-weight: 400; font-style: normal; font-display: block;
+}

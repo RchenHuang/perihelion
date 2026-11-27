@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "theme": "dark",
+  "projectName": "整张地图·素材模式",
+  "duration": 4,
+  "cards": [
+    {
+      "id": "card-整张地图",
+      "kind": "miniature-map-board",
+      "start": 0,
+      "end": 4,
+      "params": {
+        "mapImageSrc": "/motion-imports/miniature-pack/boards/demo-map.svg",
+        "nodes": "",
+        "title": ""
+      }
+    }
+  ]
+}

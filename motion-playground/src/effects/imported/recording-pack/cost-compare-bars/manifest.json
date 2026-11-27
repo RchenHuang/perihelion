@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "cost-compare-bars",
+  "name": "长短成本条 · 对比强调",
+  "description": "左侧两条横向成本示意：长浅色条先长出，短橙条随后出现，中间向下箭头，底部橙色大句强调。",
+  "status": "needs_verification",
+  "entry": "src/CostCompareBars.tsx",
+  "export_name": "CostCompareBarsFrame",
+  "params": "params.default.json",
+  "reference_params": "params.reference.json",
+  "controls": "controls.json",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "transparent": true
+  },
+  "duration_seconds": 3,
+  "dependencies": {
+    "react": "19.2.7"
+  },
+  "assets": [],
+  "verification": "verification.json",
+  "analysis": "analysis.json",
+  "reference": "reference/index.json",
+  "source": {
+    "video": "/Users/sgant/Desktop/录屏2026-10-22 12.48.12.mov",
+    "start_seconds": 49,
+    "end_seconds": 52
+  },
+  "integration_note": "Frame自己应用offsetX/offsetY/scale；宿主适配时不得再应用同一布局缩放。"
+}

@@ -1,0 +1,250 @@
+{
+  "adaptive-scene": {
+    "hash": "df4a40e685fd",
+    "file": "src/effects/imported/scene-pack/index.tsx"
+  },
+  "badge-rise": {
+    "hash": "cd8343fcb07f",
+    "file": "src/effects/imported/recording-pack/badge-rise.effect.tsx"
+  },
+  "blur-text": {
+    "hash": "cbce8d6e37bf",
+    "file": "src/effects/hud/BlurText.tsx"
+  },
+  "bottom-step-rail": {
+    "hash": "f13af4a2f276",
+    "file": "src/effects/imported/recording-pack/bottom-step-rail.effect.tsx"
+  },
+  "caption-track": {
+    "hash": "3d718126ae6e",
+    "file": "src/effects/hud/CaptionTrack.tsx"
+  },
+  "case-info-strip": {
+    "hash": "15d91ce1c498",
+    "file": "src/effects/imported/case-pack/CaseInfoStrip.tsx"
+  },
+  "case-media": {
+    "hash": "fffeb231839a",
+    "file": "src/effects/imported/case-pack/CaseMedia.tsx"
+  },
+  "case-progress": {
+    "hash": "85b4f2e5ba82",
+    "file": "src/effects/imported/case-pack/CaseProgress.tsx"
+  },
+  "chapter-bar": {
+    "hash": "45de8220b2f7",
+    "file": "src/effects/hud/ChapterBar.tsx"
+  },
+  "checklist": {
+    "hash": "6092ee834bf2",
+    "file": "src/effects/hud/Checklist.tsx"
+  },
+  "cost-compare-bars": {
+    "hash": "88915ba9fcef",
+    "file": "src/effects/imported/recording-pack/cost-compare-bars.effect.tsx"
+  },
+  "cost-drop": {
+    "hash": "38937392201c",
+    "file": "src/effects/hud/CostDrop.tsx"
+  },
+  "editorial-countdown": {
+    "hash": "7babdef4f49a",
+    "file": "src/effects/imported/editorial-pack/intro/EditorialCountdown.tsx"
+  },
+  "editorial-gate-flow": {
+    "hash": "7d5fa2231979",
+    "file": "src/effects/imported/editorial-pack/gates/index.tsx"
+  },
+  "editorial-network": {
+    "hash": "5b93e41faac9",
+    "file": "src/effects/imported/editorial-pack/network/EditorialNetwork.tsx"
+  },
+  "editorial-obstacles": {
+    "hash": "fd1a6058060d",
+    "file": "src/effects/imported/editorial-pack/obstacles/EditorialObstacles.tsx"
+  },
+  "editorial-title": {
+    "hash": "8d976755807b",
+    "file": "src/effects/imported/editorial-pack/intro/EditorialTitle.tsx"
+  },
+  "entity-chips": {
+    "hash": "0f494f28b48e",
+    "file": "src/effects/hud/EntityChips.tsx"
+  },
+  "focus-agenda": {
+    "hash": "52b83ef88f5a",
+    "file": "src/effects/imported/insight-pack/focus-agenda.effect.tsx"
+  },
+  "focus-card": {
+    "hash": "16853ea6b6f1",
+    "file": "src/effects/hud/FocusCard.tsx"
+  },
+  "full-chain": {
+    "hash": "2fe9342f9a6d",
+    "file": "src/effects/imported/FullChain.tsx"
+  },
+  "growth-curve": {
+    "hash": "d9750400627d",
+    "file": "src/effects/hud/GrowthCurve.tsx"
+  },
+  "guided-setup-steps": {
+    "hash": "658cf1af0481",
+    "file": "src/effects/imported/insight-pack/guided-setup-steps.effect.tsx"
+  },
+  "image-pop-focus": {
+    "hash": "02c5aea76f87",
+    "file": "src/effects/imported/recording-pack/image-pop-focus.effect.tsx"
+  },
+  "keyword-impact": {
+    "hash": "e797588ebd27",
+    "file": "src/effects/imported/insight-pack/keyword-impact.effect.tsx"
+  },
+  "market-evidence": {
+    "hash": "a36258e3acd0",
+    "file": "src/effects/imported/MarketEvidence.tsx"
+  },
+  "media-showcase": {
+    "hash": "77e39005c813",
+    "file": "src/effects/hud/MediaShowcase.tsx"
+  },
+  "miniature-chapter-number": {
+    "hash": "a4e10d268996",
+    "file": "src/effects/imported/miniature-pack/basics/ChapterNumber.tsx"
+  },
+  "miniature-conveyor-flow": {
+    "hash": "2d007eff26d6",
+    "file": "src/effects/imported/miniature-pack/conveyor/index.tsx"
+  },
+  "miniature-detail-board": {
+    "hash": "1fba37246920",
+    "file": "src/effects/imported/miniature-pack/narrative/DetailBoard.tsx"
+  },
+  "miniature-frame-scene": {
+    "hash": "2cf46c1cf137",
+    "file": "src/effects/imported/miniature-pack/stage/index.tsx"
+  },
+  "miniature-glass-badge": {
+    "hash": "d55ee069268e",
+    "file": "src/effects/imported/miniature-pack/basics/index.tsx"
+  },
+  "miniature-image-wobble": {
+    "hash": "3e7ff277ff60",
+    "file": "src/effects/imported/miniature-pack/basics/index.tsx"
+  },
+  "miniature-map-board": {
+    "hash": "e5fc8daa47a5",
+    "file": "src/effects/imported/miniature-pack/boards/MapBoard.tsx"
+  },
+  "miniature-metric-cards": {
+    "hash": "49cd8eea1760",
+    "file": "src/effects/imported/miniature-pack/narrative/MetricCards.tsx"
+  },
+  "miniature-paper-rail": {
+    "hash": "2beb5ae9312b",
+    "file": "src/effects/imported/miniature-pack/boards/PaperRail.tsx"
+  },
+  "miniature-story-cards": {
+    "hash": "10c850eb25d4",
+    "file": "src/effects/imported/miniature-pack/narrative/StoryCards.tsx"
+  },
+  "odometer": {
+    "hash": "c32549c9352b",
+    "file": "src/effects/hud/Odometer.tsx"
+  },
+  "pin-board": {
+    "hash": "45d3a1cf4663",
+    "file": "src/effects/hud/PinBoard.tsx"
+  },
+  "pip-camera": {
+    "hash": "57f08215bb5b",
+    "file": "src/effects/imported/recording-pack/pip-camera.effect.tsx"
+  },
+  "punch-pill": {
+    "hash": "b27d1895c249",
+    "file": "src/effects/hud/PunchPill.tsx"
+  },
+  "quote-lockup": {
+    "hash": "f052c9f61b03",
+    "file": "src/effects/QuoteLockup.tsx"
+  },
+  "rank-bars": {
+    "hash": "1e986f5e195e",
+    "file": "src/effects/hud/RankBars.tsx"
+  },
+  "ring-metric": {
+    "hash": "6f3638292a4f",
+    "file": "src/effects/hud/RingMetric.tsx"
+  },
+  "semantic-feature-stack": {
+    "hash": "77d660e2dddc",
+    "file": "src/effects/imported/insight-pack/semantic-feature-stack.effect.tsx"
+  },
+  "spatial-behind-title": {
+    "hash": "38a415cddb4f",
+    "file": "src/effects/imported/spatial-pack/basics/BehindTitle.tsx"
+  },
+  "spatial-chat-demo": {
+    "hash": "fb7a89e9d92b",
+    "file": "src/effects/imported/spatial-pack/chat/SpatialChatDemo.tsx"
+  },
+  "spatial-device-scene": {
+    "hash": "eff886a529e3",
+    "file": "src/effects/imported/spatial-pack/devices/DeviceScene.tsx"
+  },
+  "spatial-media-stage": {
+    "hash": "807335e9e632",
+    "file": "src/effects/imported/spatial-pack/media/index.tsx"
+  },
+  "spatial-month-dots": {
+    "hash": "6af032fb1d2a",
+    "file": "src/effects/imported/spatial-pack/basics/MonthDots.tsx"
+  },
+  "stat-proof": {
+    "hash": "0578b9ebba86",
+    "file": "src/effects/hud/StatProof.tsx"
+  },
+  "step-timeline": {
+    "hash": "a1a8600ef936",
+    "file": "src/effects/hud/StepTimeline.tsx"
+  },
+  "storage-contrast": {
+    "hash": "77d660e2dddc",
+    "file": "src/effects/imported/insight-pack/storage-contrast.effect.tsx"
+  },
+  "term-card": {
+    "hash": "a058f7ed8735",
+    "file": "src/effects/hud/TermCard.tsx"
+  },
+  "terminal-3d": {
+    "hash": "1138894a38db",
+    "file": "src/effects/hud/Terminal3D.tsx"
+  },
+  "terminal-agenda": {
+    "hash": "53877f3e8f56",
+    "file": "src/effects/imported/recording-pack/terminal-agenda.effect.tsx"
+  },
+  "terminal-check-lines": {
+    "hash": "2afbe3640b3d",
+    "file": "src/effects/imported/recording-pack/terminal-check-lines.effect.tsx"
+  },
+  "timeline-card-deal": {
+    "hash": "d10b67fd33b8",
+    "file": "src/effects/imported/recording-pack/timeline-card-deal.effect.tsx"
+  },
+  "type-shift": {
+    "hash": "156f06812ce1",
+    "file": "src/effects/hud/TypeShift.tsx"
+  },
+  "ui-callout": {
+    "hash": "2da0556855f5",
+    "file": "src/effects/hud/UICallout.tsx"
+  },
+  "vector-applications": {
+    "hash": "6c9a500a00be",
+    "file": "src/effects/hud/VectorApplications.tsx"
+  },
+  "versus-card": {
+    "hash": "312ac4854fa6",
+    "file": "src/effects/hud/VersusCard.tsx"
+  }
+}

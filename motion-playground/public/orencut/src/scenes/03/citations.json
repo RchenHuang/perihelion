@@ -1,0 +1,896 @@
+{
+  "schemaVersion": 1,
+  "kind": "editable-citation-card-data",
+  "workId": "7700394105259445547",
+  "designNote": "排版为明确标记「来源／媒体／官方」的编辑引用卡，不做网页仿造。title与verbatimQuote为实际原文，editorialText为编辑释义，不可放入仿网页正文。所有媒体短引／商标另核对发布许可。",
+  "cards": [
+    {
+      "id": "us-notice",
+      "sourceId": "gov_api",
+      "title": "Notice of Order Regarding Exclusion and Removal of DeepSeek Products From Federal Civilian Executive Branch Information Technology Systems and Procurements",
+      "publisher": "DHS / Federal Register",
+      "date": "2026-10-20",
+      "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21447/notice-of-order-regarding-exclusion-and-removal-of-deepseek-products-from-federal-civilian-executive",
+      "originalUrl": null,
+      "license": "美国联邦政府 DHS 公告/签署命令原文，17 USC §105 美国国内不受联邦版权保护；非政府嵌入物另行核权。",
+      "editorialText": "美国联邦民用行政部门：相关产品采购排除和系统移除。",
+      "verbatimQuote": null,
+      "claimId": "notice_scope",
+      "sceneIds": [
+        "notice",
+        "removed",
+        "ban-original",
+        "ban-proof",
+        "ban-scope"
+      ],
+      "assetIds": [
+        "us-dhs-order-cover",
+        "us-dhs-order-removal",
+        "us-gpo-notice"
+      ],
+      "note": null
+    },
+    {
+      "id": "us-order",
+      "sourceId": "gov_pdf",
+      "title": "Exclusion and Removal Order #2026-01",
+      "publisher": "DHS / U.S. Government Publishing Office",
+      "date": "2026-10-20",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-20/pdf/2026-21447.pdf",
+      "originalUrl": null,
+      "license": "美国联邦政府 DHS 公告/签署命令原文，17 USC §105 美国国内不受联邦版权保护；非政府嵌入物另行核权。",
+      "editorialText": "原始发布日期 2026-07-24；联邦公报刊载 2026-10-20。",
+      "verbatimQuote": "Original Release Date: July 24, 2026",
+      "claimId": "two_days",
+      "sceneIds": [
+        "notice",
+        "removed",
+        "ban-rail"
+      ],
+      "assetIds": [
+        "us-dhs-order-cover"
+      ],
+      "note": null
+    },
+    {
+      "id": "reuters-round2",
+      "sourceId": "reuters_wtvb",
+      "title": "DeepSeek wrapping up $15 billion fundraising to fuel AI race",
+      "publisher": "Reuters（WTVB 署名转载）",
+      "date": "2026-10-22",
+      "url": "https://wtvbam.com/2026/10/21/deepseek-raises-15-billion-in-challenge-to-leading-us-labs-bloomberg-news-reports/",
+      "originalUrl": "https://www.reuters.com/world/asia-pacific/deepseek-raises-15-billion-challenge-leading-us-labs-bloomberg-news-reports-2026-10-22",
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "路透10月22日引知情人士：新一轮近尾声，约人民币1000亿元；腾讯与宁德时代体系为主要出资方。",
+      "verbatimQuote": null,
+      "claimId": "second_round",
+      "sceneIds": [
+        "funding-hook",
+        "press-wall",
+        "second-round",
+        "source-investors",
+        "investor-network"
+      ],
+      "assetIds": [],
+      "note": "使用香港电头10/22；转载端当地时间10/21。"
+    },
+    {
+      "id": "bloomberg-round2",
+      "sourceId": "bloom_oct_mirror",
+      "title": "DeepSeek raises US$15 billion in challenge to leading US labs",
+      "publisher": "Bloomberg（The Business Times 转载）",
+      "date": "2026-10-22",
+      "url": "https://www.businesstimes.com.sg/companies-markets/deepseek-raises-us15-billion-challenge-leading-us-labs",
+      "originalUrl": "https://www.bloomberg.com/news/articles/2026-10-22/deepseek-raises-15-billion-in-challenge-to-leading-us-labs",
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "彭博知情人士口径：约1000亿元人民币。",
+      "verbatimQuote": null,
+      "claimId": "second_round",
+      "sceneIds": [
+        "funding-hook",
+        "press-wall",
+        "second-round"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "cnstock-round2",
+      "sourceId": "cnstock_oct",
+      "title": "DeepSeek，千亿融资新消息",
+      "publisher": "上海证券报·中国证券网",
+      "date": "2026-10-22",
+      "url": "https://www.cnstock.com/commonDetail/807113",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "上证报10月22日：报道拟募约1000亿元，尚未官宣；第一财经署源转载载有正文。",
+      "verbatimQuote": null,
+      "claimId": "second_round",
+      "sceneIds": [
+        "press-wall",
+        "second-round",
+        "source-investors"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "stcn-investors",
+      "sourceId": "fin_sec_times",
+      "title": "DeepSeek完成约1000亿元新融资 产业资本携资源密集入局",
+      "publisher": "证券时报（新华财经转载）",
+      "date": "2026-10-23",
+      "url": "https://www.cnfin.com/gs-lb/detail/20261023/4485706_1.html",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "媒体点名：腾讯、宁德时代、IDG、君联、石溪资本、中芯聚源、吉利汽车产业基金等。",
+      "verbatimQuote": null,
+      "claimId": "other_investors",
+      "sceneIds": [
+        "press-wall",
+        "source-investors",
+        "investor-network",
+        "industry-wall"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "nbd-round1",
+      "sourceId": "first_nbd",
+      "title": "“不是你想投，梁文锋就会要你的钱”，DeepSeek融资510亿元，他为何选了腾讯、宁德时代、网易、京东？",
+      "publisher": "每日经济新闻",
+      "date": "2026-06-18",
+      "url": "https://www.nbd.com.cn/articles/2026-06-18/4431313.html",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "据媒体｜首轮约510亿元，梁文锋约200亿、腾讯约100亿、宁德时代体系约50亿。",
+      "verbatimQuote": null,
+      "claimId": "first_round",
+      "sceneIds": [
+        "first-round",
+        "second-round"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "cninfo-round1",
+      "sourceId": "korrun_pdf",
+      "title": "关于全资子公司与专业投资机构共同投资的进展公告",
+      "publisher": "开润股份 / 巨潮资讯",
+      "date": "2026-07-16",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-07-16/1225427973.PDF",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "开润股份公告 2026-051：所投基金29亿元实缴资金间接投资、对应深度求索约0.8265%间接份额。",
+      "verbatimQuote": null,
+      "claimId": "first_valuation",
+      "sceneIds": [
+        "first-round",
+        "second-round",
+        "vc-proof"
+      ],
+      "assetIds": [
+        "korrun-filing-deepseek"
+      ],
+      "note": null
+    },
+    {
+      "id": "caixin-registrar",
+      "sourceId": "caixin_nov",
+      "title": "DeepSeek完成工商变更 千亿融资落地",
+      "publisher": "财新",
+      "date": "2026-11-19",
+      "url": "https://www.caixin.com/2026-11-19/102506633.html",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "财新据工商：11/17 变更，新增杭州程砚持股约17.27%；并非媒体报道日期当日才完成变更。",
+      "verbatimQuote": null,
+      "claimId": "late_registration",
+      "sceneIds": [
+        "second-round",
+        "control",
+        "industry-wall"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "cls-investor-platform",
+      "sourceId": "cls_nov",
+      "title": "DeepSeek千亿融资落地：31家出资主体现身，产业资本大集结",
+      "publisher": "财联社·科创板日报",
+      "date": "2026-11-19",
+      "url": "https://m.cls.cn/detail/2538723",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "媒体据工商：31家新增有限合伙人，比例对应杭州程砚层，不是DeepSeek直接股比。",
+      "verbatimQuote": null,
+      "claimId": "founder_control",
+      "sceneIds": [
+        "source-investors",
+        "investor-network",
+        "industry-wall",
+        "steering",
+        "control"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "ipo-plan",
+      "sourceId": "ipo_bs",
+      "title": "China's DeepSeek taps CITIC Securities for domestic IPO: Report",
+      "publisher": "Reuters（Business Standard 转载）",
+      "date": "2026-09-09",
+      "url": "https://www.business-standard.com/world-news/china-s-deepseek-taps-citic-securities-for-domestic-ipo-126090901726_1.html",
+      "originalUrl": "https://www.reuters.com/world/chinas-deepseek-taps-citic-securities-domestic-ipo-sources-say-2026-09-09/",
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "路透称中信证券参与筹备上海科创板 IPO；未见官方辅导备案或受理。",
+      "verbatimQuote": null,
+      "claimId": "ipo_plan",
+      "sceneIds": [
+        "ipo-proof",
+        "ipo-broll"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "huawei-950",
+      "sourceId": "huawei_atlas",
+      "title": "昇腾950超节点真机亮相2026世界人工智能大会",
+      "publisher": "华为",
+      "date": "2026-07-17",
+      "url": "https://www.huawei.com/cn/news/2026/7/atlas-950-superpod",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "华为发布原页：Atlas 950 SuperPoD 真机展出；不证明 DeepSeek 订单。",
+      "verbatimQuote": null,
+      "claimId": "plan_ascend",
+      "sceneIds": [
+        "huawei-proof",
+        "huawei-count",
+        "compute-tree"
+      ],
+      "assetIds": [
+        "huawei-atlas"
+      ],
+      "note": null
+    },
+    {
+      "id": "ascend-report",
+      "sourceId": "hua_guanw",
+      "title": "DeepSeek被曝将采购16万颗华为昇腾950DT",
+      "publisher": "观察者网（新浪转载）",
+      "date": "2026-09-05",
+      "url": "https://k.sina.com.cn/article_1887344341_707e96d502001uz2o.html?from=finance",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "媒体援引知情人士称拟部署至少16万颗用于推理；非已采购/交付。",
+      "verbatimQuote": null,
+      "claimId": "plan_ascend",
+      "sceneIds": [
+        "huawei-proof",
+        "huawei-count",
+        "grass",
+        "data-center"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "region-ulaan",
+      "sourceId": "xinhua_nmg",
+      "title": "17.2万P算力背后的“乌兰察布支点”",
+      "publisher": "新华网内蒙古频道",
+      "date": "2026-08-19",
+      "url": "http://nmg.xinhuanet.com/20260819/d37c7bcadaf54bf89960b5ac933a32c6/c.html",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "内蒙古乌兰察布，国家算力节点的区域产业报道；不是该单一项目现场。",
+      "verbatimQuote": null,
+      "claimId": "region_xinhua",
+      "sceneIds": [
+        "grass",
+        "data-center"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "origin-town",
+      "sourceId": "wuchuan_liang",
+      "title": "火遍全网的DeepSeek创始人梁文锋来自吴川！更多细节披露",
+      "publisher": "湛江云媒",
+      "date": "2025-01-28",
+      "url": "https://m.gdzjdaily.com.cn/p/2910134.html",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "广东湛江·吴川（当地媒体采访口径）。",
+      "verbatimQuote": null,
+      "claimId": "origin_edu",
+      "sceneIds": [
+        "town"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "zju-edu",
+      "sourceId": "zju_http",
+      "title": "浙江大学信息与通信工程系梁文锋校友为国献计献策",
+      "publisher": "浙江大学信息与通信工程系",
+      "date": "2025-01-22",
+      "url": "http://www.ice.zju.edu.cn/redir.php?catalog_id=10&object_id=686299",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "梁文锋｜浙江大学本科电子信息工程；2010年获信息与通信工程硕士。",
+      "verbatimQuote": null,
+      "claimId": "origin_edu",
+      "sceneIds": [
+        "college",
+        "thesis",
+        "origin-rail"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "hf-site",
+      "sourceId": "high_flyer",
+      "title": "幻方 | 首页",
+      "publisher": "幻方",
+      "date": null,
+      "url": "https://www.high-flyer.cn/",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "幻方官网：量化基金 / AI科研 / 萤火二号算力。",
+      "verbatimQuote": null,
+      "claimId": "high_flyer",
+      "sceneIds": [
+        "quant-timeline",
+        "vision",
+        "gpu-money",
+        "origin-rail",
+        "funding-map-cross"
+      ],
+      "assetIds": [
+        "high-flyer-site"
+      ],
+      "note": null
+    },
+    {
+      "id": "hf-aum",
+      "sourceId": "aum_eastmoney",
+      "title": "管理规模缩水至100多亿元？幻方量化回应：正常的规模变动",
+      "publisher": "21财经（东方财富转载）",
+      "date": "2025-02-20",
+      "url": "https://fund.eastmoney.com/a/202502203324777210.html",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "媒体：2021年管理规模曾突破1000亿元；非现时规模、现金或融资。",
+      "verbatimQuote": null,
+      "claimId": "high_flyer_aum",
+      "sceneIds": [
+        "quant-1000"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "deepseek-site",
+      "sourceId": "deepseek_home",
+      "title": "DeepSeek | 深度求索",
+      "publisher": "DeepSeek",
+      "date": null,
+      "url": "https://www.deepseek.com/",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "官网标题。品牌可配官方蓝鲸或字标；无可用官网截图。",
+      "verbatimQuote": "探索未至之境",
+      "claimId": null,
+      "sceneIds": [
+        "giving",
+        "three-traits",
+        "api-tree",
+        "no-subsidy",
+        "appstore"
+      ],
+      "assetIds": [
+        "deepseek-whale-blue",
+        "deepseek-logo"
+      ],
+      "note": null
+    },
+    {
+      "id": "deepseek-api",
+      "sourceId": "deepseek_pricing",
+      "title": "模型 & 价格",
+      "publisher": "DeepSeek",
+      "date": null,
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "按百万 tokens 计量；价格分输入/输出、缓存/非缓存、闲时/峰时。",
+      "verbatimQuote": null,
+      "claimId": "official_api",
+      "sceneIds": [
+        "api-tree",
+        "api-bars"
+      ],
+      "assetIds": [
+        "deepseek-api-table",
+        "deepseek-api-pricing"
+      ],
+      "note": null
+    },
+    {
+      "id": "deepseek-release",
+      "sourceId": "deepseek_release",
+      "title": "DeepSeek V4.1 Flash 新版本：许愿式编程一键成真",
+      "publisher": "DeepSeek",
+      "date": "2026-10-17",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news261017/",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "官方更新：2026/10/17 V4.1-Flash-1017，提供公开权重下载。",
+      "verbatimQuote": null,
+      "claimId": "open_models",
+      "sceneIds": [
+        "ban-rail",
+        "open-radar",
+        "file"
+      ],
+      "assetIds": [
+        "deepseek-release",
+        "deepseek-model-files"
+      ],
+      "note": null
+    },
+    {
+      "id": "deepseek-files",
+      "sourceId": "deepseek_v41_hf",
+      "title": "DeepSeek-V4.1-Flash-1017",
+      "publisher": "DeepSeek / Hugging Face",
+      "date": null,
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/tree/main",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "官方账号公开发布权重文件；不称全部训练数据开放。",
+      "verbatimQuote": "model-00001-of-00048.safetensors",
+      "claimId": "open_models",
+      "sceneIds": [
+        "open-radar",
+        "file",
+        "ban-company"
+      ],
+      "assetIds": [
+        "deepseek-model-files"
+      ],
+      "note": null
+    },
+    {
+      "id": "deepseek-mit",
+      "sourceId": "deepseek_hf_mit",
+      "title": "MIT License",
+      "publisher": "DeepSeek / Hugging Face",
+      "date": null,
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/main/LICENSE",
+      "originalUrl": null,
+      "license": "MIT：仅此 DeepSeek-V4.1-Flash-1017 发布件；须保留版权与许可声明；产品商标不在此内。",
+      "editorialText": "该模型代码/权重采用MIT，保留版权及许可声明。",
+      "verbatimQuote": "The above copyright notice and this permission notice shall be included in",
+      "claimId": "open_models",
+      "sceneIds": [
+        "mit",
+        "license-grid-final"
+      ],
+      "assetIds": [
+        "deepseek-mit"
+      ],
+      "note": null
+    },
+    {
+      "id": "kimi-k3",
+      "sourceId": "kimi_k3",
+      "title": "Kimi K3 License",
+      "publisher": "Moonshot AI",
+      "date": null,
+      "url": "https://raw.githubusercontent.com/MoonshotAI/Kimi-K3/main/LICENSE",
+      "originalUrl": null,
+      "license": "Kimi K3 定制许可，非通用 MIT；展示短引并保留 Moonshot AI 来源。",
+      "editorialText": "MaaS 经营者及关联方连续12个月合计营收超过2,000万美元触发另签协议；另有署名条款和例外。",
+      "verbatimQuote": "the Licensee must enter into a separate agreement with Moonshot AI",
+      "claimId": "kimi_scope",
+      "sceneIds": [
+        "license-grid",
+        "license-proof",
+        "license-grid-return"
+      ],
+      "assetIds": [
+        "kimi-k3-license"
+      ],
+      "note": null
+    },
+    {
+      "id": "deepinfer",
+      "sourceId": "deepinfer",
+      "title": "DeepInfer",
+      "publisher": "DeepSeek / GitHub",
+      "date": null,
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "官方 README 支持 Huawei Ascend 950 NPUs 与 NVIDIA SM100 GPUs。",
+      "verbatimQuote": null,
+      "claimId": "deepinfer",
+      "sceneIds": [
+        "compute-tree",
+        "deepinfer"
+      ],
+      "assetIds": [
+        "deepinfer-site"
+      ],
+      "note": null
+    },
+    {
+      "id": "fireworks",
+      "sourceId": "fireworks",
+      "title": "DeepSeek V4.1 Flash 1017",
+      "publisher": "Fireworks AI",
+      "date": null,
+      "url": "https://fireworks.ai/models/deepseek-ai/deepseek-v4p1-flash-1017",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "Fireworks 模型库的公开上架条目；无 X 浏览量。",
+      "verbatimQuote": "accounts/fireworks/models/deepseek-v4p1-flash-1017",
+      "claimId": "fireworks_listing",
+      "sceneIds": [
+        "fireworks",
+        "reach",
+        "file"
+      ],
+      "assetIds": [
+        "fireworks-site"
+      ],
+      "note": null
+    },
+    {
+      "id": "revenue",
+      "sourceId": "revenue",
+      "title": "消息称 DeepSeek 今年前 7 个月营收近 4.75 亿元，达去年全年水平 10 倍",
+      "publisher": "IT之家（引 The Information）",
+      "date": "2026-08-26",
+      "url": "https://www.ithome.com/0/994/574.htm",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "媒体口径：2026年1–7月累计营收约4.75亿元，非7月单月；同期净亏损。",
+      "verbatimQuote": null,
+      "claimId": "revenue_period",
+      "sceneIds": [
+        "revenue"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "interview-vc",
+      "sourceId": "sina_interview",
+      "title": "DeepSeek创始人专访：中国的AI不可能永远跟随，需要有人站到技术的前沿",
+      "publisher": "暗涌 Waves / Founder Park（新浪转载）",
+      "date": "2025-01-26",
+      "url": "https://finance.sina.com.cn/tech/2025-01-26/doc-inehhksk9178057.shtml",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "暗涌 Waves 访谈（新浪公开整理版），是当时观点，不是后来融资状态。",
+      "verbatimQuote": "感觉很多 VC 对做研究有顾虑",
+      "claimId": "interview_quotes",
+      "sceneIds": [
+        "vc-proof",
+        "vc-quote"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "interview-moat",
+      "sourceId": "sina_interview",
+      "title": "DeepSeek创始人专访：中国的AI不可能永远跟随，需要有人站到技术的前沿",
+      "publisher": "暗涌 Waves / Founder Park（新浪转载）",
+      "date": "2025-01-26",
+      "url": "https://finance.sina.com.cn/tech/2025-01-26/doc-inehhksk9178057.shtml",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "暗涌 Waves 访谈，梁文锋自述。",
+      "verbatimQuote": "在颠覆性的技术面前，闭源形成的护城河是短暂的。",
+      "claimId": "interview_quotes",
+      "sceneIds": [
+        "liang-quote"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "interview-talent",
+      "sourceId": "sina_interview",
+      "title": "DeepSeek创始人专访：中国的AI不可能永远跟随，需要有人站到技术的前沿",
+      "publisher": "暗涌 Waves / Founder Park（新浪转载）",
+      "date": "2025-01-26",
+      "url": "https://finance.sina.com.cn/tech/2025-01-26/doc-inehhksk9178057.shtml",
+      "originalUrl": null,
+      "license": "媒体版权保留；未获转载或商业使用授权。仅供内部审校/必要的短引与出处排版；不复制新闻配图，不默认可发布。",
+      "editorialText": "暗涌 Waves 访谈，梁文锋自述。",
+      "verbatimQuote": "并没有什么高深莫测的奇才",
+      "claimId": "interview_quotes",
+      "sceneIds": [
+        "talent-proof",
+        "talent-quote",
+        "talent-rule"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "openai-round",
+      "sourceId": "openai-close",
+      "title": "OpenAI raises $122 billion to accelerate the next phase of AI",
+      "publisher": "OpenAI",
+      "date": "2026-03-31",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+      "originalUrl": null,
+      "license": "官网文字版权保留；仅用核实的事实和独立编辑引证，不授权商业再分发。",
+      "editorialText": "OpenAI 官方：这一轮承诺资本为 1,220 亿美元。",
+      "verbatimQuote": "Today, we closed our latest funding round with $122 billion in committed capital at a post money valuation of $852 billion.",
+      "claimId": "market_route_examples",
+      "sceneIds": [
+        "openai",
+        "funding-map"
+      ],
+      "assetIds": [],
+      "note": "2 月披露新增投资 1,100 亿美元与 3 月完成的 1,220 亿美元不是两个可以相加的数字。"
+    },
+    {
+      "id": "anthropic-round",
+      "sourceId": "anthropic",
+      "title": "Anthropic raises $65B Series H at $965B post-money valuation",
+      "publisher": "Anthropic",
+      "date": "2026-05-28",
+      "url": "https://www.anthropic.com/news/series-h",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "Anthropic 官方2026-05-28：H轮650亿美元，投后9650亿美元。",
+      "verbatimQuote": null,
+      "claimId": "market_route_examples",
+      "sceneIds": [
+        "anthropic",
+        "funding-map"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "alibaba-qwen",
+      "sourceId": "alibaba",
+      "title": "阿里巴巴集團介紹",
+      "publisher": "阿里巴巴集团",
+      "date": null,
+      "url": "https://www.alibabagroup.com/zh-HK/about-alibaba",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "阿里集团及其Qwen路线。公司商标仅身份识别，不画作DeepSeek投资方。",
+      "verbatimQuote": null,
+      "claimId": "market_route_examples",
+      "sceneIds": [
+        "parents",
+        "funding-map-two"
+      ],
+      "assetIds": [
+        "alibaba-logo"
+      ],
+      "note": null
+    },
+    {
+      "id": "bytedance-doubao",
+      "sourceId": "bytedance",
+      "title": "Products & Services",
+      "publisher": "ByteDance",
+      "date": null,
+      "url": "https://www.bytedance.com/products-services",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "字节跳动豆包产品说明。供应方路线示例，不是DeepSeek投资背书。",
+      "verbatimQuote": null,
+      "claimId": "market_route_examples",
+      "sceneIds": [
+        "parents",
+        "funding-map-two"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "tencent-company",
+      "sourceId": "tencent",
+      "title": "Who we are",
+      "publisher": "Tencent",
+      "date": null,
+      "url": "https://www.tencent.com/who-we-are/",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "腾讯公司官网，只作身份识别；投资证据看路透与工商报道。",
+      "verbatimQuote": null,
+      "claimId": "leaders",
+      "sceneIds": [
+        "investor-trio",
+        "investor-network",
+        "source-investors"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "catl-company",
+      "sourceId": "catl_brand",
+      "title": "Company Profile",
+      "publisher": "宁德时代",
+      "date": null,
+      "url": "https://www.catl.com/en/about/profile/",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "宁德时代公司官网，只作身份识别；投资证据是媒体查证。",
+      "verbatimQuote": null,
+      "claimId": "leaders",
+      "sceneIds": [
+        "investor-trio",
+        "factories",
+        "industry-wall",
+        "industry-media"
+      ],
+      "assetIds": [
+        "catl-logo",
+        "catl-site"
+      ],
+      "note": null
+    },
+    {
+      "id": "smic-fund",
+      "sourceId": "smic_cap",
+      "title": "中芯聚源股权投资管理（上海）有限公司",
+      "publisher": "中芯聚源",
+      "date": null,
+      "url": "http://www.cftcapital.com/",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "中芯聚源由中芯国际发起。避免把基金当成中芯国际法定主体。",
+      "verbatimQuote": null,
+      "claimId": "other_investors",
+      "sceneIds": [
+        "investor-trio",
+        "source-investors",
+        "investor-network"
+      ],
+      "assetIds": [
+        "smic-fund-logo"
+      ],
+      "note": null
+    },
+    {
+      "id": "idg",
+      "sourceId": "idg",
+      "title": "IDG 资本官网 - 30 年全球投资｜赋能企业长期价值增长",
+      "publisher": "IDG资本",
+      "date": null,
+      "url": "https://idgcapital.com/cn/home-cn/",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "IDG资本官方网站，身份卡。",
+      "verbatimQuote": null,
+      "claimId": "other_investors",
+      "sceneIds": [
+        "source-investors",
+        "investor-network"
+      ],
+      "assetIds": [
+        "idg-logo"
+      ],
+      "note": null
+    },
+    {
+      "id": "legend",
+      "sourceId": "legend",
+      "title": "君联资本",
+      "publisher": "君联资本",
+      "date": null,
+      "url": "https://www.legendcapital.com.cn/",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "君联资本官方网站，身份卡。",
+      "verbatimQuote": null,
+      "claimId": "other_investors",
+      "sceneIds": [
+        "source-investors",
+        "investor-network"
+      ],
+      "assetIds": [
+        "legend-logo"
+      ],
+      "note": null
+    },
+    {
+      "id": "giga",
+      "sourceId": "gigadevice",
+      "title": "Flash | MCU | Sensor | Analog | Solutions | GigaDevice",
+      "publisher": "兆易创新 / GigaDevice",
+      "date": null,
+      "url": "https://www.gigadevice.com/",
+      "originalUrl": null,
+      "license": "网站内容版权保留/未获再发布授权；本包仅作出处与必要引证，公开使用前核权。",
+      "editorialText": "兆易创新官方网站，身份卡。",
+      "verbatimQuote": null,
+      "claimId": "other_investors",
+      "sceneIds": [
+        "source-investors",
+        "compute-tree"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "doe-policy",
+      "sourceId": "gov_dept",
+      "title": "PF 2027-01 Notice of Order Regarding Exclusion and Removal of DeepSeek Products and Services from Federal Civilian Executive Branch Information Technology Systems and Procurements",
+      "publisher": "U.S. Department of Energy",
+      "date": null,
+      "url": "https://www.energy.gov/management/pf-2027-01-notice-order-regarding-exclusion-and-removal-deepseek-products-and-services",
+      "originalUrl": null,
+      "license": "美国联邦政府 DHS 公告/签署命令原文，17 USC §105 美国国内不受联邦版权保护；非政府嵌入物另行核权。",
+      "editorialText": "美国能源部转知本部门和NNSA采购人员执行DHS采购排除、系统移除命令，不是政策扩大到全美。",
+      "verbatimQuote": null,
+      "claimId": "notice_scope",
+      "sceneIds": [
+        "ban-proof",
+        "ban-scope"
+      ],
+      "assetIds": [],
+      "note": null
+    },
+    {
+      "id": "minimax-hkex",
+      "sourceId": "hkex-minimax-direct",
+      "title": "Hong Kong Exchanges and Clearing Limited · Form CS20260717E00596",
+      "publisher": "香港交易所",
+      "date": null,
+      "url": "https://di.hkex.com.hk/di/NSForm2.aspx?cid=0&cn=1&corpn=MiniMax+Group+Inc.+-+W&ed=26/06/2026&fn=CS20260717E00596&lang=EN&sa1=cl&sa2=an&sced=26/06/2026&scsd=26/06/2025&sd=26/06/2025&sid=528986&src=Main&srchCorpName=MiniMax+Group+Inc.+-+W",
+      "originalUrl": null,
+      "license": "官网文字版权保留；仅用核实的事实和独立编辑引证，不授权商业再分发。",
+      "editorialText": "香港交易所披露记录：MiniMax Group Inc. - W（00100）。",
+      "verbatimQuote": "Stock code : 00100 4. Name of listed corporation : MiniMax Group Inc. - W 5. Class of shares : Ordinary Shares 6. Number of i",
+      "claimId": null,
+      "sceneIds": [
+        "minimax"
+      ],
+      "assetIds": [],
+      "note": "实际交易所披露记录；不是上市敲钟实拍。"
+    },
+    {
+      "id": "deepseek-r1",
+      "sourceId": "deepseek_r1",
+      "title": "deepseek-ai / DeepSeek-R1",
+      "publisher": "DeepSeek GitHub",
+      "date": "2025-01-20",
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+      "originalUrl": null,
+      "license": "官网文字版权保留；仅用核实的事实和独立编辑引证，不授权商业再分发。",
+      "editorialText": "2025 年 1 月，DeepSeek 发布 R1。这里是实际模型仓库，不是应用商店排名。",
+      "verbatimQuote": null,
+      "claimId": null,
+      "sceneIds": [
+        "r1-news"
+      ],
+      "assetIds": [],
+      "note": null
+    }
+  ]
+}

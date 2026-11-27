@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="820" viewBox="0 0 1460 820">
+  <rect width="1460" height="820" rx="20" fill="#fbfbfa"/>
+  <rect width="1460" height="58" fill="#f0f1f0"/>
+  <circle cx="30" cy="29" r="7" fill="#d4d6d7"/><circle cx="53" cy="29" r="7" fill="#d4d6d7"/><circle cx="76" cy="29" r="7" fill="#d4d6d7"/>
+  <rect x="0" y="58" width="304" height="762" fill="#f2f3f1"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="120" y="36" font-size="15" fill="#90949a" letter-spacing="2">MEDIA STAGE / DEMO</text>
+    <text x="34" y="116" font-size="24" font-weight="700" fill="#23252b">资料工作区</text>
+    <rect x="23" y="148" width="258" height="64" rx="12" fill="#e2e8e5"/>
+    <circle cx="58" cy="180" r="15" fill="#62e6f3"/>
+    <text x="86" y="186" font-size="19" font-weight="600" fill="#33383b">当前项目</text>
+    <circle cx="58" cy="254" r="15" fill="#9d79f2"/>
+    <text x="86" y="260" font-size="19" fill="#71757b">参考资料</text>
+    <text x="355" y="128" font-size="28" font-weight="750" fill="#202127">把注意力交给当前素材</text>
+    <text x="355" y="170" font-size="18" fill="#8c9096">这是一张通用示意图，可替换成你的截图或录屏。</text>
+    <rect x="710" y="246" width="648" height="72" rx="16" fill="#22252b"/>
+    <text x="744" y="291" font-size="22" fill="#f4f4f5">先展示完整界面，再突出其中一张资料卡。</text>
+    <rect x="360" y="375" width="650" height="115" rx="16" fill="#f0f2ef"/>
+    <text x="392" y="424" font-size="22" fill="#353b3c">前景保持清晰，后方界面退后并虚化。</text>
+    <text x="392" y="461" font-size="18" fill="#858b8f">文字仅作示意，不代表实际产品或对话。</text>
+    <rect x="354" y="704" width="1022" height="58" rx="18" fill="#f0f2ef"/>
+    <text x="382" y="741" font-size="18" fill="#a0a4a7">替换这张完整界面素材…</text>
+    <circle cx="1346" cy="733" r="17" fill="#252831"/>
+    <text x="34" y="776" font-size="14" fill="#a2a5a7" letter-spacing="1">通用示意 · 请替换素材</text>
+  </g>
+</svg>

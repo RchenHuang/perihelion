@@ -1,0 +1,137 @@
+# 改动规则:只加不减,拿不准先开 issue。
+# 系统杂物
+.DS_Store
+
+# 依赖与构建产物
+node_modules/
+.cache/
+motion-playground/dist/
+
+# 导出产物(透明 MOV/WebM/PNG 序列,动辄数 GB)
+motion-playground/exports/
+
+# 视频素材:源片、demo 录屏都不进仓库(体积大,GitHub 单文件限 100MB)
+*.mp4
+*.mov
+*.webm
+*.m4v
+
+# 本地日志
+*.log
+
+# 每期进度状态(个人工作文件,不进仓库)
+**/STATUS.md
+
+# skill 的个人偏好规则(公共版 SKILL.md 在仓库里,个人经验不上传)
+.claude/skills/overlay-fx-generator/经验规则.md
+
+# 自己生成的编排文件只留本地
+/overlay*.json
+
+# 临时截图脚本
+motion-playground/_*.mjs
+
+# 字体不随仓库分发:中文字体的授权条款各不相同,多数「免费商用」并不包含
+# 「随软件再分发」。本地丢进去照常用(Studio 下拉里还在),只是不进仓库。
+motion-playground/src/assets/fonts/*
+!motion-playground/src/assets/fonts/README.md
+
+# 演示素材:仓库只带内置示例必需的编排和字幕。
+# 历次工作留下的截图/照片(含他人肖像、群聊截图)本地保留但不进仓库、不随开源分发
+motion-playground/public/demo/*
+!motion-playground/public/demo/demo-overlay.json
+!motion-playground/public/demo/demo.srt
+!motion-playground/public/demo/README.txt
+
+# 第三方品牌 logo:本地演示照常用,不随开源分发(simple-icons 的 35 个 SVG 是 CC0,留在仓库)
+motion-playground/public/logos/*.png
+
+# 音效文件不随仓库分发(免费音效多数禁止把音频本身当素材库再发布),只留说明
+motion-playground/public/sfx/*
+!motion-playground/public/sfx/README.md
+
+# Agent Skill 的个人偏好(只留本机)
+.claude/skills/overlay-fx-generator/我的偏好.md
+.agents/skills/overlay-fx-generator/经验规则.md
+.agents/skills/overlay-fx-generator/我的偏好.md
+.codebuddy/skills/overlay-fx-generator/经验规则.md
+.codebuddy/skills/overlay-fx-generator/我的偏好.md
+.workbuddy/skills/overlay-fx-generator/经验规则.md
+.workbuddy/skills/overlay-fx-generator/我的偏好.md
+
+# 本地动效记忆、口播案例与模型密钥
+/motion-playground/.memory/
+
+# GitHub publication: local credentials and private runtime data at any depth
+.env
+.env.*
+!.env.example
+!.env.*.example
+.npmrc
+.pypirc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+**/.memory/
+**/.memory-*/
+**/.observability/
+**/.observability-*/
+**/.promptfoo/
+**/.codex/
+**/.pi/
+**/.ssh/
+**/auth.json
+**/credentials.json
+**/model-config.json
+**/memory.models.json
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.db-*
+__pycache__/
+*.py[cod]
+.venv/
+
+# Personal source archives and projects; installed effect code stays in src/effects/imported
+/effect-warehouse/
+/projects/
+
+# Captured originals are local references, not public demo assets
+/motion-playground/public/motion-imports/miniature-pack/narrative/reference-*.png
+/motion-playground/public/motion-imports/media-showcase/reference-*
+/motion-playground/public/motion-imports/market-reaction/assets/report.png
+
+# Additional private account/runtime aliases
+**/.aws/
+**/.memory.*/
+**/.observability.*/
+
+# Private data-platform state and generated browser/model reports
+**/reports/
+**/.midscene/
+**/midscene_run/
+**/data-platform/
+
+# OrenCut's upstream preview clips are intentional reference assets.
+!/motion-playground/public/orencut/previews/[0-9][0-9].mp4
+# The original editable archives restore local, separately licensed media.
+/motion-playground/public/orencut/public/*
+!/motion-playground/public/orencut/public/illustrations/
+/motion-playground/public/orencut/public/illustrations/*
+!/motion-playground/public/orencut/public/illustrations/app.svg
+!/motion-playground/public/orencut/public/illustrations/code.svg
+!/motion-playground/public/orencut/public/illustrations/cover.svg
+!/motion-playground/public/orencut/public/illustrations/dashboard.svg
+!/motion-playground/public/orencut/public/illustrations/data-dark.svg
+!/motion-playground/public/orencut/public/illustrations/document.svg
+!/motion-playground/public/orencut/public/illustrations/map.svg
+!/motion-playground/public/orencut/public/illustrations/phone.svg
+!/motion-playground/public/orencut/public/illustrations/photo.svg
+!/motion-playground/public/orencut/public/illustrations/timeline.svg
+/motion-playground/public/orencut/licenses/
+/motion-playground/public/orencut/visual-assets.lock.json
+/motion-playground/public/orencut/.visual-import-*/
+/motion-playground/public/orencut/out/

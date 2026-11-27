@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>OrenCut 动效组件库</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #242129;
+      background: #f5f4f0;
+      --paper: #fff;
+      --ink: #242129;
+      --muted: #65616e;
+      --line: #dedae1;
+      --accent: #6038bf;
+      --soft-accent: #eee8fb;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    button, input { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button { cursor: pointer; }
+    button:focus-visible, a:focus-visible, input:focus-visible, video:focus-visible {
+      outline: 3px solid #8a62e7;
+      outline-offset: 3px;
+    }
+    button:disabled { cursor: default; }
+    .page { width: min(1340px, calc(100% - 88px)); margin: auto; padding: 59px 0 70px; }
+    .intro {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 31px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 {
+      margin: 0;
+      font-weight: 800;
+      font-size: clamp(32px, 4.2vw, 59px);
+      letter-spacing: -.059em;
+      line-height: 1.08;
+    }
+    .intro p { margin: 15px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .search { position: relative; width: min(100%, 312px); flex: 0 0 auto; }
+    .search input {
+      width: 100%;
+      height: 46px;
+      padding: 0 14px 0 44px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 14px;
+    }
+    .search input::placeholder { color: #75717c; }
+    .search::before {
+      content: "";
+      position: absolute;
+      z-index: 1;
+      left: 17px;
+      top: 14px;
+      width: 13px;
+      height: 13px;
+      border: 1.5px solid #75717c;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .search::after {
+      content: "";
+      position: absolute;
+      z-index: 1;
+      left: 27px;
+      top: 26px;
+      width: 7px;
+      height: 1.5px;
+      border-radius: 1px;
+      background: #75717c;
+      transform: rotate(47deg);
+      pointer-events: none;
+    }
+    .toolbar { display: flex; align-items: center; gap: 15px; padding: 19px 0 22px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 7px; }
+    .filter {
+      padding: 8px 13px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      background: transparent;
+      color: #56515f;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    .filter:hover { background: #eae7e9; color: var(--ink); }
+    .filter[aria-pressed="true"] { background: var(--ink); color: #fff; font-weight: 650; }
+    .result-count { margin-left: auto; color: var(--muted); font-size: 12px; white-space: nowrap; }
+    .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 21px; }
+    .card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      min-height: 100%;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--paper);
+      color: var(--ink);
+      text-align: left;
+      overflow: hidden;
+      transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+    }
+    .card:hover, .card:focus-visible {
+      border-color: #a789de;
+      box-shadow: 0 12px 30px #34224c14;
+      transform: translateY(-3px);
+    }
+    .preview {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      position: relative;
+      overflow: hidden;
+      background: #29262d;
+      isolation: isolate;
+    }
+    .preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .preview.portrait img { object-fit: contain; background: #15141a; }
+    .preview::after {
+      content: "";
+      position: absolute;
+      inset: 43% 0 0;
+      background: linear-gradient(transparent, #14121b65);
+      pointer-events: none;
+    }
+    .play {
+      display: grid;
+      place-items: center;
+      position: absolute;
+      inset: 50% auto auto 50%;
+      width: 52px;
+      height: 52px;
+      z-index: 1;
+      border: 1px solid #ffffff65;
+      border-radius: 50%;
+      background: #1a1628bd;
+      box-shadow: 0 5px 22px #100b2549;
+      transform: translate(-50%, -50%);
+      transition: background .18s ease, scale .18s ease;
+    }
+    .play::after {
+      content: "";
+      margin-left: 3px;
+      border: 8px solid transparent;
+      border-right: 0;
+      border-left: 13px solid #fff;
+    }
+    .card:hover .play, .card:focus-visible .play { background: var(--accent); scale: 1.1; }
+    .preview-duration {
+      z-index: 1;
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      padding: 4px 7px;
+      border-radius: 5px;
+      background: #17141eda;
+      color: #fff;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      line-height: 1;
+    }
+    .card-copy { display: grid; gap: 8px; padding: 15px 16px 16px; }
+    .card-title { font-size: clamp(15px, 1.43vw, 19px); line-height: 1.35; font-weight: 760; }
+    .card-meta { color: var(--muted); font-size: 12px; line-height: 1.5; }
+    .empty { padding: 60px 18px; text-align: center; color: var(--muted); }
+    .empty[hidden], [hidden] { display: none; }
+    dialog {
+      width: min(1190px, calc(100% - 48px));
+      max-height: calc(100% - 44px);
+      padding: 0;
+      border: 1px solid #e1dce6;
+      border-radius: 18px;
+      color: var(--ink);
+      background: var(--paper);
+      box-shadow: 0 26px 80px #15101a55;
+    }
+    dialog::backdrop { background: #211a2ed1; backdrop-filter: blur(5px); }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 14px;
+      padding: 21px 23px 17px;
+      border-bottom: 1px solid #eeebf0;
+    }
+    .modal-group { color: var(--accent); font-size: 12px; font-weight: 680; margin: 0 0 7px; }
+    .modal-head h2 { margin: 0; font-size: clamp(21px, 3vw, 31px); line-height: 1.19; letter-spacing: -.035em; }
+    .modal-actions { display: flex; gap: 6px; flex: 0 0 auto; }
+    .icon-btn {
+      width: 37px;
+      height: 37px;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 22px;
+      line-height: 1;
+    }
+    .icon-btn:hover:not(:disabled) { background: var(--soft-accent); border-color: #b69deb; }
+    .icon-btn:disabled { opacity: .3; }
+    .modal-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(205px, 265px); gap: 22px; padding: 22px 23px 24px; }
+    .modal-media { position: relative; min-width: 0; }
+    .modal-media video {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      background: #17151b;
+      border-radius: 10px;
+    }
+    .media-error { margin: 9px 0 0; color: #9c2839; font-size: 13px; }
+    .modal-detail { min-width: 0; }
+    .timing { margin: 0 0 8px; font-size: 15px; color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+    .note { margin: 13px 0 18px; color: #504b58; font-size: 13px; line-height: 1.68; overflow-wrap: anywhere; }
+    .source-title { margin: 20px 0 8px; font-size: 13px; font-weight: 760; }
+    .detail-links { display: flex; gap: 4px 12px; flex-wrap: wrap; }
+    .sources { list-style: none; display: grid; gap: 8px; margin: 0; padding: 0; }
+    .source-name, .plain-link {
+      color: var(--accent);
+      font-size: 13px;
+      line-height: 1.5;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+    span.source-name { text-decoration: none; }
+    .line { color: var(--muted); font-size: 12px; margin-left: 5px; }
+    .source-copy {
+      margin: 5px 0 0;
+      padding: 4px 7px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: var(--paper);
+      color: #55416f;
+      font-size: 11px;
+    }
+    .source-copy:hover { background: var(--soft-accent); }
+    .source-path {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font: 11px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace;
+      overflow-wrap: anywhere;
+      user-select: all;
+    }
+    .source-path[hidden] { display: none; }
+    @media (max-width: 980px) {
+      .page { width: calc(100% - 54px); padding-top: 41px; }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 760px) {
+      dialog { width: calc(100% - 28px); max-height: calc(100% - 25px); }
+      .modal-body { grid-template-columns: 1fr; gap: 16px; padding: 15px 17px 22px; }
+      .modal-head { padding: 16px 17px 13px; }
+    }
+    @media (max-width: 570px) {
+      .page { width: calc(100% - 32px); padding: 28px 0 45px; }
+      .intro { align-items: stretch; flex-direction: column; gap: 16px; padding-bottom: 18px; }
+      .intro p { margin-top: 10px; font-size: 14px; }
+      .search { width: 100%; }
+      .toolbar { align-items: start; padding: 15px 0 16px; flex-direction: column; gap: 7px; }
+      .result-count { margin-left: 2px; }
+      .filters { gap: 2px; }
+      .filter { padding: 7px 9px; }
+      .gallery { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+      .card-copy { padding: 12px 13px; }
+      .card-title { font-size: 17px; }
+      .icon-btn { width: 31px; height: 34px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0s !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <div>
+        <h1>OrenCut 动效组件库</h1>
+        <p>点击画面，播放静音动效并查看可编辑源码。</p>
+      </div>
+      <div class="search">
+        <input id="search" type="search" aria-label="搜索动效" placeholder="搜索动效、期数或源码" autocomplete="off">
+      </div>
+    </header>
+    <div class="toolbar">
+      <div id="filters" class="filters" role="group" aria-label="按动效类别筛选"></div>
+      <span id="result-count" class="result-count" role="status"></span>
+    </div>
+    <section id="gallery" class="gallery" aria-label="动效片段"></section>
+    <p id="empty" class="empty" hidden>没有找到匹配的动效。</p>
+  </main>
+  <dialog id="player" aria-labelledby="player-title">
+    <div class="modal-head">
+      <div>
+        <p id="player-group" class="modal-group"></p>
+        <h2 id="player-title"></h2>
+      </div>
+      <div class="modal-actions">
+        <button id="previous" class="icon-btn" type="button" aria-label="上一个片段" title="上一个片段">‹</button>
+        <button id="next" class="icon-btn" type="button" aria-label="下一个片段" title="下一个片段">›</button>
+        <button id="dismiss" class="icon-btn" type="button" aria-label="关闭播放窗口" title="关闭播放窗口">×</button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-media">
+        <video id="video" controls muted playsinline preload="metadata" aria-label="动效片段"></video>
+        <p id="media-error" class="media-error" hidden>浏览器无法播放这个片段。 <a id="fallback" class="plain-link" target="_blank" rel="noopener">打开 MP4 文件</a></p>
+      </div>
+      <aside class="modal-detail" aria-label="片段详情">
+        <p id="timing" class="timing"></p>
+        <p id="note" class="note"></p>
+        <div id="source-block">
+          <h3 class="source-title">对应源码</h3>
+          <ul id="sources" class="sources"></ul>
+        </div>
+      </aside>
+    </div>
+  </dialog>
+  <script type="application/json" id="catalog-data">[{"id":"01","slot":"04","group":"缩略图墙与选中卡移动","title":"斜向缩略图墙、标题逐字落下，标题移到左侧让出图表","start":"0:00.833","end":"0:07.033","seconds":6.2,"portrait":false,"poster":"previews/01.jpg","video":"previews/01.mp4","sources":[{"label":"斜向墙","file":"src/Wall.tsx","symbol":"LANES","line":25,"url":"source/04/src/Wall.tsx.html#L25"},{"label":"落字","file":"src/Prelude.tsx","symbol":"Headline","line":24,"url":"source/04/src/Prelude.tsx.html#L24"},{"label":"标题移位与图表","file":"src/Prelude.tsx","symbol":"Analytics","line":84,"url":"source/04/src/Prelude.tsx.html#L84"}],"note":"Remotion Studio 合成 Motion01 · 30 fps","version":"静音版"},{"id":"02","slot":"04","group":"缩略图墙与选中卡移动","title":"双墙切入，右侧计数跟着长满","start":"2:27.933","end":"2:30.733","seconds":2.8,"portrait":false,"poster":"previews/02.jpg","video":"previews/02.mp4","sources":[{"label":"作品墙与计数","file":"src/full/c/voice.tsx","symbol":"TileWall","line":74,"url":"source/04/src/full/c/voice.tsx.html#L74"}],"note":"Remotion Studio 合成 Motion02 · 30 fps","version":"静音版"},{"id":"03","slot":"05","group":"缩略图墙与选中卡移动","title":"画面缩到右下，回到 3×3 卡墙","start":"2:03.533","end":"2:06.300","seconds":2.7666666666666666,"portrait":false,"poster":"previews/03.jpg","video":"previews/03.mp4","sources":[{"label":"卡墙收束","file":"src/front.tsx","symbol":"Closing","line":163,"url":"source/05/src/front.tsx.html#L163"}],"note":"Remotion Studio 合成 Motion03 · 30 fps","version":"静音版"},{"id":"04","slot":"10","group":"缩略图墙与选中卡移动","title":"倒序快闪后落成宽首卡＋3×3，首卡接入正片","start":"0:00.000","end":"0:09.267","seconds":9.266666666666667,"portrait":true,"poster":"previews/04.jpg","video":"previews/04.mp4","sources":[{"label":"Flash","file":"src/ranking.tsx","symbol":"Flash","line":40,"url":"source/10/src/ranking.tsx.html#L40"},{"label":"Board","file":"src/ranking.tsx","symbol":"Board","line":73,"url":"source/10/src/ranking.tsx.html#L73"},{"label":"RankIntro","file":"src/ranking.tsx","symbol":"RankIntro","line":110,"url":"source/10/src/ranking.tsx.html#L110"}],"note":"Remotion Studio 合成 Motion04 · 30 fps","version":"静音版"},{"id":"23","slot":"01","group":"缩略图墙与选中卡移动","title":"斜向缩略图墙分排滑动，标题逐字落下","start":"0:00.000","end":"0:09.467","seconds":9.466666666666667,"portrait":false,"poster":"previews/23.jpg","video":"previews/23.mp4","sources":[{"label":"背景墙","file":"src/Intro.tsx","symbol":"FilmWall","line":114,"url":"source/01/src/Intro.tsx.html#L114"},{"label":"开场标题与滚数","file":"src/Intro.tsx","symbol":"Opening","line":150,"url":"source/01/src/Intro.tsx.html#L150"}],"note":"Remotion Studio 合成 Motion23 · 30 fps","version":"静音版"},{"id":"05","slot":"04","group":"章节落版与双行大字","title":"黑栏推进、紫色大章节号落下、白页标题揭示","start":"0:28.567","end":"0:30.533","seconds":1.9666666666666666,"portrait":false,"poster":"previews/05.jpg","video":"previews/05.mp4","sources":[{"label":"AccountChapter","file":"src/Cost.tsx","symbol":"AccountChapter","line":179,"url":"source/04/src/Cost.tsx.html#L179"},{"label":"续到正文","file":"src/full/a/accounts.tsx","symbol":"AChapter","line":8,"url":"source/04/src/full/a/accounts.tsx.html#L8"}],"note":"Remotion Studio 合成 Motion05 · 30 fps","version":"静音版"},{"id":"06","slot":"08","group":"章节落版与双行大字","title":"片尾金字提问，CTA 定格后退光","start":"4:12.167","end":"4:19.433","seconds":7.266666666666667,"portrait":false,"poster":"previews/06.jpg","video":"previews/06.mp4","sources":[{"label":"片尾布局","file":"src/late.tsx","symbol":"Late","line":3,"url":"source/08/src/late.tsx.html#L3"},{"label":"全局字幕与叠层","file":"src/visual.tsx","symbol":"VisualScene","line":29,"url":"source/08/src/visual.tsx.html#L29"}],"note":"Remotion Studio 合成 Motion06 · 30 fps","version":"静音版"},{"id":"07","slot":"09","group":"章节落版与双行大字","title":"白字先出，金字再出，交给片尾问答","start":"7:59.967","end":"8:02.967","seconds":3.0,"portrait":false,"poster":"previews/07.jpg","video":"previews/07.mp4","sources":[{"label":"宣言双行字","file":"src/feature.tsx","symbol":"Feature","line":140,"url":"source/09/src/feature.tsx.html#L140"}],"note":"Remotion Studio 合成 Motion07 · 30 fps","version":"静音版"},{"id":"24","slot":"02","group":"章节落版与双行大字","title":"白底黑胶囊上移，双卡入场后翻面","start":"0:23.600","end":"0:29.033","seconds":5.433333333333334,"portrait":false,"poster":"previews/24.jpg","video":"previews/24.mp4","sources":[{"label":"胶囊与双卡","file":"src/early.tsx","symbol":"Fault","line":101,"url":"source/02/src/early.tsx.html#L101"}],"note":"Remotion Studio 合成 Motion24 · 30 fps","version":"静音版"},{"id":"25","slot":"02","group":"章节落版与双行大字","title":"判断大字分拍切换，划线让出紫色结论","start":"2:37.167","end":"2:42.000","seconds":4.833333333333333,"portrait":false,"poster":"previews/25.jpg","video":"previews/25.mp4","sources":[{"label":"大字和结论","file":"src/late.tsx","symbol":"Judgment","line":120,"url":"source/02/src/late.tsx.html#L120"}],"note":"Remotion Studio 合成 Motion25 · 30 fps","version":"静音版"},{"id":"30","slot":"07","group":"章节落版与双行大字","title":"黑金 Skill 名牌，六枚工序标签逐项点亮","start":"0:47.233","end":"0:52.533","seconds":5.3,"portrait":false,"poster":"previews/30.jpg","video":"previews/30.mp4","sources":[{"label":"斜体渐变与工序标签","file":"src/early.tsx","symbol":"Skill","line":92,"url":"source/07/src/early.tsx.html#L92"}],"note":"Remotion Studio 合成 Motion30 · 30 fps","version":"静音版"},{"id":"08","slot":"02","group":"滚数、环形进度与图表","title":"暗底画板与时间轴大数字快速滚动","start":"0:00.000","end":"0:01.800","seconds":1.8,"portrait":false,"poster":"previews/08.jpg","video":"previews/08.mp4","sources":[{"label":"开场舞台与滚数","file":"src/early.tsx","symbol":"Opening","line":7,"url":"source/02/src/early.tsx.html#L7"},{"label":"数值表","file":"src/graphics.tsx","symbol":"playValues","line":143,"url":"source/02/src/graphics.tsx.html#L143"}],"note":"Remotion Studio 合成 Motion08 · 30 fps","version":"静音版"},{"id":"09","slot":"04","group":"滚数、环形进度与图表","title":"金额滚数与三段轨道依次填满","start":"1:52.333","end":"1:59.400","seconds":7.066666666666666,"portrait":false,"poster":"previews/09.jpg","video":"previews/09.mp4","sources":[{"label":"金额轨道","file":"src/full/b/Amount.tsx","symbol":"CostTimelineB","line":13,"url":"source/04/src/full/b/Amount.tsx.html#L13"},{"label":"金额舞台","file":"src/full/b/Amount.tsx","symbol":"AmountB","line":49,"url":"source/04/src/full/b/Amount.tsx.html#L49"},{"label":"金额时钟","file":"src/full/b/timing.ts","symbol":"tenMinuteCents","line":37,"url":"source/04/src/full/b/timing.ts.html#L37"}],"note":"Remotion Studio 合成 Motion09 · 30 fps","version":"静音版"},{"id":"10","slot":"04","group":"滚数、环形进度与图表","title":"账单滚入、左移，右侧接结论","start":"2:45.333","end":"2:54.667","seconds":9.333333333333334,"portrait":false,"poster":"previews/10.jpg","video":"previews/10.mp4","sources":[{"label":"账单动效","file":"src/full/c/settlement.tsx","symbol":"Receipt","line":15,"url":"source/04/src/full/c/settlement.tsx.html#L15"},{"label":"场景接续","file":"src/full/c/settlement.tsx","symbol":"Conclusion","line":62,"url":"source/04/src/full/c/settlement.tsx.html#L62"}],"note":"Remotion Studio 合成 Motion10 · 30 fps","version":"静音版"},{"id":"11","slot":"05","group":"滚数、环形进度与图表","title":"紫色进度环随右侧数字滚动","start":"0:27.533","end":"0:32.667","seconds":5.133333333333334,"portrait":false,"poster":"previews/11.jpg","video":"previews/11.mp4","sources":[{"label":"进度环与数值","file":"src/front.tsx","symbol":"Ring","line":123,"url":"source/05/src/front.tsx.html#L123"},{"label":"右侧放置","file":"src/front.tsx","symbol":"Robots","line":134,"url":"source/05/src/front.tsx.html#L134"}],"note":"Remotion Studio 合成 Motion11 · 30 fps","version":"静音版"},{"id":"12","slot":"05","group":"滚数、环形进度与图表","title":"先出黑色基准条，再出紫色对照条和旁注","start":"0:47.267","end":"0:51.467","seconds":4.2,"portrait":false,"poster":"previews/12.jpg","video":"previews/12.mp4","sources":[{"label":"成本对照条","file":"src/middle.tsx","symbol":"Cost","line":52,"url":"source/05/src/middle.tsx.html#L52"}],"note":"Remotion Studio 合成 Motion12 · 30 fps","version":"静音版"},{"id":"13","slot":"07","group":"滚数、环形进度与图表","title":"左折线逐段绘制，右侧四条价格依次点亮","start":"3:45.467","end":"4:02.200","seconds":16.733333333333334,"portrait":false,"poster":"previews/13.jpg","video":"previews/13.mp4","sources":[{"label":"PriceChart","file":"src/late.tsx","symbol":"PriceChart","line":97,"url":"source/07/src/late.tsx.html#L97"}],"note":"Remotion Studio 合成 Motion13 · 30 fps","version":"静音版"},{"id":"14","slot":"08","group":"滚数、环形进度与图表","title":"黑金面板内蓝红双横条先后伸长","start":"0:12.033","end":"0:19.000","seconds":6.966666666666667,"portrait":false,"poster":"previews/14.jpg","video":"previews/14.mp4","sources":[{"label":"财务双条","file":"src/early.tsx","symbol":"Early","line":7,"url":"source/08/src/early.tsx.html#L7"}],"note":"Remotion Studio 合成 Motion14 · 30 fps","version":"静音版"},{"id":"15","slot":"08","group":"滚数、环形进度与图表","title":"七柱横排，末柱跳升、滚数并亮金签","start":"2:06.833","end":"2:11.133","seconds":4.3,"portrait":false,"poster":"previews/15.jpg","video":"previews/15.mp4","sources":[{"label":"单柱聚焦","file":"src/loss-charts.tsx","symbol":"QuarterlyLoss","line":37,"url":"source/08/src/loss-charts.tsx.html#L37"},{"label":"数值关键帧","file":"src/finance.ts","symbol":"quarterlyLossMillions","line":9,"url":"source/08/src/finance.ts.html#L9"}],"note":"Remotion Studio 合成 Motion15 · 30 fps","version":"静音版"},{"id":"16","slot":"09","group":"滚数、环形进度与图表","title":"蓝金横条榜，榜首单独增长和滚数","start":"6:03.033","end":"6:11.067","seconds":8.033333333333333,"portrait":false,"poster":"previews/16.jpg","video":"previews/16.mp4","sources":[{"label":"横条榜","file":"src/graphs.tsx","symbol":"survey","line":10,"url":"source/09/src/graphs.tsx.html#L10"},{"label":"榜首数值","file":"src/graphs.tsx","symbol":"Bars","line":13,"url":"source/09/src/graphs.tsx.html#L13"}],"note":"Remotion Studio 合成 Motion16 · 30 fps","version":"静音版"},{"id":"27","slot":"03","group":"滚数、环形进度与图表","title":"竖屏蓝白斜体大数字滚到 1000，黄签补入","start":"0:05.767","end":"0:07.550","seconds":1.7833333333333334,"portrait":true,"poster":"previews/27.jpg","video":"previews/27.mp4","sources":[{"label":"滚数场景","file":"src/Charts.tsx","symbol":"FundingHook","line":120,"url":"source/03/src/Charts.tsx.html#L120"},{"label":"蓝白数字","file":"src/Charts.tsx","symbol":"OpeningAmount","line":84,"url":"source/03/src/Charts.tsx.html#L84"}],"note":"Remotion Studio 合成 Motion27 · 60 fps","version":"静音版"},{"id":"31","slot":"07","group":"滚数、环形进度与图表","title":"奶金额三列独立翻滚，美元单位后入场","start":"0:52.533","end":"0:56.233","seconds":3.7,"portrait":false,"poster":"previews/31.jpg","video":"previews/31.mp4","sources":[{"label":"金额卡和单位","file":"src/early.tsx","symbol":"LaunchReel","line":210,"url":"source/07/src/early.tsx.html#L210"},{"label":"独立数字轮","file":"src/early.tsx","symbol":"RevenueWheels","line":183,"url":"source/07/src/early.tsx.html#L183"}],"note":"Remotion Studio 合成 Motion31 · 30 fps","version":"静音版"},{"id":"17","slot":"05","group":"素材缩窗、文件聚焦与空间定位","title":"全屏素材缩成左窗，右侧浮层入场，两层一起下移","start":"0:13.267","end":"0:15.533","seconds":2.2666666666666666,"portrait":false,"poster":"previews/17.jpg","video":"previews/17.mp4","sources":[{"label":"缩窗与信息卡","file":"src/front.tsx","symbol":"Genie","line":78,"url":"source/05/src/front.tsx.html#L78"}],"note":"Remotion Studio 合成 Motion17 · 30 fps","version":"静音版"},{"id":"18","slot":"08","group":"素材缩窗、文件聚焦与空间定位","title":"模糊文件渐清、黄色横框扫出证据","start":"0:08.567","end":"0:12.033","seconds":3.466666666666667,"portrait":false,"poster":"previews/18.jpg","video":"previews/18.mp4","sources":[{"label":"文件聚焦","file":"src/early.tsx","symbol":"Early","line":7,"url":"source/08/src/early.tsx.html#L7"}],"note":"Remotion Studio 合成 Motion18 · 30 fps","version":"静音版"},{"id":"19","slot":"09","group":"素材缩窗、文件聚焦与空间定位","title":"地图固定，楼层与 L3 金签逐层定位","start":"0:51.900","end":"0:58.367","seconds":6.466666666666667,"portrait":false,"poster":"previews/19.jpg","video":"previews/19.mp4","sources":[{"label":"地图视角","file":"src/map.tsx","symbol":"MapScene","line":138,"url":"source/09/src/map.tsx.html#L138"},{"label":"楼层标签","file":"src/map.tsx","symbol":"FloorMarker","line":128,"url":"source/09/src/map.tsx.html#L128"}],"note":"Remotion Studio 合成 Motion19 · 30 fps","version":"静音版"},{"id":"26","slot":"03","group":"素材缩窗、文件聚焦与空间定位","title":"竖屏画面固定，红色新闻条贴边揭示","start":"0:00.400","end":"0:01.350","seconds":0.95,"portrait":true,"poster":"previews/26.jpg","video":"previews/26.mp4","sources":[{"label":"红色信息条","file":"src/Charts.tsx","symbol":"OpeningBanStrip","line":20,"url":"source/03/src/Charts.tsx.html#L20"},{"label":"场景路由","file":"src/Stage.tsx","symbol":"Support","line":69,"url":"source/03/src/Stage.tsx.html#L69"}],"note":"Remotion Studio 合成 Motion26 · 60 fps","version":"静音版"},{"id":"32","slot":"09","group":"素材缩窗、文件聚焦与空间定位","title":"标签矩阵散开，中央问号渐显","start":"0:00.000","end":"0:03.733","seconds":3.7333333333333334,"portrait":false,"poster":"previews/32.jpg","video":"previews/32.mp4","sources":[{"label":"标签与问号","file":"src/feature.tsx","symbol":"Opener","line":69,"url":"source/09/src/feature.tsx.html#L69"}],"note":"Remotion Studio 合成 Motion32 · 30 fps","version":"静音版"},{"id":"33","slot":"09","group":"素材缩窗、文件聚焦与空间定位","title":"工具地图镜头拉远，一楼随讲解点亮","start":"0:58.233","end":"1:02.500","seconds":4.266666666666667,"portrait":false,"poster":"previews/33.jpg","video":"previews/33.mp4","sources":[{"label":"地图镜头与高亮","file":"src/map.tsx","symbol":"MapScene","line":138,"url":"source/09/src/map.tsx.html#L138"},{"label":"楼层指示","file":"src/map.tsx","symbol":"FloorMarker","line":128,"url":"source/09/src/map.tsx.html#L128"}],"note":"Remotion Studio 合成 Motion33 · 30 fps","version":"静音版"},{"id":"20","slot":"04","group":"列表、引文与投票逐项揭示","title":"四行受众先列出，单行贴边，示例随焦点换","start":"3:59.333","end":"4:07.500","seconds":8.166666666666666,"portrait":false,"poster":"previews/20.jpg","video":"previews/20.mp4","sources":[{"label":"受众列表","file":"src/full/SegmentE.tsx","symbol":"audience","line":105,"url":"source/04/src/full/SegmentE.tsx.html#L105"},{"label":"选中行与示例","file":"src/full/SegmentE.tsx","symbol":"AudiencePanel","line":152,"url":"source/04/src/full/SegmentE.tsx.html#L152"}],"note":"Remotion Studio 合成 Motion20 · 30 fps","version":"静音版"},{"id":"21","slot":"08","group":"列表、引文与投票逐项揭示","title":"黑金引文板先入，两行引文按拍揭示","start":"2:11.133","end":"2:15.467","seconds":4.333333333333333,"portrait":false,"poster":"previews/21.jpg","video":"previews/21.mp4","sources":[{"label":"引文板","file":"src/middle.tsx","symbol":"Quote","line":8,"url":"source/08/src/middle.tsx.html#L8"},{"label":"全局叠层","file":"src/visual.tsx","symbol":"VisualScene","line":29,"url":"source/08/src/visual.tsx.html#L29"}],"note":"Remotion Studio 合成 Motion21 · 30 fps","version":"静音版"},{"id":"22","slot":"10","group":"列表、引文与投票逐项揭示","title":"十张投票卡交错滑入两列五行","start":"3:20.567","end":"3:23.067","seconds":2.5,"portrait":true,"poster":"previews/22.jpg","video":"previews/22.mp4","sources":[{"label":"Poll","file":"src/ranking.tsx","symbol":"Poll","line":159,"url":"source/10/src/ranking.tsx.html#L159"}],"note":"Remotion Studio 合成 Motion22 · 30 fps","version":"静音版"},{"id":"28","slot":"06","group":"列表、引文与投票逐项揭示","title":"竖屏双数字滚动，六格角色卡依次亮起","start":"0:39.800","end":"0:43.100","seconds":3.3,"portrait":true,"poster":"previews/28.jpg","video":"previews/28.mp4","sources":[{"label":"角色列表","file":"src/early.tsx","symbol":"GameRoles","line":53,"url":"source/06/src/early.tsx.html#L53"}],"note":"Remotion Studio 合成 Motion28 · 30 fps","version":"静音版"},{"id":"29","slot":"06","group":"列表、引文与投票逐项揭示","title":"竖屏流程卡依次打勾，红章落下","start":"3:42.467","end":"3:45.367","seconds":2.9,"portrait":true,"poster":"previews/29.jpg","video":"previews/29.mp4","sources":[{"label":"流程与盖章","file":"src/bookends.tsx","symbol":"Credits","line":128,"url":"source/06/src/bookends.tsx.html#L128"}],"note":"Remotion Studio 合成 Motion29 · 30 fps","version":"静音版"}]</script>
+  <script>
+    (() => {
+      "use strict";
+      const byId = id => document.getElementById(id);
+      const data = JSON.parse(byId("catalog-data").textContent);
+      const gallery = byId("gallery");
+      const filters = byId("filters");
+      const search = byId("search");
+      const dialog = byId("player");
+      const video = byId("video");
+      const previous = byId("previous");
+      const next = byId("next");
+      const dismiss = byId("dismiss");
+      let selectedGroup = "";
+      let visible = [];
+      let active = -1;
+      let activationTarget;
+
+      function make(tag, className, text) {
+        const element = document.createElement(tag);
+        if (className) element.className = className;
+        if (text != null) element.textContent = text;
+        return element;
+      }
+
+      function episodeLabel(slot) {
+        return /^\d+$/.test(String(slot)) ? `第 ${slot} 期` : String(slot);
+      }
+
+      function timeLabel(value) {
+        if (typeof value !== "number" || !Number.isFinite(value)) return String(value ?? "");
+        const minutes = Math.floor(value / 60);
+        const rest = (value % 60).toFixed(2).padStart(5, "0");
+        return `${String(minutes).padStart(2, "0")}:${rest.replace(/\.?0+$/, "")}`;
+      }
+
+      function durationLabel(value) {
+        if (value == null || value === "") return "";
+        if (typeof value === "number" && Number.isFinite(value)) return `${Number(value.toFixed(1))} 秒`;
+        return /[秒s]$/i.test(String(value)) ? String(value) : `${value} 秒`;
+      }
+
+      for (const group of ["", ...new Set(data.map(item => item.group))]) {
+        const button = make("button", "filter", group || "全部");
+        button.type = "button";
+        button.dataset.group = group;
+        button.addEventListener("click", () => {
+          selectedGroup = group;
+          render();
+        });
+        filters.append(button);
+      }
+
+      function makeCard(item, index) {
+        const card = make("button", "card");
+        card.type = "button";
+        card.dataset.id = item.id;
+        card.setAttribute("aria-label", `播放 ${item.title}`);
+        const preview = make("span", item.portrait ? "preview portrait" : "preview");
+        const image = make("img");
+        image.src = item.poster;
+        image.alt = "";
+        image.loading = index < 6 ? "eager" : "lazy";
+        image.decoding = "async";
+        const play = make("span", "play");
+        play.setAttribute("aria-hidden", "true");
+        preview.append(image, play);
+        const length = durationLabel(item.seconds);
+        if (length) preview.append(make("span", "preview-duration", length));
+        const copy = make("span", "card-copy");
+        copy.append(
+          make("span", "card-title", item.title),
+          make("span", "card-meta", [item.group, episodeLabel(item.slot), item.version].filter(Boolean).join(" · "))
+        );
+        card.append(preview, copy);
+        card.addEventListener("click", () => open(index, card));
+        return card;
+      }
+
+      function render() {
+        const terms = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+        visible = data.filter(item => {
+          const searchable = [item.title, item.group, episodeLabel(item.slot), item.version, item.note,
+            ...(item.sources || []).flatMap(source => [source.label, source.symbol, source.file])].join(" ").toLocaleLowerCase();
+          return (!selectedGroup || item.group === selectedGroup) && terms.every(term => searchable.includes(term));
+        });
+        for (const button of filters.children) {
+          button.setAttribute("aria-pressed", String(button.dataset.group === selectedGroup));
+        }
+        gallery.replaceChildren(...visible.map(makeCard));
+        byId("result-count").textContent = `${visible.length} 个组件`;
+        byId("empty").hidden = visible.length > 0;
+      }
+
+      function sourceLink(source) {
+        const item = make("li");
+        const link = make("a", "source-name", source.label);
+        link.title = [source.file, source.symbol].filter(Boolean).join(" · ");
+        link.href = source.url;
+        link.target = "_blank";
+        link.rel = "noopener";
+        item.append(link);
+        if (source.line) item.append(make("span", "line", `第 ${source.line} 行`));
+        return item;
+      }
+
+      function open(index, target) {
+        const item = visible[index];
+        if (!item) return;
+        active = index;
+        if (target) activationTarget = target;
+        byId("player-title").textContent = item.title;
+        byId("player-group").textContent = [item.group, item.version].filter(Boolean).join(" · ");
+        const range = [timeLabel(item.start), timeLabel(item.end)].filter(Boolean).join(" – ");
+        byId("timing").textContent = [episodeLabel(item.slot), range].filter(Boolean).join(" · ");
+        const note = byId("note");
+        note.textContent = item.note || "";
+        note.hidden = !item.note;
+        const sourceItems = (item.sources || []).map(sourceLink);
+        byId("sources").replaceChildren(...sourceItems);
+        byId("source-block").hidden = sourceItems.length === 0;
+        previous.disabled = index === 0;
+        next.disabled = index === visible.length - 1;
+        byId("fallback").href = item.video;
+        byId("media-error").hidden = true;
+        video.poster = item.poster;
+        video.src = item.video;
+        video.setAttribute("aria-label", item.title);
+        if (!dialog.open) {
+          dialog.showModal();
+          document.body.style.overflow = "hidden";
+          dismiss.focus();
+        }
+        video.play().catch(() => {});
+      }
+
+      search.addEventListener("input", render);
+      previous.addEventListener("click", () => open(active - 1));
+      next.addEventListener("click", () => open(active + 1));
+      dismiss.addEventListener("click", () => dialog.close());
+      video.addEventListener("error", () => {
+        byId("media-error").hidden = !dialog.open;
+      });
+      dialog.addEventListener("click", event => {
+        if (event.target !== dialog) return;
+        const box = dialog.getBoundingClientRect();
+        if (event.clientX < box.left || event.clientX > box.right ||
+            event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+      });
+      dialog.addEventListener("keydown", event => {
+        if (event.target === video || event.metaKey || event.ctrlKey || event.altKey) return;
+        if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
+        event.preventDefault();
+        open(active + (event.key === "ArrowLeft" ? -1 : 1));
+      });
+      dialog.addEventListener("close", () => {
+        video.pause();
+        video.removeAttribute("src");
+        video.load();
+        document.body.style.overflow = "";
+        if (activationTarget?.isConnected) activationTarget.focus();
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>

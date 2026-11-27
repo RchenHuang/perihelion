@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+ <rect width="600" height="360" fill="#ded8cd"/>
+ <g fill="#f3f0e7" stroke="#b8ad99" stroke-width="2"><rect x="50" y="63" width="146" height="210" rx="9"/><rect x="227" y="63" width="146" height="210" rx="9"/><rect x="404" y="63" width="146" height="210" rx="9"/></g>
+ <g fill="#b59a58"><circle cx="82" cy="96" r="12"/><circle cx="259" cy="96" r="12"/><circle cx="436" cy="96" r="12"/></g>
+ <g stroke="#17212c" fill="none" stroke-width="6"><path d="M79 156h86M79 177h68M79 198h78M256 156h86M256 177h68M256 198h78M433 156h86M433 177h68M433 198h78"/></g>
+ <text x="28" y="333" fill="#827b70" font-family="monospace" font-size="13" letter-spacing="3">DEMO / REPLACE YOUR IMAGE</text>
+</svg>

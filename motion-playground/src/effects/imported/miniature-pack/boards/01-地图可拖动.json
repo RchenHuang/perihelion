@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "theme": "dark",
+  "projectName": "地图·可拖动原生节点",
+  "duration": 6,
+  "cards": [
+    {
+      "id": "card-地图",
+      "kind": "miniature-map-board",
+      "start": 0,
+      "end": 6,
+      "params": {
+        "nodes": "1.4|书山|book|675|610\n1.4|台灯|lamp|875|465\n3.4|咖啡塔|coffee|1095|550\n3.4|大楼|building|1305|500\n4.1|键盘广场|keyboard|1025|740",
+        "title": ""
+      }
+    }
+  ]
+}

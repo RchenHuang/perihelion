@@ -1,0 +1,16 @@
+{
+  "kind": "miniature-conveyor-flow",
+  "params": {
+    "title": "豆包工作流 · 三步",
+    "eyebrow": "",
+    "showTitle": true,
+    "showBackdrop": false,
+    "missingGear": true,
+    "missingLabel": "缺一枚齿轮",
+    "steps": "定世界|创意设计|sparkles||icon|帮我定一个「微缩王国」的视觉母版，后面所有镜头都以它为准。|微缩王国|0|8.7\n拆镜头|短剧创作|layers||icon|用这个世界拍一部约50秒的短片《最后一枚齿轮》，8个镜头。|50秒,最后一枚齿轮,8|4.3|9.05\n动起来|Seedance 2.5|image||icon|用Seedance 2.5按分镜表批量图生视频，按S01–S08命名打包给我。|S08|5.8|9.4",
+    "focusAt": 2.8,
+    "restoreAt": 7.7,
+    "focusZoom": 1.16,
+    "duration": 12
+  }
+}

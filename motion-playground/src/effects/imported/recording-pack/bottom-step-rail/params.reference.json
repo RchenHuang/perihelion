@@ -1,0 +1,22 @@
+{
+  "steps": "录个屏|找到喜欢的运镜\n下编辑台|GitHub 搜索\n丢给大模型|配上提示词\n拖卡就用|调参导出",
+  "stepAt": "0|0.20|0.55|0.90",
+  "revealDuration": 0.22,
+  "enterDuration": 0.18,
+  "width": 1490,
+  "height": 204,
+  "railY": 800,
+  "radius": 18,
+  "position": "reference",
+  "accent": "#e9a451",
+  "textColor": "#f6f5ef",
+  "panelColor": "#151719",
+  "panelOpacity": 0.5,
+  "trackColor": "#17181a",
+  "stepFontSize": 21,
+  "titleFontSize": 30,
+  "descriptionFontSize": 22,
+  "offsetX": 0,
+  "offsetY": 0,
+  "scale": 1
+}

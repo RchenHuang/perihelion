@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "image-pop-focus",
+  "name": "图片聚焦弹出",
+  "status": "needs_verification",
+  "entry": "src/Frame.tsx",
+  "export_name": "Frame",
+  "params": "params.default.json",
+  "reference_params": "params.reference.json",
+  "controls": "controls.json",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "transparent": true
+  },
+  "duration_seconds": 2,
+  "dependencies": {
+    "react": "19.2.7"
+  },
+  "assets": [
+    "assets/sample-interface.svg"
+  ],
+  "analysis": "analysis.json",
+  "verification": "verification.json",
+  "reference": "reference/index.json",
+  "preview": [
+    "preview/frame-0.33.svg",
+    "preview/frame-0.80.svg",
+    "preview/frame-1.70.svg"
+  ],
+  "source": {
+    "video": "/Users/sgant/Desktop/录屏2026-10-22 12.48.12.mov",
+    "start_seconds": 7,
+    "end_seconds": 9
+  },
+  "integration_notes": [
+    "Frame自己应用offset/scale，宿主适配时避免重复。",
+    "manifest保持needs_verification，待实际统一浏览器QA后再标complete。",
+    "纯时间驱动，无宿主接口或深层相对依赖。"
+  ]
+}

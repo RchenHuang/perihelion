@@ -1,0 +1,7 @@
+@font-face { font-family: FTSans; src:url('../../../public/fonts/FT1006-SC.ttf') format('truetype'); font-style: normal; font-weight: 100 900; font-display:block; }
+@font-face { font-family: FTTitle; src:url('../../../public/fonts/ChakraPetch-BoldItalic.ttf') format('truetype'); font-style: normal; font-weight: 700 900; font-display:block; }
+@font-face { font-family: FTCode; src:url('../../../public/fonts/SourceCodePro-Semibold.ttf') format('truetype'); font-style: normal; font-weight: 400 700; font-display:block; }
+.ft1006-root { width:1080px; height:1920px; position:relative; overflow:hidden; font-family:FTSans,system-ui,sans-serif; -webkit-font-smoothing:antialiased; color:#f8f5ed; }
+.ft1006-root *, .ft1006-root *::after, .ft1006-root *::before { box-sizing:border-box; }
+.ft1006-caption { position:absolute; z-index:20; left:38px; width:1004px; height:74px; top:1337px; display:flex; align-items:center; justify-content:center; text-align:center; font-weight:900; white-space:nowrap; line-height:1.11; color:#fffdf8; letter-spacing:-.35px; text-shadow:0 2px 4px #000, 0 1px 11px #15120dce; -webkit-text-stroke:.65px #191512; }
+.ft1006-caption[data-white='1'] { -webkit-text-stroke:1px #202020; text-shadow:0 2px 8px #000,0 2px 16px #000a; }

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="640" viewBox="0 0 520 640">
+  <rect width="520" height="640" rx="18" fill="#ffffff"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="38" y="46" width="69" height="69" rx="23" fill="#e9e0fd"/>
+    <path d="M59 75l14-12 14 12-14 22z" fill="#9d79f2"/>
+    <text x="130" y="78" font-size="29" font-weight="750" fill="#202127">内容卡</text>
+    <text x="130" y="104" font-family="Menlo, monospace" font-size="12" fill="#999ca3" letter-spacing="3">DETAIL / DEMO</text>
+    <text x="40" y="170" font-size="17" fill="#868b90">当前要展示的细节</text>
+    <rect x="38" y="194" width="444" height="334" rx="14" fill="#f4f5f2" stroke="#e3e6e0"/>
+    <text x="63" y="239" font-size="21" font-weight="650" fill="#3f4549">让当前内容更靠近镜头。</text>
+    <text x="63" y="286" font-size="18" fill="#70767d">背后的整窗可以继续保留，</text>
+    <text x="63" y="320" font-size="18" fill="#70767d">用景深把观看顺序讲清楚。</text>
+    <path d="M64 371h318M64 411h281M64 451h205" stroke="#dfe2dd" stroke-width="10" stroke-linecap="round"/>
+    <rect x="40" y="563" width="89" height="5" rx="2.5" fill="#9d79f2"/>
+    <text x="40" y="604" font-size="15" fill="#a0a4a9">通用示意 · 请替换素材</text>
+  </g>
+</svg>

@@ -1,0 +1,1526 @@
+{
+  "fps": 30,
+  "totalFrames": 5840,
+  "chapters": [
+    {
+      "id": "opening",
+      "start": 0,
+      "end": 284
+    },
+    {
+      "id": "quantity",
+      "start": 284,
+      "end": 611
+    },
+    {
+      "id": "compare",
+      "start": 611,
+      "end": 847
+    },
+    {
+      "id": "chapter01",
+      "start": 847,
+      "end": 894
+    },
+    {
+      "id": "clock",
+      "start": 894,
+      "end": 1281
+    },
+    {
+      "id": "topic",
+      "start": 1281,
+      "end": 1499
+    },
+    {
+      "id": "materials",
+      "start": 1499,
+      "end": 1720
+    },
+    {
+      "id": "script",
+      "start": 1720,
+      "end": 1840
+    },
+    {
+      "id": "wave",
+      "start": 1840,
+      "end": 2044
+    },
+    {
+      "id": "assembly",
+      "start": 2044,
+      "end": 2197
+    },
+    {
+      "id": "review",
+      "start": 2197,
+      "end": 2316
+    },
+    {
+      "id": "publishing",
+      "start": 2316,
+      "end": 2495
+    },
+    {
+      "id": "timeCompare",
+      "start": 2495,
+      "end": 2628
+    },
+    {
+      "id": "chapter02",
+      "start": 2628,
+      "end": 2673
+    },
+    {
+      "id": "news",
+      "start": 2673,
+      "end": 2752
+    },
+    {
+      "id": "rail",
+      "start": 2752,
+      "end": 3024
+    },
+    {
+      "id": "phone",
+      "start": 3024,
+      "end": 3200
+    },
+    {
+      "id": "benefits",
+      "start": 3200,
+      "end": 3423
+    },
+    {
+      "id": "chapter03",
+      "start": 3423,
+      "end": 3463
+    },
+    {
+      "id": "keys",
+      "start": 3463,
+      "end": 3530
+    },
+    {
+      "id": "components",
+      "start": 3530,
+      "end": 3830
+    },
+    {
+      "id": "rules",
+      "start": 3830,
+      "end": 4160
+    },
+    {
+      "id": "chapter04",
+      "start": 4160,
+      "end": 4202
+    },
+    {
+      "id": "audienceList",
+      "start": 4202,
+      "end": 4325
+    },
+    {
+      "id": "team",
+      "start": 4325,
+      "end": 4540
+    },
+    {
+      "id": "labor",
+      "start": 4540,
+      "end": 4644
+    },
+    {
+      "id": "catalog",
+      "start": 4644,
+      "end": 4734
+    },
+    {
+      "id": "genres",
+      "start": 4734,
+      "end": 4885
+    },
+    {
+      "id": "soloTitle",
+      "start": 4885,
+      "end": 4980
+    },
+    {
+      "id": "solo",
+      "start": 4980,
+      "end": 5209
+    },
+    {
+      "id": "editorTitle",
+      "start": 5209,
+      "end": 5288
+    },
+    {
+      "id": "desk",
+      "start": 5288,
+      "end": 5370
+    },
+    {
+      "id": "editor",
+      "start": 5370,
+      "end": 5554
+    },
+    {
+      "id": "replay",
+      "start": 5554,
+      "end": 5674
+    },
+    {
+      "id": "outro",
+      "start": 5674,
+      "end": 5840
+    }
+  ],
+  "brand": [
+    {
+      "start": 0,
+      "end": 284,
+      "mode": "white-outline"
+    },
+    {
+      "start": 284,
+      "end": 886,
+      "mode": "purple"
+    },
+    {
+      "start": 886,
+      "end": 1281,
+      "mode": "white-outline"
+    },
+    {
+      "start": 1281,
+      "end": 2628,
+      "mode": "purple"
+    },
+    {
+      "start": 2628,
+      "end": 3200,
+      "mode": "white"
+    },
+    {
+      "start": 3200,
+      "end": 3423,
+      "mode": "white-outline"
+    },
+    {
+      "start": 3423,
+      "end": 3830,
+      "mode": "purple"
+    },
+    {
+      "start": 3830,
+      "end": 4202,
+      "mode": "white"
+    },
+    {
+      "start": 4202,
+      "end": 5554,
+      "mode": "white-outline"
+    },
+    {
+      "start": 5554,
+      "end": 5840,
+      "mode": "purple"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3,
+      "text": null
+    },
+    {
+      "start": 3,
+      "end": 83,
+      "text": "我用 AI 这个月全自动做了 90 条视频"
+    },
+    {
+      "start": 83,
+      "end": 161,
+      "text": "涨了 3 万粉看完这期你也可以"
+    },
+    {
+      "start": 161,
+      "end": 240,
+      "text": "有兴趣的欢迎评论区扣 FredTalk"
+    },
+    {
+      "start": 240,
+      "end": 284,
+      "text": "什么叫全自动剪辑"
+    },
+    {
+      "start": 284,
+      "end": 285,
+      "text": null
+    },
+    {
+      "start": 285,
+      "end": 360,
+      "text": "我过往 4 个月一共才发 80 期视频"
+    },
+    {
+      "start": 360,
+      "end": 429,
+      "text": "但最近一个月发了 90 期视频"
+    },
+    {
+      "start": 429,
+      "end": 509,
+      "text": "而且每一条的质量都超级超级高"
+    },
+    {
+      "start": 509,
+      "end": 611,
+      "text": "这个东西就是一个量变堆起质变的效果"
+    },
+    {
+      "start": 611,
+      "end": 677,
+      "text": "你看左边是我几个月前的视频"
+    },
+    {
+      "start": 677,
+      "end": 742,
+      "text": "右边是现在 AI 全自动出的"
+    },
+    {
+      "start": 742,
+      "end": 847,
+      "text": "字幕、动画、图表、节奏完全是两个级别"
+    },
+    {
+      "start": 847,
+      "end": 848,
+      "text": null
+    },
+    {
+      "start": 848,
+      "end": 916,
+      "text": "那到底什么叫全自动剪辑"
+    },
+    {
+      "start": 916,
+      "end": 987,
+      "text": "说白了就是我每天只花半个小时"
+    },
+    {
+      "start": 987,
+      "end": 1036,
+      "text": "剩下的全交给 AI"
+    },
+    {
+      "start": 1036,
+      "end": 1087,
+      "text": "它不是跑一整天才出一期"
+    },
+    {
+      "start": 1087,
+      "end": 1187,
+      "text": "而是做完一期就排下一期一期接一期地跑"
+    },
+    {
+      "start": 1187,
+      "end": 1275,
+      "text": "一天能出 5 到 10 期完全不同的视频"
+    },
+    {
+      "start": 1275,
+      "end": 1310,
+      "text": "我一步一步说"
+    },
+    {
+      "start": 1310,
+      "end": 1311,
+      "text": null
+    },
+    {
+      "start": 1311,
+      "end": 1355,
+      "text": "第一步选题"
+    },
+    {
+      "start": 1355,
+      "end": 1422,
+      "text": "AI 每天自己看热点和我的后台数据"
+    },
+    {
+      "start": 1422,
+      "end": 1491,
+      "text": "列出几个选题我点头就行"
+    },
+    {
+      "start": 1491,
+      "end": 1538,
+      "text": "第二步找素材"
+    },
+    {
+      "start": 1538,
+      "end": 1628,
+      "text": "新闻画面、发布会、官方文件、数据图表"
+    },
+    {
+      "start": 1628,
+      "end": 1712,
+      "text": "它自己去搜、去下载再拆成一个个镜头"
+    },
+    {
+      "start": 1712,
+      "end": 1756,
+      "text": "第三步写稿"
+    },
+    {
+      "start": 1756,
+      "end": 1832,
+      "text": "它按我的口吻写好逐字稿我改几句"
+    },
+    {
+      "start": 1832,
+      "end": 1878,
+      "text": "第四步配音和字幕"
+    },
+    {
+      "start": 1878,
+      "end": 1964,
+      "text": "用的是复刻的我自己的声音字幕自动对齐"
+    },
+    {
+      "start": 1964,
+      "end": 2044,
+      "text": "读错的地方自动修掉我连录音都省了"
+    },
+    {
+      "start": 2044,
+      "end": 2089,
+      "text": "第五步剪辑"
+    },
+    {
+      "start": 2089,
+      "end": 2138,
+      "text": "它一句一句给口播配画面"
+    },
+    {
+      "start": 2138,
+      "end": 2200,
+      "text": "挑动画、做图表、生成过场"
+    },
+    {
+      "start": 2200,
+      "end": 2309,
+      "text": "出片前还会自己检查一遍有没有黑屏、闪帧、文字重叠"
+    },
+    {
+      "start": 2309,
+      "end": 2369,
+      "text": "最后封面一次出好几版"
+    },
+    {
+      "start": 2369,
+      "end": 2448,
+      "text": "抖音、B 站、视频号的发布页全部填好"
+    },
+    {
+      "start": 2448,
+      "end": 2495,
+      "text": "我看一遍点发布"
+    },
+    {
+      "start": 2495,
+      "end": 2557,
+      "text": "以前我手动做一期要 20 个小时"
+    },
+    {
+      "start": 2557,
+      "end": 2628,
+      "text": "现在我自己只花 30 分钟"
+    },
+    {
+      "start": 2628,
+      "end": 2673,
+      "text": "举一个最典型的例子"
+    },
+    {
+      "start": 2673,
+      "end": 2737,
+      "text": "前两天黄仁勋辞职的消息一出来"
+    },
+    {
+      "start": 2737,
+      "end": 2811,
+      "text": "我只给它发了一段话就去睡觉了"
+    },
+    {
+      "start": 2811,
+      "end": 2903,
+      "text": "查资料、找原片、写稿、配音、剪辑"
+    },
+    {
+      "start": 2903,
+      "end": 2960,
+      "text": "不到两个小时就全部剪完"
+    },
+    {
+      "start": 2960,
+      "end": 3026,
+      "text": "凌晨两点多它就自己发了出去"
+    },
+    {
+      "start": 3026,
+      "end": 3076,
+      "text": "我应该是抖音上最早一批"
+    },
+    {
+      "start": 3076,
+      "end": 3131,
+      "text": "发这个话题深度分析的博主"
+    },
+    {
+      "start": 3131,
+      "end": 3200,
+      "text": "早上起来一看这条视频已经爆了"
+    },
+    {
+      "start": 3200,
+      "end": 3230,
+      "text": "所以你会发现"
+    },
+    {
+      "start": 3230,
+      "end": 3296,
+      "text": "不管是做事的效率、成片的质量"
+    },
+    {
+      "start": 3296,
+      "end": 3330,
+      "text": "还是出片的速度"
+    },
+    {
+      "start": 3330,
+      "end": 3423,
+      "text": "这套东西都比传统做法快太多了"
+    },
+    {
+      "start": 3423,
+      "end": 3488,
+      "text": "那这么快质量怎么稳住"
+    },
+    {
+      "start": 3488,
+      "end": 3530,
+      "text": "我分享两个关键"
+    },
+    {
+      "start": 3530,
+      "end": 3573,
+      "text": "第一组件"
+    },
+    {
+      "start": 3573,
+      "end": 3655,
+      "text": "我把好看的画面提前做成 400 多个组件"
+    },
+    {
+      "start": 3655,
+      "end": 3762,
+      "text": "就像乐高积木 AI 只负责挑积木、填内容"
+    },
+    {
+      "start": 3762,
+      "end": 3830,
+      "text": "质量的下限一下子就被抬上来了"
+    },
+    {
+      "start": 3830,
+      "end": 3831,
+      "text": null
+    },
+    {
+      "start": 3831,
+      "end": 3871,
+      "text": "第二规则"
+    },
+    {
+      "start": 3871,
+      "end": 3952,
+      "text": "我改它的每一句意见都让它写进手册"
+    },
+    {
+      "start": 3952,
+      "end": 4031,
+      "text": "比如这种廉价特效以后不许再用"
+    },
+    {
+      "start": 4031,
+      "end": 4085,
+      "text": "改得越多它就越懂我"
+    },
+    {
+      "start": 4085,
+      "end": 4160,
+      "text": "到最后我几乎不用开口"
+    },
+    {
+      "start": 4160,
+      "end": 4161,
+      "text": null
+    },
+    {
+      "start": 4161,
+      "end": 4231,
+      "text": "最近有超级多的人来找我学这一套"
+    },
+    {
+      "start": 4231,
+      "end": 4284,
+      "text": "我觉得最适合三类人"
+    },
+    {
+      "start": 4284,
+      "end": 4345,
+      "text": "第一类是工作室和团队"
+    },
+    {
+      "start": 4345,
+      "end": 4384,
+      "text": "以前找外包剪辑"
+    },
+    {
+      "start": 4384,
+      "end": 4449,
+      "text": "一分钟要 150 到 200 块钱"
+    },
+    {
+      "start": 4449,
+      "end": 4532,
+      "text": "自己招一个剪辑师一个月也得 8000 块"
+    },
+    {
+      "start": 4532,
+      "end": 4587,
+      "text": "用上这一套同样的产出"
+    },
+    {
+      "start": 4587,
+      "end": 4641,
+      "text": "至少能省一半的人力"
+    },
+    {
+      "start": 4641,
+      "end": 4710,
+      "text": "而且我给的不只是一套 Skill 和组件库"
+    },
+    {
+      "start": 4710,
+      "end": 4770,
+      "text": "而是一整套复刻的方法"
+    },
+    {
+      "start": 4770,
+      "end": 4835,
+      "text": "财经、职场、Vlog、吃播"
+    },
+    {
+      "start": 4835,
+      "end": 4885,
+      "text": "换一个赛道一样能用"
+    },
+    {
+      "start": 4885,
+      "end": 4982,
+      "text": "第二类是想日更、但没有团队的博主和老板"
+    },
+    {
+      "start": 4982,
+      "end": 5068,
+      "text": "自己不会剪找人剪又费劲质量还一般"
+    },
+    {
+      "start": 5068,
+      "end": 5128,
+      "text": "只发纯口播又没什么人看"
+    },
+    {
+      "start": 5128,
+      "end": 5209,
+      "text": "学会这一套你自己就能很快做出很多内容"
+    },
+    {
+      "start": 5209,
+      "end": 5288,
+      "text": "第三类是 AI 时代想转型的剪辑师"
+    },
+    {
+      "start": 5288,
+      "end": 5370,
+      "text": "以前一帧一帧地剪一期要 7 到 8 个小时"
+    },
+    {
+      "start": 5370,
+      "end": 5450,
+      "text": "现在交给 AI 一天就能做 5 到 10 期"
+    },
+    {
+      "start": 5450,
+      "end": 5554,
+      "text": "你只负责看片提意见收入也会高很多"
+    },
+    {
+      "start": 5554,
+      "end": 5643,
+      "text": "你现在看的这一条从选题、配音到剪辑"
+    },
+    {
+      "start": 5643,
+      "end": 5660,
+      "text": "也全部是由"
+    },
+    {
+      "start": 5660,
+      "end": 5742,
+      "text": "FredTalk 全自动剪辑 Skill 输出的"
+    },
+    {
+      "start": 5742,
+      "end": 5780,
+      "text": "对这套东西感兴趣的"
+    },
+    {
+      "start": 5780,
+      "end": 5816,
+      "text": "评论区扣 FredTalk"
+    },
+    {
+      "start": 5816,
+      "end": 5840,
+      "text": null
+    }
+  ],
+  "whitePageWindows": [
+    {
+      "start": 284,
+      "end": 847,
+      "mode": "purple",
+      "pageStyle": "white"
+    },
+    {
+      "start": 889,
+      "end": 894,
+      "mode": "white-outline",
+      "pageStyle": "white-reveal"
+    },
+    {
+      "start": 1275,
+      "end": 1281,
+      "mode": "white-outline",
+      "pageStyle": "white-reveal"
+    },
+    {
+      "start": 1281,
+      "end": 1290,
+      "mode": "purple",
+      "pageStyle": "white-reveal"
+    },
+    {
+      "start": 1290,
+      "end": 2489,
+      "mode": "purple",
+      "pageStyle": "white-rail"
+    },
+    {
+      "start": 2489,
+      "end": 2506,
+      "mode": "purple",
+      "pageStyle": "white-reveal"
+    },
+    {
+      "start": 3463,
+      "end": 3476,
+      "mode": "purple",
+      "pageStyle": "white-reveal"
+    },
+    {
+      "start": 3476,
+      "end": 3830,
+      "mode": "purple",
+      "pageStyle": "white"
+    },
+    {
+      "start": 5554,
+      "end": 5840,
+      "mode": "purple",
+      "pageStyle": "white"
+    }
+  ],
+  "events": [
+    {
+      "id": "openingTitle",
+      "start": 5,
+      "end": 23
+    },
+    {
+      "id": "openingCount",
+      "start": 14,
+      "end": 28
+    },
+    {
+      "id": "openingStats",
+      "start": 81,
+      "end": 89
+    },
+    {
+      "id": "openingGrowth",
+      "start": 81,
+      "end": 113,
+      "points": [[81,0],[82,0],[83,1056],[84,6080],[86,14586],[87,17974],[88,20793],[113,31593]]
+    },
+    {
+      "id": "openingFollow",
+      "start": 115,
+      "end": 131
+    },
+    {
+      "id": "openingInvite",
+      "start": 178,
+      "end": 191
+    },
+    {
+      "id": "openingOut",
+      "start": 232,
+      "end": 246
+    },
+    {
+      "id": "openingQuestion",
+      "start": 238,
+      "end": 259
+    },
+    {
+      "id": "countOld",
+      "start": 284,
+      "end": 307,
+      "points": [[284,0],[300,76],[303,78],[304,79],[305,79],[307,80]]
+    },
+    {
+      "id": "countNew",
+      "start": 359,
+      "end": 407,
+      "points": [[359,0],[360,0],[361,0],[406,90],[407,90]]
+    },
+    {
+      "id": "quantityNewLabel",
+      "start": 358,
+      "end": 365,
+      "points": [[358,0],[359,0.14],[360,0.48],[361,0.76],[365,1]]
+    },
+    {
+      "id": "quantityConverge",
+      "start": 408,
+      "end": 509,
+      "points": [[408,0],[460,0.74],[509,1]]
+    },
+    {
+      "id": "qualityCall",
+      "start": 508,
+      "end": 548
+    },
+    {
+      "id": "quantityCheck",
+      "start": 545,
+      "end": 562
+    },
+    {
+      "id": "compareLeft",
+      "start": 610,
+      "end": 623
+    },
+    {
+      "id": "compareSlide",
+      "start": 666,
+      "end": 684
+    },
+    {
+      "id": "compareRight",
+      "start": 676,
+      "end": 688
+    },
+    {
+      "id": "compareLabels",
+      "start": 742,
+      "end": 773
+    },
+    {
+      "id": "compareMotion",
+      "start": 688,
+      "end": 847
+    },
+    {
+      "id": "compareSwap",
+      "start": 743,
+      "end": 847
+    },
+    {
+      "id": "band01",
+      "start": 847,
+      "end": 902
+    },
+    {
+      "id": "band01Reveal",
+      "start": 888,
+      "end": 902,
+      "points": [
+        [
+          888,
+          1080
+        ],
+        [
+          889,
+          1064
+        ],
+        [
+          890,
+          1024
+        ],
+        [
+          891,
+          956
+        ],
+        [
+          892,
+          852
+        ],
+        [
+          893,
+          718
+        ],
+        [
+          894,
+          574
+        ],
+        [
+          895,
+          422
+        ],
+        [
+          896,
+          305
+        ],
+        [
+          897,
+          203
+        ],
+        [
+          898,
+          110
+        ],
+        [
+          899,
+          37
+        ],
+        [
+          901,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "clockSlice",
+      "start": 923,
+      "end": 930
+    },
+    {
+      "id": "clockReject",
+      "start": 1036,
+      "end": 1087,
+      "points": [[1036,0],[1054,1],[1075,1],[1086,0.44],[1087,0]]
+    },
+    {
+      "id": "clockRejectCopy",
+      "start": 1044,
+      "end": 1060
+    },
+    {
+      "id": "clockRing",
+      "start": 1087,
+      "end": 1229
+    },
+    {
+      "id": "clockResult",
+      "start": 1194,
+      "end": 1219
+    },
+    {
+      "id": "toTopic",
+      "start": 1275,
+      "end": 1291,
+      "points": [
+        [
+          1275,
+          0.025
+        ],
+        [
+          1276,
+          0.085
+        ],
+        [
+          1277,
+          0.15
+        ],
+        [
+          1278,
+          0.24
+        ],
+        [
+          1279,
+          0.32
+        ],
+        [
+          1280,
+          0.43
+        ],
+        [
+          1281,
+          0.54
+        ],
+        [
+          1282,
+          0.65
+        ],
+        [
+          1283,
+          0.76
+        ],
+        [
+          1284,
+          0.83
+        ],
+        [
+          1285,
+          0.91
+        ],
+        [
+          1286,
+          0.94
+        ],
+        [
+          1290,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "topicOpen",
+      "start": 1320,
+      "end": 1330
+    },
+    {
+      "id": "topicTabs",
+      "start": 1275,
+      "end": 1281,
+      "points": [[1275,0],[1279,0.68],[1280,0.92],[1281,1]]
+    },
+    {
+      "id": "topicStats",
+      "start": 1371,
+      "end": 1401
+    },
+    {
+      "id": "topicList",
+      "start": 1422,
+      "end": 1443
+    },
+    {
+      "id": "topicConfirm",
+      "start": 1447,
+      "end": 1462
+    },
+    {
+      "id": "topicToMaterials",
+      "start": 1490,
+      "end": 1505
+    },
+    {
+      "id": "materialReveal",
+      "start": 1514,
+      "end": 1611
+    },
+    {
+      "id": "materialFile",
+      "start": 1590,
+      "end": 1616
+    },
+    {
+      "id": "materialCuts",
+      "start": 1628,
+      "end": 1673
+    },
+    {
+      "id": "materialsToScript",
+      "start": 1712,
+      "end": 1730
+    },
+    {
+      "id": "scriptCard",
+      "start": 1713,
+      "end": 1730
+    },
+    {
+      "id": "scriptText",
+      "start": 1720,
+      "end": 1791
+    },
+    {
+      "id": "scriptRevision",
+      "start": 1817,
+      "end": 1835
+    },
+    {
+      "id": "scriptToWave",
+      "start": 1832,
+      "end": 1848
+    },
+    {
+      "id": "waveCard",
+      "start": 1833,
+      "end": 1849
+    },
+    {
+      "id": "waveCursor",
+      "start": 1851,
+      "end": 2044
+    },
+    {
+      "id": "waveDetails",
+      "start": 1878,
+      "end": 1916
+    },
+    {
+      "id": "assemblyRows",
+      "start": 2056,
+      "end": 2085
+    },
+    {
+      "id": "assemblyExtras",
+      "start": 2138,
+      "end": 2173
+    },
+    {
+      "id": "assemblyToReview",
+      "start": 2197,
+      "end": 2210
+    },
+    {
+      "id": "reviewChecks",
+      "start": 2239,
+      "end": 2289
+    },
+    {
+      "id": "reviewToPublish",
+      "start": 2309,
+      "end": 2330
+    },
+    {
+      "id": "coverFan",
+      "start": 2310,
+      "end": 2352
+    },
+    {
+      "id": "publishDoc",
+      "start": 2369,
+      "end": 2414
+    },
+    {
+      "id": "publishVideoRow",
+      "start": 2393,
+      "end": 2399,
+      "points": [[2393,0],[2394,0.04],[2395,0.49],[2396,0.8],[2397,0.95],[2399,1]]
+    },
+    {
+      "id": "publishSocialRow",
+      "start": 2412,
+      "end": 2419,
+      "points": [[2412,0],[2413,0.04],[2414,0.43],[2415,0.73],[2416,0.88],[2417,0.96],[2419,1]]
+    },
+    {
+      "id": "publishCheck",
+      "start": 2448,
+      "end": 2466
+    },
+    {
+      "id": "toTime",
+      "start": 2489,
+      "end": 2505
+    },
+    {
+      "id": "timeOld",
+      "start": 2491,
+      "end": 2515
+    },
+    {
+      "id": "timeNew",
+      "start": 2542,
+      "end": 2562
+    },
+    {
+      "id": "band02",
+      "start": 2628,
+      "end": 2681
+    },
+    {
+      "id": "newsArticle",
+      "start": 2672,
+      "end": 2691
+    },
+    {
+      "id": "newsShrink",
+      "start": 2737,
+      "end": 2752
+    },
+    {
+      "id": "railClock",
+      "start": 2748,
+      "end": 2763
+    },
+    {
+      "id": "railResearch",
+      "start": 2809,
+      "end": 2825
+    },
+    {
+      "id": "railOriginal",
+      "start": 2828,
+      "end": 2842
+    },
+    {
+      "id": "railWriting",
+      "start": 2849,
+      "end": 2863
+    },
+    {
+      "id": "railWave",
+      "start": 2870,
+      "end": 2885
+    },
+    {
+      "id": "railFinish",
+      "start": 2903,
+      "end": 2918
+    },
+    {
+      "id": "railPost",
+      "start": 2960,
+      "end": 2975
+    },
+    {
+      "id": "phoneShrink",
+      "start": 3032,
+      "end": 3062
+    },
+    {
+      "id": "phoneAppear",
+      "start": 3023,
+      "end": 3046
+    },
+    {
+      "id": "phoneAnalytics",
+      "start": 3130,
+      "end": 3161
+    },
+    {
+      "id": "benefit1",
+      "start": 3230,
+      "end": 3255
+    },
+    {
+      "id": "benefit2",
+      "start": 3271,
+      "end": 3295
+    },
+    {
+      "id": "benefit3",
+      "start": 3318,
+      "end": 3342
+    },
+    {
+      "id": "band03",
+      "start": 3423,
+      "end": 3475
+    },
+    {
+      "id": "band03Reveal",
+      "start": 3463,
+      "end": 3475,
+      "points": [
+        [
+          3463,
+          1074
+        ],
+        [
+          3464,
+          1050
+        ],
+        [
+          3465,
+          992
+        ],
+        [
+          3466,
+          908
+        ],
+        [
+          3467,
+          786
+        ],
+        [
+          3468,
+          650
+        ],
+        [
+          3469,
+          498
+        ],
+        [
+          3470,
+          352
+        ],
+        [
+          3471,
+          222
+        ],
+        [
+          3472,
+          118
+        ],
+        [
+          3473,
+          46
+        ],
+        [
+          3474,
+          8
+        ],
+        [
+          3475,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "keysItem1",
+      "start": 3456,
+      "end": 3474
+    },
+    {
+      "id": "keysItem2",
+      "start": 3469,
+      "end": 3476
+    },
+    {
+      "id": "componentsHead",
+      "start": 3530,
+      "end": 3547
+    },
+    {
+      "id": "componentsCard",
+      "start": 3569,
+      "end": 3600
+    },
+    {
+      "id": "componentsCount",
+      "start": 3572,
+      "end": 3653,
+      "points": [[3572,0],[3573,0],[3599,397],[3600,399],[3601,400],[3653,402]]
+    },
+    {
+      "id": "componentsFocus",
+      "start": 3732,
+      "end": 3791
+    },
+    {
+      "id": "rulesHead",
+      "start": 3831,
+      "end": 3849
+    },
+    {
+      "id": "rulesCard",
+      "start": 3871,
+      "end": 3895
+    },
+    {
+      "id": "rulesRows",
+      "start": 3880,
+      "end": 3981
+    },
+    {
+      "id": "rulesFinish",
+      "start": 4031,
+      "end": 4145
+    },
+    {
+      "id": "band04",
+      "start": 4160,
+      "end": 4211
+    },
+    {
+      "id": "band04Reveal",
+      "start": 4198,
+      "end": 4209,
+      "points": [[4198,1080],[4199,1008],[4200,912],[4201,792],[4203,464],[4206,110],[4208,12],[4209,0]]
+    },
+    {
+      "id": "audienceList",
+      "start": 4200,
+      "end": 4244
+    },
+    {
+      "id": "audienceFocus",
+      "start": 4284,
+      "end": 4313
+    },
+    {
+      "id": "teamRate",
+      "start": 4344,
+      "end": 4381
+    },
+    {
+      "id": "teamHire",
+      "start": 4446,
+      "end": 4475
+    },
+    {
+      "id": "teamTiles",
+      "start": 4532,
+      "end": 4587
+    },
+    {
+      "id": "teamSave",
+      "start": 4587,
+      "end": 4608
+    },
+    {
+      "id": "teamToLabor",
+      "start": 4532,
+      "end": 4555
+    },
+    {
+      "id": "laborToCatalog",
+      "start": 4636,
+      "end": 4667
+    },
+    {
+      "id": "genre1",
+      "start": 4744,
+      "end": 4762
+    },
+    {
+      "id": "genre2",
+      "start": 4774,
+      "end": 4793
+    },
+    {
+      "id": "genre3",
+      "start": 4797,
+      "end": 4811
+    },
+    {
+      "id": "genre4",
+      "start": 4816,
+      "end": 4834
+    },
+    {
+      "id": "soloItem1",
+      "start": 4977,
+      "end": 4996
+    },
+    {
+      "id": "soloItem2",
+      "start": 5011,
+      "end": 5028
+    },
+    {
+      "id": "soloItem3",
+      "start": 5041,
+      "end": 5056
+    },
+    {
+      "id": "soloItem4",
+      "start": 5071,
+      "end": 5074
+    },
+    {
+      "id": "soloResult",
+      "start": 5128,
+      "end": 5158
+    },
+    {
+      "id": "editorDesk",
+      "start": 5288,
+      "end": 5315
+    },
+    {
+      "id": "editorWall",
+      "start": 5369,
+      "end": 5403
+    },
+    {
+      "id": "editorNotes",
+      "start": 5450,
+      "end": 5472
+    },
+    {
+      "id": "replayStep1",
+      "start": 5555,
+      "end": 5581
+    },
+    {
+      "id": "replayStep2",
+      "start": 5596,
+      "end": 5607
+    },
+    {
+      "id": "replayStep3",
+      "start": 5617,
+      "end": 5622
+    },
+    {
+      "id": "replayStep4",
+      "start": 5622,
+      "end": 5633
+    },
+    {
+      "id": "replayStep5",
+      "start": 5634,
+      "end": 5648
+    },
+    {
+      "id": "replayStep6",
+      "start": 5647,
+      "end": 5659
+    },
+    {
+      "id": "replayTopic",
+      "start": 5584,
+      "end": 5596
+    },
+    {
+      "id": "replayFade",
+      "start": 5660,
+      "end": 5674
+    },
+    {
+      "id": "outroTitle",
+      "start": 5658,
+      "end": 5685
+    },
+    {
+      "id": "outroCta",
+      "start": 5773,
+      "end": 5789
+    }
+  ]
+}

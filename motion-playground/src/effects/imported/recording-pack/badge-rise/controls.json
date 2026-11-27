@@ -1,0 +1,128 @@
+[
+  {
+    "key": "title",
+    "label": "徽标标题",
+    "type": "text"
+  },
+  {
+    "key": "subtitle",
+    "label": "徽标说明",
+    "type": "text"
+  },
+  {
+    "key": "accent",
+    "label": "顶部条带与画中画图标",
+    "type": "color"
+  },
+  {
+    "key": "panelColor",
+    "label": "标签底色",
+    "type": "color"
+  },
+  {
+    "key": "textColor",
+    "label": "标题与图标框",
+    "type": "color"
+  },
+  {
+    "key": "mutedColor",
+    "label": "说明文字",
+    "type": "color"
+  },
+  {
+    "key": "position",
+    "label": "落位",
+    "type": "select",
+    "options": [
+      {
+        "label": "参考位置",
+        "value": "reference"
+      },
+      {
+        "label": "画布居中",
+        "value": "center"
+      }
+    ]
+  },
+  {
+    "key": "offsetX",
+    "label": "水平偏移",
+    "type": "range",
+    "min": -960,
+    "max": 960,
+    "step": 1,
+    "unit": "px"
+  },
+  {
+    "key": "offsetY",
+    "label": "垂直偏移",
+    "type": "range",
+    "min": -540,
+    "max": 540,
+    "step": 1,
+    "unit": "px"
+  },
+  {
+    "key": "scale",
+    "label": "整体大小",
+    "type": "range",
+    "min": 0.4,
+    "max": 3,
+    "step": 0.05,
+    "unit": "×"
+  },
+  {
+    "key": "width",
+    "label": "标签宽度",
+    "type": "range",
+    "min": 230,
+    "max": 650,
+    "step": 10,
+    "unit": "px"
+  },
+  {
+    "key": "enterAt",
+    "label": "顶出起点",
+    "type": "range",
+    "min": 0,
+    "max": 5,
+    "step": 0.01,
+    "unit": "s"
+  },
+  {
+    "key": "enterDuration",
+    "label": "顶出时长",
+    "type": "range",
+    "min": 0.1,
+    "max": 2,
+    "step": 0.01,
+    "unit": "s"
+  },
+  {
+    "key": "rise",
+    "label": "顶出高度",
+    "type": "range",
+    "min": 10,
+    "max": 300,
+    "step": 1,
+    "unit": "px"
+  },
+  {
+    "key": "overshoot",
+    "label": "回弹幅度",
+    "type": "range",
+    "min": 0,
+    "max": 45,
+    "step": 1,
+    "unit": "px"
+  },
+  {
+    "key": "duration",
+    "label": "持续时长",
+    "type": "range",
+    "min": 0.2,
+    "max": 15,
+    "step": 0.1,
+    "unit": "s"
+  }
+]

@@ -1,0 +1,10 @@
+export const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+export const number = (v: unknown, fallback: number, min = -Infinity, max = Infinity) => typeof v === 'number' && Number.isFinite(v) ? clamp(v, min, max) : fallback;
+export const text = (v: unknown, fallback: string) => typeof v === 'string' ? v : fallback;
+export const color = (v: unknown, fallback: string) => typeof v === 'string' && /^#[0-9a-f]{6}$/i.test(v) ? v : fallback;
+export const smooth = (v: number) => { const x = clamp(v); return x * x * (3 - 2 * x); };
+export const out = (v: number) => 1 - Math.pow(1 - clamp(v), 3);
+export const mix = (a: number, b: number, t: number) => a + (b - a) * t;
+export const times = (value: unknown, fallback: number[]) => typeof value === 'string' ? value.split(/[,，|\n]/).map(v => Number(v.trim())).filter(v => Number.isFinite(v) && v >= 0) : fallback;
+export const safeTime = (value: unknown) => typeof value === 'number' && Number.isFinite(value) ? Math.max(0, value) : 0;
+export const rows = (value: unknown, fallback: string, limit = 8) => text(value, fallback).split('\n').map(row => row.trim()).filter(Boolean).slice(0, limit);

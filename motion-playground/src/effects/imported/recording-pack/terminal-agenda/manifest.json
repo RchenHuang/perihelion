@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "terminal-agenda",
+  "name": "终端步骤目录 · 当前项展开",
+  "description": "左侧四步终端目录；开场目录局部放大、归回左栏，完成项绿、当前项青色展开、未来项灰暗。",
+  "status": "needs_verification",
+  "entry": "src/TerminalAgenda.tsx",
+  "export_name": "TerminalAgendaFrame",
+  "params": "params.default.json",
+  "reference_params": "params.reference.json",
+  "controls": "controls.json",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "transparent": true
+  },
+  "duration_seconds": 17,
+  "dependencies": {
+    "react": "19.2.7"
+  },
+  "assets": [],
+  "verification": "verification.json",
+  "analysis": "analysis.json",
+  "reference": "reference/index.json",
+  "source": {
+    "video": "/Users/sgant/Desktop/录屏2026-10-22 12.48.12.mov",
+    "start_seconds": 30,
+    "end_seconds": 47
+  },
+  "integration_note": "Frame自己应用offsetX/offsetY/scale；宿主适配时不得再应用同一布局缩放。"
+}

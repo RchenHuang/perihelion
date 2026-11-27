@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const tool = path.join(root, 'tools/promptfoo/node_modules/promptfoo');
+if (!fs.existsSync(path.join(tool, 'package.json'))) throw new Error('可选的 Promptfoo 尚未安装，请先运行 npm run setup:promptfoo；本机监控与内置测评可直接使用。');
+const config = JSON.parse(fs.readFileSync(path.join(tool, 'package.json'), 'utf8'));
+const binary = typeof config.bin === 'string' ? config.bin : config.bin.promptfoo;
+const action = process.argv[2];
+if (!['eval','view'].includes(action)) throw new Error('仅支持 eval 或 view');
+const result = spawnSync(process.execPath, [path.join(tool, binary), action, ...(action === 'eval' ? ['-c', path.join(root,'promptfooconfig.mjs'),'--no-cache'] : [])], { cwd: root, stdio:'inherit', env: { ...process.env, PROMPTFOO_DISABLE_TELEMETRY:'1', PROMPTFOO_CONFIG_DIR:path.join(root,'.promptfoo') } });
+if (result.error) throw result.error;
+process.exitCode = result.status ?? 1;

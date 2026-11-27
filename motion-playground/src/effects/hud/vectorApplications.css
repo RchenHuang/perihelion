@@ -1,0 +1,72 @@
+/* 向量应用动效：1920×1080参考坐标，根背景保持透明。 */
+.vector-applications.hud-anchor {
+  position: absolute;
+  display: block;
+  left: 60px;
+  top: 180px;
+  width: 840px;
+  height: 630px;
+  color: #fff;
+  font-family: var(--hud-font, "Helvetica Neue", "PingFang SC", sans-serif);
+  transform: translate(var(--hud-ox, 0px), var(--hud-oy, 0px)) var(--va-anchor, translate(0, 0)) scale(var(--hud-scale, 1));
+  transform-origin: left top;
+  pointer-events: none;
+}
+.vector-applications[data-position="center"] {
+  left: 50%;
+  top: 50%;
+  --va-anchor: translate(-50%, -50%);
+  transform-origin: center;
+}
+.va-top { position: absolute; inset: 0; }
+.va-grid {
+  display: grid;
+  grid-template-columns: 324px 324px;
+  grid-template-rows: 105px 105px;
+  gap: 18px 21px;
+  width: 669px;
+}
+.va-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 15px;
+  background: rgba(5, 7, 10, var(--va-background-alpha, 0.78));
+}
+.va-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  color: var(--va-accent, #0080ff);
+  background: color-mix(in srgb, var(--va-accent, #0080ff) 7%, rgba(4, 10, 18, 0.68));
+  border: 1px solid color-mix(in srgb, var(--va-accent, #0080ff) 26%, transparent);
+  border-radius: 13px;
+}
+.va-icon > svg { display: block; width: 30px; height: 30px; }
+.va-card-copy { min-width: 0; }
+.va-title { color: #f5f5f5; font-size: 30px; font-weight: 850; line-height: 1.2; white-space: nowrap; }
+.va-english { margin-top: 8px; color: rgba(255, 255, 255, 0.46); font-size: 15px; font-weight: 700; line-height: 1.1; letter-spacing: 3px; white-space: nowrap; }
+.va-banner { position: absolute; top: 270px; left: 2px; color: var(--va-accent, #0080ff); font-size: 18px; font-weight: 800; line-height: 1.2; letter-spacing: 4px; white-space: nowrap; }
+.va-mapping { position: absolute; left: 0; width: 840px; height: 84px; white-space: nowrap; }
+.va-mapping--document { top: 387px; }
+.va-mapping--enterprise { top: 532.5px; }
+.va-label { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: 10px; box-sizing: border-box; padding: 13px 15px; color: rgba(255, 255, 255, 0.94); background: rgba(5, 7, 10, var(--va-background-alpha, 0.78)); border: 1px solid rgba(255, 255, 255, 0.13); border-radius: 9px; font-size: 22px; font-weight: 800; line-height: 1.2; }
+.va-mapping--document .va-label { width: 160.5px; height: 57px; }
+.va-mapping--enterprise .va-label { width: 187.5px; height: 54px; }
+.va-label > svg { width: 22px; height: 22px; flex: 0 0 22px; }
+.va-arrow { position: absolute; top: 12px; color: rgba(255, 255, 255, 0.6); font-size: 31px; font-weight: 400; line-height: 1; }
+.va-mapping--document .va-arrow { left: 180px; }
+.va-mapping--enterprise .va-arrow { left: 207px; }
+.va-output { position: absolute; top: 0; display: flex; align-items: baseline; gap: 12px; }
+.va-mapping--document .va-output { left: 225px; }
+.va-mapping--enterprise .va-output { left: 255px; top: 1.5px; }
+.va-value, .va-count { color: #fff; font-weight: 900; line-height: 1.05; letter-spacing: -1px; }
+.va-value { font-size: 66px; }
+.va-title, .va-value { -webkit-text-stroke: 0.45px currentColor; }
+.va-count { color: var(--va-accent, #0080ff); font-size: 81px; font-variant-numeric: tabular-nums; text-shadow: 0 3px 4px rgba(0, 0, 0, 0.56); }
+.va-unit { color: rgba(255, 255, 255, 0.6); font-size: 22px; font-weight: 750; line-height: 1.1; }

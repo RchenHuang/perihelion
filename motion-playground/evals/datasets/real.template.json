@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "overlay-real-v1",
+  "cases": [
+    {
+      "id": "replace-with-real-case",
+      "name": "请补齐完整素材与模板目录后再运行",
+      "stage": "workflow",
+      "source": "real",
+      "input": {
+        "name": "真实口播",
+        "script": "待补充",
+        "subtitles": [],
+        "duration": 0,
+        "fps": 25,
+        "audioUrl": "",
+        "catalog": [],
+        "notes": "",
+        "selectionMode": "candidates"
+      },
+      "selection": { "styleIndex": 0, "candidateIndex": 0 },
+      "export": false,
+      "checks": [
+        { "name": "达到可交付状态", "path": "status", "op": "equals", "value": "ready" },
+        { "name": "返工在业务上限以内", "path": "repairRound", "op": "max", "value": 2 }
+      ]
+    }
+  ]
+}

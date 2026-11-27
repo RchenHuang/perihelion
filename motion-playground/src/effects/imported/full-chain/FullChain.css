@@ -1,0 +1,42 @@
+.full-chain {
+  display: block;
+  width: 100%;
+  height: 100%;
+  font-family: var(--fc-font, 'Microsoft YaHei', sans-serif);
+  --card-x: 300px;
+  --card-y: 246px;
+  --card-gap: 164px;
+  --card-width: 1000px;
+  --card-height: 130px;
+  --brand-x: 302px;
+  --brand-gap: 66px;
+}
+.full-chain .fc-background { fill: var(--fc-background, #19191c); }
+.full-chain .fc-grid { fill: none; stroke: white; stroke-opacity: 0.025; stroke-width: 1; }
+.full-chain .fc-topic { translate: 64px 52px; }
+.full-chain .fc-topic-panel { width: 230px; height: 76px; rx: 38px; fill: #17171b; fill-opacity: 0.76; stroke: #90909a; stroke-opacity: 0.66; stroke-width: 1.5; }
+.full-chain .fc-topic-dot { fill: #5fd7ff; }
+.full-chain .fc-topic-title { fill: var(--fc-topic, #3996ff); font-size: calc(23px * var(--fc-font-scale, 1)); font-weight: 800; letter-spacing: 2px; }
+.full-chain .fc-topic-subtitle { fill: var(--fc-text, #f5f5f8); font-size: calc(20px * var(--fc-font-scale, 1)); font-weight: 600; }
+.full-chain .fc-agent { translate: 642px calc(118px + var(--agent-enter-y, 0px)); }
+.full-chain .fc-agent-panel, .full-chain .fc-agent-shadow { width: 316px; height: 74px; rx: 37px; }
+.full-chain .fc-agent-panel { fill: var(--fc-agent, #62d4fa); }
+.full-chain .fc-agent-shadow { y: 7px; fill: #249bbe; }
+.full-chain .fc-agent-title { fill: #10313c; font-size: calc(30px * var(--fc-font-scale, 1)); font-weight: 800; }
+.full-chain .fc-icon { fill: none; stroke: #111122; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.full-chain .fc-agent .fc-icon { stroke: #10313c; }
+.full-chain .fc-row { translate: var(--card-x) calc(var(--card-y) + var(--row-index) * var(--card-gap) + var(--row-enter-y)); }
+.full-chain .fc-row-panel, .full-chain .fc-row-shadow { width: var(--card-width); height: var(--card-height); rx: 22px; }
+.full-chain .fc-row-panel { fill: var(--fc-panel, #27272d); fill-opacity: var(--fc-panel-opacity, 0.94); }
+.full-chain .fc-row-shadow { y: 8px; fill: #050507; fill-opacity: 0.65; }
+.full-chain .fc-row-stripe { x: 17px; y: 16px; width: 6px; height: calc(var(--card-height) - 32px); rx: 3px; fill: var(--row-color); fill-opacity: 0.55; }
+.full-chain .fc-row-icon-panel { x: 52px; y: 38px; width: 54px; height: 54px; rx: 13px; fill: var(--row-color); }
+.full-chain .fc-row-title { fill: var(--fc-text, #f5f5f8); font-size: calc(33px * var(--fc-font-scale, 1)); font-weight: 700; }
+.full-chain .fc-counter { fill: var(--fc-text, #f5f5f8); font-size: calc(49px * var(--fc-font-scale, 1)); font-weight: 800; text-anchor: end; font-variant-numeric: tabular-nums; }
+.full-chain .fc-unit { fill: var(--fc-text, #f5f5f8); font-size: calc(26px * var(--fc-font-scale, 1)); font-weight: 700; text-anchor: end; }
+.full-chain .fc-source { fill: var(--fc-muted, #aaaab5); font-size: calc(20px * var(--fc-font-scale, 1)); font-weight: 600; text-anchor: end; }
+.full-chain .fc-brand { translate: calc(var(--brand-x) + var(--brand-index) * var(--brand-gap)) calc(42px + var(--brand-enter-y)); scale: var(--brand-scale); transform-origin: 23px 23px; }
+.full-chain .fc-brand-panel { width: 46px; height: 46px; rx: 8px; fill: #222229; }
+.full-chain .fc-chain { fill: none; stroke: var(--fc-chain, #95e4ef); stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+.full-chain .fc-rim { fill: none; stroke: #dce8ff; stroke-opacity: 0.6; stroke-width: 2.5; }
+.full-chain .fc-rim-inner { fill: none; stroke: #8292b4; stroke-opacity: 0.4; stroke-width: 1; }

@@ -1,0 +1,26 @@
+{
+  "source": "录屏2026-10-27 22.47.02.mov · 约 53–59 秒",
+  "description": "仅保存原段表达供组合演示；新稿请改成实际步骤与时间。这些标签不是默认内容。",
+  "kind": "editorial-gate-flow",
+  "start": 53,
+  "end": 59.3,
+  "params": {
+    "eyebrow": "PROCESS GATES / NO SKIPPING",
+    "title": "整个流程",
+    "highlightTitle": "卡成一道道闸门",
+    "steps": "数据|0.2|auto|none\n分析|1.4|auto|gate\n方案|2.6|auto|gate\n风控|3.8|auto|gate\n下单|5|auto|gate",
+    "showGates": true,
+    "gatePause": 0.5,
+    "drawAt": 0,
+    "drawDuration": 0.6,
+    "note": "下单前",
+    "noteHighlight": "完成自我约束",
+    "noteAt": 4.6,
+    "accentColor": "#62e6f3",
+    "gateColor": "#62e6f3",
+    "textColor": "#f4f4f5",
+    "trackColor": "#9d79f2",
+    "dotColor": "#f4f4f5",
+    "duration": 6.3
+  }
+}

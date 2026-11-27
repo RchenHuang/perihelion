@@ -1,0 +1,90 @@
+# Install this file at the Git repository's .github/workflows/quality-platform.yml.
+# The application lives in motion-playground/ beneath that repository root.
+name: Quality platform engineering checks
+
+on:
+  pull_request:
+    paths:
+      - 'motion-playground/**'
+      - '.github/workflows/quality-platform.yml'
+  push:
+    branches: [main, master]
+    paths:
+      - 'motion-playground/**'
+      - '.github/workflows/quality-platform.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-platform-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  deterministic:
+    name: Deterministic contracts and synthetic gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: motion-playground
+    env:
+      # No production models or private media are used in pull-request checks.
+      PUPPETEER_SKIP_DOWNLOAD: 'true'
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2; verified official commit
+        with:
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # verified official commit
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: motion-playground/package-lock.json
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Lab contracts
+        run: npm run test:quality-lab
+      - name: Durable queue and adversarial quality gates
+        run: npm run test:platform
+      - name: Build application
+        run: npm run build
+      - name: Exercise reports with a clearly synthetic fixture
+        run: node --import tsx scripts/quality-gate.ts --synthetic-fixture --out reports/ci-synthetic
+      - name: Install the locked browser and media tools
+        run: |
+          node node_modules/puppeteer/lib/puppeteer/node/cli.js browsers install chrome
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Start an isolated test application
+        env:
+          OVERLAY_NO_OPEN: '1'
+          OVERLAY_PLATFORM_TEST_MODE: '1'
+          OVERLAY_MEMORY_DATA_DIR: ${{ runner.temp }}/overlay-ci/memory
+          OVERLAY_OBSERVABILITY_DIR: ${{ runner.temp }}/overlay-ci/observability
+          OVERLAY_LANGFUSE_ENABLED: '0'
+        run: |
+          mkdir -p reports/ci-runtime
+          npm run dev -- --host 127.0.0.1 --port 5196 --strictPort > reports/ci-runtime/server.log 2>&1 &
+          node --input-type=module -e 'for(let i=0;i<100;i++){try{const r=await fetch("http://127.0.0.1:5196/api/data-platform/state");if(r.ok)process.exit(0)}catch{}await new Promise(r=>setTimeout(r,300))}process.exit(1)'
+      - name: Browser governance and replay checks
+        run: npm run test:platform:browser -- --url http://127.0.0.1:5196 --data-dir '${{ runner.temp }}/overlay-ci/memory/data-platform' --out reports/ci-browser
+      - name: Require actual frames and transparent video export
+        env:
+          WORKFLOW_RENDER_TEST_URL: http://127.0.0.1:5196
+        run: |
+          node --import tsx --test --test-concurrency=1 --test-reporter=junit --test-reporter-destination=reports/ci-render.xml server/workflow-render.test.ts server/export-render.test.ts
+          node --input-type=module -e 'import fs from "node:fs";const s=fs.readFileSync("reports/ci-render.xml","utf8");if(s.includes("<skipped")||!s.includes("<testcase")||!s.includes("透明视频"))throw new Error("Required rendering coverage was skipped or absent")'
+      - name: Keep synthetic engineering reports
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2; verified official commit
+        with:
+          name: synthetic-engineering-gate-${{ github.run_id }}-${{ github.run_attempt }}
+          path: motion-playground/reports/
+          if-no-files-found: warn
+          retention-days: 14
+
+# Deliberately no pull_request_target, model API keys, production dataset upload,
+# strategy adoption, or automatic claims about real model quality.

@@ -1,0 +1,44 @@
+{
+  "version": "1.0-draft",
+  "date": "2026-10-09",
+  "prompts": [
+    {
+      "task": "00-common",
+      "file": "00-common.system.txt",
+      "title": "00 通用约束",
+      "includes_common_constraints": false
+    },
+    {
+      "task": "01-l0-to-l1",
+      "file": "01-l0-to-l1.system.txt",
+      "title": "01 L0 → L1：从实际选卡中提取规则",
+      "includes_common_constraints": true
+    },
+    {
+      "task": "02-l1-reconcile",
+      "file": "02-l1-reconcile.system.txt",
+      "title": "02 L1 → L1：去重、冲突与规则更新",
+      "includes_common_constraints": true
+    },
+    {
+      "task": "03-l1-to-l2",
+      "file": "03-l1-to-l2.system.txt",
+      "title": "03 L1 → L2：场景选卡经验",
+      "includes_common_constraints": true
+    },
+    {
+      "task": "04-l2-to-l3",
+      "file": "04-l2-to-l3.system.txt",
+      "title": "04 L2 → L3：个人动效表达风格",
+      "includes_common_constraints": true
+    },
+    {
+      "task": "05-memory-to-plan",
+      "file": "05-memory-to-plan.system.txt",
+      "title": "05 记忆 → 整期方案：按口播选择动效",
+      "includes_common_constraints": true
+    }
+  ],
+  "timing_policy_default": "estimate_for_review",
+  "validation": "static_only_not_model_tested"
+}

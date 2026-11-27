@@ -1,0 +1,24 @@
+{
+  "source": "录屏2026-10-28 12.37.40.mov",
+  "note": "保留源段的层级和节奏，路径先用通用示意图。复原源内容时，请分别替换完整窗口与独立资料卡素材，不会自动从窗口中拆卡。",
+  "swap12to15": {
+    "kind": "spatial-media-stage", "start": 12, "end": 15,
+    "params": {
+      "layers": "/motion-imports/spatial-pack/demo-workspace.svg|前一窗口|0|0|0.8|420|205|1080|640|0|1\n/motion-imports/spatial-pack/demo-profile.svg|前景资料卡|0.55|0.55||770|250|440|540|0|1",
+      "enterDuration": 0.6, "focusDuration": 0.7, "exitDuration": 0.9,
+      "focusZoom": 1.12, "retreatScale": 0.8, "depthDistance": 240, "backgroundBlur": 4,
+      "exitScale": 0.76, "exitRise": -15, "showPointer": false, "duration": 3
+    }
+  },
+  "detail18to29": {
+    "kind": "spatial-media-stage", "start": 18, "end": 29,
+    "params": {
+      "layers": "/motion-imports/spatial-pack/demo-workspace.svg|完整窗口|0|0||230|100|1460|820|0|1\n/motion-imports/spatial-pack/demo-notes.svg|前景资料卡|8.3|8.3||1170|220|520|640|0|1",
+      "focusZoom": 1.2, "foregroundDepth": 95, "retreatScale": 0.98, "backgroundBlur": 9,
+      "depthDistance": 70, "depthShiftX": -80, "backgroundOpacity": 0.93,
+      "enterDuration": 0.7, "focusDuration": 1.15, "showPointer": true,
+      "pointer": "0|1570|760|0\n3|1510|450|0\n4.5|500|180|1\n8.1|465|245|1\n9.5|1430|440|0",
+      "duration": 11
+    }
+  }
+}

@@ -1,0 +1,861 @@
+{
+  "fps": 30,
+  "totalFrames": 5023,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 929,
+      "id": "none"
+    },
+    {
+      "start": 929,
+      "end": 1303,
+      "id": "画面"
+    },
+    {
+      "start": 1303,
+      "end": 1834,
+      "id": "图表"
+    },
+    {
+      "start": 1834,
+      "end": 2615,
+      "id": "组件"
+    },
+    {
+      "start": 2615,
+      "end": 3165,
+      "id": "审美"
+    },
+    {
+      "start": 3165,
+      "end": 5023,
+      "id": "none"
+    }
+  ],
+  "brand": [
+    {
+      "start": 0,
+      "end": 278,
+      "mode": "none"
+    },
+    {
+      "start": 278,
+      "end": 499,
+      "mode": "white-outline"
+    },
+    {
+      "start": 499,
+      "end": 909,
+      "mode": "purple"
+    },
+    {
+      "start": 909,
+      "end": 921,
+      "mode": "none"
+    },
+    {
+      "start": 921,
+      "end": 3165,
+      "mode": "white-outline"
+    },
+    {
+      "start": 3165,
+      "end": 5023,
+      "mode": "purple"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3,
+      "text": null,
+      "visible": false
+    },
+    {
+      "start": 3,
+      "end": 81,
+      "text": "这条 400 万播放的超爆款财经视频",
+      "visible": true
+    },
+    {
+      "start": 81,
+      "end": 169,
+      "text": "全是 AI 剪的看完这期你也能会",
+      "visible": true
+    },
+    {
+      "start": 169,
+      "end": 204,
+      "text": "先看一下这个效果",
+      "visible": true
+    },
+    {
+      "start": 204,
+      "end": 278,
+      "text": "地图、图表、新闻画面、人物关系",
+      "visible": true
+    },
+    {
+      "start": 278,
+      "end": 330,
+      "text": "没有一帧是我剪的",
+      "visible": true
+    },
+    {
+      "start": 330,
+      "end": 422,
+      "text": "今天我把这十几期财经视频全部拆开给你看",
+      "visible": true
+    },
+    {
+      "start": 422,
+      "end": 492,
+      "text": "AI 到底是怎么剪出这种质感的",
+      "visible": true
+    },
+    {
+      "start": 492,
+      "end": 564,
+      "text": "顺便告诉你为什么你用 AI 剪的视频",
+      "visible": true
+    },
+    {
+      "start": 564,
+      "end": 618,
+      "text": "一看就很廉价",
+      "visible": true
+    },
+    {
+      "start": 618,
+      "end": 619,
+      "text": null,
+      "visible": false
+    },
+    {
+      "start": 619,
+      "end": 642,
+      "text": "很多人说",
+      "visible": true
+    },
+    {
+      "start": 642,
+      "end": 726,
+      "text": "AI 剪的视频一眼就能看出来是 AI 做的",
+      "visible": true
+    },
+    {
+      "start": 726,
+      "end": 762,
+      "text": "我觉得原因就两个",
+      "visible": true
+    },
+    {
+      "start": 762,
+      "end": 828,
+      "text": "画面是假的动画是套的",
+      "visible": true
+    },
+    {
+      "start": 828,
+      "end": 921,
+      "text": "我这套东西就专门治这两个毛病",
+      "visible": true
+    },
+    {
+      "start": 921,
+      "end": 960,
+      "text": "先说画面",
+      "visible": true
+    },
+    {
+      "start": 960,
+      "end": 1008,
+      "text": "你看到的一半以上",
+      "visible": true
+    },
+    {
+      "start": 1008,
+      "end": 1104,
+      "text": "都是真实的新闻、发布会和工厂实拍",
+      "visible": true
+    },
+    {
+      "start": 1104,
+      "end": 1206,
+      "text": "AI 会自己去搜、去下载再拆成一个个镜头",
+      "visible": true
+    },
+    {
+      "start": 1206,
+      "end": 1292,
+      "text": "同一个镜头全片只用一次",
+      "visible": true
+    },
+    {
+      "start": 1292,
+      "end": 1332,
+      "text": "再说图表",
+      "visible": true
+    },
+    {
+      "start": 1332,
+      "end": 1426,
+      "text": "数据都是真的每张图都标着来源和日期",
+      "visible": true
+    },
+    {
+      "start": 1426,
+      "end": 1488,
+      "text": "查不到就写未取得",
+      "visible": true
+    },
+    {
+      "start": 1488,
+      "end": 1560,
+      "text": "图表背后还垫着正在播放的实拍",
+      "visible": true
+    },
+    {
+      "start": 1560,
+      "end": 1614,
+      "text": "所以图表也是活的",
+      "visible": true
+    },
+    {
+      "start": 1614,
+      "end": 1704,
+      "text": "而且这些动画全是 AI 一行行代码写出来的",
+      "visible": true
+    },
+    {
+      "start": 1704,
+      "end": 1774,
+      "text": "不靠视频模型去生成所以数字准",
+      "visible": true
+    },
+    {
+      "start": 1774,
+      "end": 1825,
+      "text": "字也不会糊",
+      "visible": true
+    },
+    {
+      "start": 1825,
+      "end": 1884,
+      "text": "那动画为什么不像套模板",
+      "visible": true
+    },
+    {
+      "start": 1884,
+      "end": 1917,
+      "text": "靠组件",
+      "visible": true
+    },
+    {
+      "start": 1917,
+      "end": 1956,
+      "text": "组件就像乐高积木",
+      "visible": true
+    },
+    {
+      "start": 1956,
+      "end": 2028,
+      "text": "AI 只负责挑积木、填内容",
+      "visible": true
+    },
+    {
+      "start": 2028,
+      "end": 2118,
+      "text": "讲人物有人物关系网讲钱有资金流向",
+      "visible": true
+    },
+    {
+      "start": 2118,
+      "end": 2214,
+      "text": "讲地点镜头从地球一路推到城市讲排名",
+      "visible": true
+    },
+    {
+      "start": 2214,
+      "end": 2274,
+      "text": "几家公司直接在图上赛跑",
+      "visible": true
+    },
+    {
+      "start": 2274,
+      "end": 2340,
+      "text": "财经这一套积木现在有 100 多块",
+      "visible": true
+    },
+    {
+      "start": 2340,
+      "end": 2424,
+      "text": "每期还会新做四成所以十几期看下来",
+      "visible": true
+    },
+    {
+      "start": 2424,
+      "end": 2484,
+      "text": "你很难找到两期长得一样",
+      "visible": true
+    },
+    {
+      "start": 2484,
+      "end": 2544,
+      "text": "但积木托住的只是下限",
+      "visible": true
+    },
+    {
+      "start": 2544,
+      "end": 2608,
+      "text": "上限靠的是另一样东西",
+      "visible": true
+    },
+    {
+      "start": 2608,
+      "end": 2640,
+      "text": "就是审美",
+      "visible": true
+    },
+    {
+      "start": 2640,
+      "end": 2712,
+      "text": "说白了 Skill 就是一本工作手册",
+      "visible": true
+    },
+    {
+      "start": 2712,
+      "end": 2766,
+      "text": "我的审美全写在里面",
+      "visible": true
+    },
+    {
+      "start": 2766,
+      "end": 2832,
+      "text": "颜色只用黑、金、红",
+      "visible": true
+    },
+    {
+      "start": 2832,
+      "end": 2898,
+      "text": "震屏、闪白这种廉价特效一律不用",
+      "visible": true
+    },
+    {
+      "start": 2898,
+      "end": 2964,
+      "text": "画面每 4 到 6 秒必须变一次",
+      "visible": true
+    },
+    {
+      "start": 2964,
+      "end": 3072,
+      "text": "出片前它还会自己检查有没有闪帧、黑屏、文字重叠",
+      "visible": true
+    },
+    {
+      "start": 3072,
+      "end": 3172,
+      "text": "把全片每一秒截一张图看完才交给我",
+      "visible": true
+    },
+    {
+      "start": 3172,
+      "end": 3264,
+      "text": "而且这本手册我自己推翻过好几次",
+      "visible": true
+    },
+    {
+      "start": 3264,
+      "end": 3342,
+      "text": "那条快 400 万的视频用的那一套做法",
+      "visible": true
+    },
+    {
+      "start": 3342,
+      "end": 3384,
+      "text": "现在我自己都不用了",
+      "visible": true
+    },
+    {
+      "start": 3384,
+      "end": 3414,
+      "text": "每次换风格之前",
+      "visible": true
+    },
+    {
+      "start": 3414,
+      "end": 3504,
+      "text": "我都会让 AI 先把头部财经博主的视频拆一遍",
+      "visible": true
+    },
+    {
+      "start": 3504,
+      "end": 3588,
+      "text": "看他们的节奏、配乐和画面是怎么安排的",
+      "visible": true
+    },
+    {
+      "start": 3588,
+      "end": 3690,
+      "text": "再拿我的片子一条条去比差在哪就改哪",
+      "visible": true
+    },
+    {
+      "start": 3690,
+      "end": 3780,
+      "text": "所以这个质量是一版一版磨出来的",
+      "visible": true
+    },
+    {
+      "start": 3780,
+      "end": 3816,
+      "text": "那我自己做什么呢",
+      "visible": true
+    },
+    {
+      "start": 3816,
+      "end": 3888,
+      "text": "定题改稿看成片",
+      "visible": true
+    },
+    {
+      "start": 3888,
+      "end": 3972,
+      "text": "看完哪里不满意我直接说它自己去改",
+      "visible": true
+    },
+    {
+      "start": 3972,
+      "end": 4050,
+      "text": "像影石那一期前前后后改了二十多版",
+      "visible": true
+    },
+    {
+      "start": 4050,
+      "end": 4146,
+      "text": "每一版我都只是动嘴没有自己剪过一帧",
+      "visible": true
+    },
+    {
+      "start": 4146,
+      "end": 4236,
+      "text": "很多人还在想办法让 AI 去点剪辑软件的按钮",
+      "visible": true
+    },
+    {
+      "start": 4236,
+      "end": 4278,
+      "text": "这就像造一个机器人",
+      "visible": true
+    },
+    {
+      "start": 4278,
+      "end": 4356,
+      "text": "让它坐进驾驶位去开车绕了一大圈",
+      "visible": true
+    },
+    {
+      "start": 4356,
+      "end": 4464,
+      "text": "AI 直接写代码出画面才是最短的那条路",
+      "visible": true
+    },
+    {
+      "start": 4464,
+      "end": 4548,
+      "text": "所以我敢说以后的剪辑会两极分化",
+      "visible": true
+    },
+    {
+      "start": 4548,
+      "end": 4632,
+      "text": "知识类、解说类的视频会全部交给 AI",
+      "visible": true
+    },
+    {
+      "start": 4632,
+      "end": 4716,
+      "text": "留下来的只有真正专业的影视剪辑",
+      "visible": true
+    },
+    {
+      "start": 4716,
+      "end": 4795,
+      "text": "无人出镜的财经号以后拼的不是剪辑",
+      "visible": true
+    },
+    {
+      "start": 4795,
+      "end": 4848,
+      "text": "是选题和判断",
+      "visible": true
+    },
+    {
+      "start": 4848,
+      "end": 4920,
+      "text": "你现在看的这一条也是 AI 做的",
+      "visible": true
+    },
+    {
+      "start": 4920,
+      "end": 4999,
+      "text": "对这套做法感兴趣的评论区扣 Fred",
+      "visible": true
+    },
+    {
+      "start": 4999,
+      "end": 5023,
+      "text": null,
+      "visible": false
+    }
+  ],
+  "whitePageWindows": [
+    {
+      "start": 499,
+      "end": 909,
+      "mode": "purple"
+    },
+    {
+      "start": 3165,
+      "end": 5023,
+      "mode": "purple"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 81,
+      "id": "open",
+      "label": "开场：播放数字与 DeepSeek 时间轴",
+      "startEvidence": "PTS"
+    },
+    {
+      "start": 81,
+      "end": 168,
+      "id": "hook",
+      "label": "开场标题逐组落定",
+      "startEvidence": "PTS"
+    },
+    {
+      "start": 168,
+      "end": 204,
+      "id": "news",
+      "label": "新闻拼贴",
+      "startEvidence": "PTS"
+    },
+    {
+      "start": 204,
+      "end": 218,
+      "id": "map-in",
+      "label": "地图闪卡",
+      "startEvidence": "PTS"
+    },
+    {
+      "start": 218,
+      "end": 232,
+      "id": "bars-in",
+      "label": "图表闪卡",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 232,
+      "end": 257,
+      "id": "city",
+      "label": "新闻画面闪卡",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 257,
+      "end": 274,
+      "id": "relate",
+      "label": "人物关系闪卡",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 274,
+      "end": 333,
+      "id": "wall",
+      "label": "独立案例墙、逐词标题",
+      "startEvidence": "PTS"
+    },
+    {
+      "start": 333,
+      "end": 425,
+      "id": "example",
+      "label": "同一城市卡拉近并保留",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 425,
+      "end": 499,
+      "id": "stack",
+      "label": "画面、图表、组件、审美四层",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 499,
+      "end": 642,
+      "id": "cheap",
+      "label": "白页：你用 AI 剪的视频",
+      "startEvidence": "PTS"
+    },
+    {
+      "start": 642,
+      "end": 909,
+      "id": "fault",
+      "label": "两张反例与独立场景翻面",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 909,
+      "end": 1107,
+      "id": "footage",
+      "label": "厂房卡扩屏、收回、实拍比例及三个素材标签",
+      "startEvidence": "PTS"
+    },
+    {
+      "start": 1107,
+      "end": 1167,
+      "id": "hunt",
+      "label": "014 期素材下载计数",
+      "startEvidence": "PTS"
+    },
+    {
+      "start": 1167,
+      "end": 1300,
+      "id": "reuse",
+      "label": "素材的查重与使用",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 1300,
+      "end": 1478,
+      "id": "data",
+      "label": "图表、数据日期及来源",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 1478,
+      "end": 1606,
+      "id": "bars",
+      "label": "轨道数据柱与白卡评价",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 1606,
+      "end": 1819,
+      "id": "code",
+      "label": "100 元案例和原生代码窗",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 1819,
+      "end": 2024,
+      "id": "lego",
+      "label": "原卡收拢、模块拼装",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 2024,
+      "end": 2118,
+      "id": "nodes",
+      "label": "人物关系网／资金流向",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 2118,
+      "end": 2265,
+      "id": "map",
+      "label": "地理相机／横条排名",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 2265,
+      "end": 2340,
+      "id": "panels",
+      "label": "107 个组件",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 2340,
+      "end": 2421,
+      "id": "strip",
+      "label": "同源组件墙拆分",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 2421,
+      "end": 2492,
+      "id": "posters",
+      "label": "财经题材封面墙",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 2492,
+      "end": 2608,
+      "id": "rails",
+      "label": "上限与下限",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 2608,
+      "end": 2733,
+      "id": "manual",
+      "label": "星哥说 · 决定表",
+      "startEvidence": "first-known-new-state-PTS"
+    },
+    {
+      "start": 2733,
+      "end": 2976,
+      "id": "rules",
+      "label": "颜色／不用／节奏",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 2976,
+      "end": 3083,
+      "id": "audit",
+      "label": "014 交付说明",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 3083,
+      "end": 3172,
+      "id": "contact",
+      "label": "联系表→中心收帧→圆形白场",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 3172,
+      "end": 3388,
+      "id": "versions",
+      "label": "联系表延续成四个样片版本",
+      "startEvidence": "PTS"
+    },
+    {
+      "start": 3388,
+      "end": 3699,
+      "id": "score",
+      "label": "头部财经账号拆片→自己的片子",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 3699,
+      "end": 3767,
+      "id": "stairs",
+      "label": "版本上阶梯",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 3767,
+      "end": 3814,
+      "id": "me",
+      "label": "那我做什么？",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 3814,
+      "end": 3882,
+      "id": "jobs",
+      "label": "定题／改稿／看成片",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 3882,
+      "end": 3993,
+      "id": "notes",
+      "label": "审片四条意见与 v23",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 3993,
+      "end": 4157,
+      "id": "iteration",
+      "label": "逐字稿联动 v24.1 / v24.2",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 4157,
+      "end": 4470,
+      "id": "routes",
+      "label": "曲线：剪辑软件；直线：写代码",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 4470,
+      "end": 4715,
+      "id": "split",
+      "label": "两极分化",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 4715,
+      "end": 4846,
+      "id": "judgment",
+      "label": "拼的不是剪辑，是选题和判断",
+      "startEvidence": "assembly-anchor"
+    },
+    {
+      "start": 4846,
+      "end": 5023,
+      "id": "outro",
+      "label": "TSX 组件折拢，评论区扣 Fred",
+      "startEvidence": "assembly-anchor"
+    }
+  ],
+  "events": [
+    {
+      "start": 77,
+      "end": 108,
+      "id": "timeline-to-hook"
+    },
+    {
+      "start": 900,
+      "end": 936,
+      "id": "factory-continuity"
+    },
+    {
+      "start": 933,
+      "end": 978,
+      "id": "footage-meter"
+    },
+    {
+      "start": 1107,
+      "end": 1113,
+      "id": "speaker-counter-overlap"
+    },
+    {
+      "start": 3161,
+      "end": 3172,
+      "id": "contact-iris"
+    },
+    {
+      "start": 4929,
+      "end": 4941,
+      "id": "cta-settle"
+    },
+    {
+      "start": 1303,
+      "end": 1307,
+      "id": "chapter-roll",
+      "outgoing": "画面",
+      "incoming": "图表"
+    },
+    {
+      "start": 1834,
+      "end": 1839,
+      "id": "chapter-roll",
+      "outgoing": "图表",
+      "incoming": "组件"
+    },
+    {
+      "start": 2615,
+      "end": 2620,
+      "id": "chapter-roll",
+      "outgoing": "组件",
+      "incoming": "审美"
+    }
+  ]
+}

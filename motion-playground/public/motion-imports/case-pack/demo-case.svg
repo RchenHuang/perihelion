@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="668" viewBox="0 0 1320 668">
+<rect width="1320" height="668" fill="#f6f7f9"/>
+<g font-family="Arial, PingFang SC, sans-serif">
+<rect x="35" y="32" width="370" height="604" rx="24" fill="#e9ecf0"/>
+<text x="66" y="78" fill="#1a222e" font-size="25" font-weight="700">素材库 · 示例界面</text>
+<g fill="#d4dbe5"><rect x="65" y="111" width="143" height="143" rx="12"/><rect x="229" y="111" width="143" height="143" rx="12"/><rect x="65" y="275" width="143" height="143" rx="12"/><rect x="229" y="275" width="143" height="143" rx="12"/><rect x="65" y="439" width="143" height="143" rx="12"/><rect x="229" y="439" width="143" height="143" rx="12"/></g>
+<g fill="none" stroke="#9daabd" stroke-width="3"><circle cx="136" cy="182" r="37"/><circle cx="301" cy="346" r="37"/><path d="M259 222l29-50 23 20 31-35 M91 379l34-56 42 33 M91 545l35-31 40 19 M258 511h83"/></g>
+<rect x="445" y="32" width="380" height="604" rx="24" fill="white"/>
+<text x="482" y="80" fill="#1a222e" font-size="25" font-weight="700">拍一下封面</text>
+<rect x="482" y="112" width="306" height="63" rx="12" fill="#eef2f7"/><text x="503" y="152" font-size="20" fill="#526072">发现 · 拍照识别</text>
+<rect x="482" y="206" width="306" height="309" rx="14" fill="#dce6f4"/><circle cx="635" cy="360" r="79" fill="#b5c9e7"/>
+<rect x="500" y="546" width="270" height="40" rx="8" fill="#edf1f6"/>
+<rect x="865" y="32" width="420" height="604" rx="24" fill="white"/>
+<text x="905" y="80" fill="#1a222e" font-size="25" font-weight="700">向量检索</text>
+<text x="905" y="116" fill="#7a8698" font-size="17">图片与录屏均可替换</text>
+<rect x="905" y="153" width="340" height="361" rx="18" fill="#edf2f8"/>
+<g fill="none" stroke="#1498ff" stroke-width="4"><path d="M938 185h28 M938 185v28 M1212 185h-28 M1212 185v28 M938 482h28 M938 482v-28 M1212 482h-28 M1212 482v-28"/><circle cx="1074" cy="323" r="54"/><path d="M1114 364l43 43"/></g>
+<text x="905" y="568" fill="#7a8698" font-size="18">DEMO · 仅示意，非真实检索结果</text>
+</g></svg>

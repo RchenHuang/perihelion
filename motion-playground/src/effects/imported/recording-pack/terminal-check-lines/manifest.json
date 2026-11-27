@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "terminal-check-lines",
+  "name": "终端命令逐字 · 绿勾确认",
+  "description": "从左侧当前步骤中独立提取蓝色命令逐字出现、完成后绿色勾选的机制。",
+  "status": "needs_verification",
+  "entry": "src/TerminalCheckLines.tsx",
+  "export_name": "TerminalCheckLinesFrame",
+  "params": "params.default.json",
+  "reference_params": "params.reference.json",
+  "controls": "controls.json",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "transparent": true
+  },
+  "duration_seconds": 4,
+  "dependencies": {
+    "react": "19.2.7"
+  },
+  "assets": [],
+  "verification": "verification.json",
+  "analysis": "analysis.json",
+  "reference": "reference/index.json",
+  "source": {
+    "video": "/Users/sgant/Desktop/录屏2026-10-22 12.48.12.mov",
+    "start_seconds": 32,
+    "end_seconds": 36
+  },
+  "integration_note": "Frame自己应用offsetX/offsetY/scale；宿主适配时不得再应用同一布局缩放。"
+}

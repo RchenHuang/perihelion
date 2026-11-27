@@ -1,0 +1,1453 @@
+{
+  "fps": 30,
+  "totalFrames": 6313,
+  "chapters": [
+    {
+      "id": "intro",
+      "start": 0,
+      "end": 253
+    },
+    {
+      "id": "c1",
+      "start": 253,
+      "end": 909
+    },
+    {
+      "id": "c2",
+      "start": 909,
+      "end": 1421
+    },
+    {
+      "id": "c3",
+      "start": 1421,
+      "end": 1997
+    },
+    {
+      "id": "c4",
+      "start": 1997,
+      "end": 2614
+    },
+    {
+      "id": "c5",
+      "start": 2614,
+      "end": 3126
+    },
+    {
+      "id": "c6",
+      "start": 3126,
+      "end": 3668
+    },
+    {
+      "id": "c7",
+      "start": 3668,
+      "end": 4202
+    },
+    {
+      "id": "c8",
+      "start": 4202,
+      "end": 4687
+    },
+    {
+      "id": "c9",
+      "start": 4687,
+      "end": 5258
+    },
+    {
+      "id": "c10",
+      "start": 5258,
+      "end": 5745
+    },
+    {
+      "id": "recap",
+      "start": 5745,
+      "end": 6017
+    },
+    {
+      "id": "poll",
+      "start": 6017,
+      "end": 6092
+    },
+    {
+      "id": "outro",
+      "start": 6092,
+      "end": 6313
+    }
+  ],
+  "brand": [
+    {
+      "start": 0,
+      "end": 6313,
+      "mode": "none"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 12,
+      "text": null
+    },
+    {
+      "start": 12,
+      "end": 49,
+      "text": "这周GitHub涨星最"
+    },
+    {
+      "start": 49,
+      "end": 85,
+      "text": "多的十个神级项目"
+    },
+    {
+      "start": 85,
+      "end": 152,
+      "text": "Google、OpenAI、阿里全都下场了"
+    },
+    {
+      "start": 152,
+      "end": 200,
+      "text": "还有一个专门去掉"
+    },
+    {
+      "start": 200,
+      "end": 253,
+      "text": "AI味的我们直接开始"
+    },
+    {
+      "start": 253,
+      "end": 254,
+      "text": null
+    },
+    {
+      "start": 254,
+      "end": 306,
+      "text": "第一名是Google Chrome团队的"
+    },
+    {
+      "start": 306,
+      "end": 336,
+      "text": "Modern Web Guidance"
+    },
+    {
+      "start": 336,
+      "end": 374,
+      "text": "一周涨了七千"
+    },
+    {
+      "start": 374,
+      "end": 375,
+      "text": null
+    },
+    {
+      "start": 375,
+      "end": 424,
+      "text": "AI写网页经常还在用"
+    },
+    {
+      "start": 424,
+      "end": 467,
+      "text": "好几年前的老写法"
+    },
+    {
+      "start": 467,
+      "end": 533,
+      "text": "因为它学过的旧代码实在太多了"
+    },
+    {
+      "start": 533,
+      "end": 582,
+      "text": "装上它AI动手之前"
+    },
+    {
+      "start": 582,
+      "end": 659,
+      "text": "会先查一遍最新的网页写法"
+    },
+    {
+      "start": 659,
+      "end": 660,
+      "text": null
+    },
+    {
+      "start": 660,
+      "end": 683,
+      "text": "两百六十多个新功能"
+    },
+    {
+      "start": 683,
+      "end": 716,
+      "text": "由Chrome、Edge"
+    },
+    {
+      "start": 716,
+      "end": 794,
+      "text": "火狐和MDN的团队一起维护"
+    },
+    {
+      "start": 794,
+      "end": 849,
+      "text": "它还能把你现有的项目扫一遍"
+    },
+    {
+      "start": 849,
+      "end": 909,
+      "text": "把老写法全找出来"
+    },
+    {
+      "start": 909,
+      "end": 910,
+      "text": null
+    },
+    {
+      "start": 910,
+      "end": 980,
+      "text": "第二名Univer一周涨了五千八"
+    },
+    {
+      "start": 980,
+      "end": 1016,
+      "text": "总星将近三万"
+    },
+    {
+      "start": 1016,
+      "end": 1017,
+      "text": null
+    },
+    {
+      "start": 1017,
+      "end": 1058,
+      "text": "它能在你自己的产品里"
+    },
+    {
+      "start": 1058,
+      "end": 1114,
+      "text": "装进一整套AI办公软件"
+    },
+    {
+      "start": 1114,
+      "end": 1214,
+      "text": "表格、文档、公式、多人协作全都有"
+    },
+    {
+      "start": 1214,
+      "end": 1215,
+      "text": null
+    },
+    {
+      "start": 1215,
+      "end": 1253,
+      "text": "开源的表格和文档"
+    },
+    {
+      "start": 1253,
+      "end": 1317,
+      "text": "你的AI Agent也能直接调用"
+    },
+    {
+      "start": 1317,
+      "end": 1373,
+      "text": "改单元格、算公式"
+    },
+    {
+      "start": 1373,
+      "end": 1421,
+      "text": "存文件一步到位"
+    },
+    {
+      "start": 1421,
+      "end": 1422,
+      "text": null
+    },
+    {
+      "start": 1422,
+      "end": 1491,
+      "text": "第三名Sure一周涨了四千八"
+    },
+    {
+      "start": 1491,
+      "end": 1563,
+      "text": "一个人人都能用的记账理财App"
+    },
+    {
+      "start": 1563,
+      "end": 1564,
+      "text": null
+    },
+    {
+      "start": 1564,
+      "end": 1602,
+      "text": "它的前身叫Maybe"
+    },
+    {
+      "start": 1602,
+      "end": 1655,
+      "text": "团队花了将近一百万美元"
+    },
+    {
+      "start": 1655,
+      "end": 1689,
+      "text": "开发生意没做成"
+    },
+    {
+      "start": 1689,
+      "end": 1769,
+      "text": "干脆开源了现在由社区接着维护"
+    },
+    {
+      "start": 1769,
+      "end": 1770,
+      "text": null
+    },
+    {
+      "start": 1770,
+      "end": 1835,
+      "text": "收入、支出、净资产一屏看清"
+    },
+    {
+      "start": 1835,
+      "end": 1872,
+      "text": "还带一个AI助手"
+    },
+    {
+      "start": 1872,
+      "end": 1920,
+      "text": "直接问它存钱的问题就行"
+    },
+    {
+      "start": 1920,
+      "end": 1997,
+      "text": "自己部署电脑、手机都能用"
+    },
+    {
+      "start": 1997,
+      "end": 1998,
+      "text": null
+    },
+    {
+      "start": 1998,
+      "end": 2043,
+      "text": "第四名Addy Osmani的"
+    },
+    {
+      "start": 2043,
+      "end": 2068,
+      "text": "Agent Skills"
+    },
+    {
+      "start": 2068,
+      "end": 2119,
+      "text": "一周涨了将近三千九"
+    },
+    {
+      "start": 2119,
+      "end": 2157,
+      "text": "总星将近十二万"
+    },
+    {
+      "start": 2157,
+      "end": 2158,
+      "text": null
+    },
+    {
+      "start": 2158,
+      "end": 2208,
+      "text": "它把资深工程师的做事流程"
+    },
+    {
+      "start": 2208,
+      "end": 2250,
+      "text": "打包成二十五个技能"
+    },
+    {
+      "start": 2250,
+      "end": 2295,
+      "text": "写需求、做计划"
+    },
+    {
+      "start": 2295,
+      "end": 2362,
+      "text": "写代码、测试、审查、上线"
+    },
+    {
+      "start": 2362,
+      "end": 2407,
+      "text": "九个命令一路走完"
+    },
+    {
+      "start": 2407,
+      "end": 2408,
+      "text": null
+    },
+    {
+      "start": 2408,
+      "end": 2447,
+      "text": "计划你只批准一次"
+    },
+    {
+      "start": 2447,
+      "end": 2509,
+      "text": "后面的任务AI自己全部做完"
+    },
+    {
+      "start": 2509,
+      "end": 2559,
+      "text": "一行命令就能装进"
+    },
+    {
+      "start": 2559,
+      "end": 2614,
+      "text": "七十多种AI编程工具"
+    },
+    {
+      "start": 2614,
+      "end": 2615,
+      "text": null
+    },
+    {
+      "start": 2615,
+      "end": 2650,
+      "text": "第五名是阿里开源的"
+    },
+    {
+      "start": 2650,
+      "end": 2683,
+      "text": "Open Code Review"
+    },
+    {
+      "start": 2683,
+      "end": 2754,
+      "text": "一周涨了三千七总星五万四"
+    },
+    {
+      "start": 2754,
+      "end": 2755,
+      "text": null
+    },
+    {
+      "start": 2755,
+      "end": 2795,
+      "text": "它原本是阿里内部"
+    },
+    {
+      "start": 2795,
+      "end": 2845,
+      "text": "官方的AI代码审查助手"
+    },
+    {
+      "start": 2845,
+      "end": 2893,
+      "text": "两年服务了几万名开发者"
+    },
+    {
+      "start": 2893,
+      "end": 2944,
+      "text": "找出了几百万个代码缺陷"
+    },
+    {
+      "start": 2944,
+      "end": 2946,
+      "text": null
+    },
+    {
+      "start": 2946,
+      "end": 2996,
+      "text": "官方测试同一个模型"
+    },
+    {
+      "start": 2996,
+      "end": 3036,
+      "text": "它比直接用Claude Code"
+    },
+    {
+      "start": 3036,
+      "end": 3061,
+      "text": "审代码找得更准"
+    },
+    {
+      "start": 3061,
+      "end": 3126,
+      "text": "token只用九分之一左右"
+    },
+    {
+      "start": 3126,
+      "end": 3127,
+      "text": null
+    },
+    {
+      "start": 3127,
+      "end": 3195,
+      "text": "第六名Chrome DevTools MCP"
+    },
+    {
+      "start": 3195,
+      "end": 3196,
+      "text": null
+    },
+    {
+      "start": 3196,
+      "end": 3244,
+      "text": "一周涨了将近三千"
+    },
+    {
+      "start": 3244,
+      "end": 3245,
+      "text": null
+    },
+    {
+      "start": 3245,
+      "end": 3309,
+      "text": "同样来自Google Chrome团队"
+    },
+    {
+      "start": 3309,
+      "end": 3310,
+      "text": null
+    },
+    {
+      "start": 3310,
+      "end": 3352,
+      "text": "它把Chrome的开发者"
+    },
+    {
+      "start": 3352,
+      "end": 3384,
+      "text": "工具整个交给AI"
+    },
+    {
+      "start": 3384,
+      "end": 3432,
+      "text": "AI能自己打开浏览器"
+    },
+    {
+      "start": 3432,
+      "end": 3490,
+      "text": "点页面、看报错、查网络请求"
+    },
+    {
+      "start": 3490,
+      "end": 3491,
+      "text": null
+    },
+    {
+      "start": 3491,
+      "end": 3532,
+      "text": "还能录一段性能分析"
+    },
+    {
+      "start": 3532,
+      "end": 3585,
+      "text": "直接告诉你网页为什么慢"
+    },
+    {
+      "start": 3585,
+      "end": 3586,
+      "text": null
+    },
+    {
+      "start": 3586,
+      "end": 3668,
+      "text": "Claude、Cursor、Copilot都能接"
+    },
+    {
+      "start": 3668,
+      "end": 3669,
+      "text": null
+    },
+    {
+      "start": 3669,
+      "end": 3708,
+      "text": "第七名Plannotator"
+    },
+    {
+      "start": 3708,
+      "end": 3745,
+      "text": "一周涨了两千九"
+    },
+    {
+      "start": 3745,
+      "end": 3747,
+      "text": null
+    },
+    {
+      "start": 3747,
+      "end": 3786,
+      "text": "AI写好计划、做完"
+    },
+    {
+      "start": 3786,
+      "end": 3787,
+      "text": null
+    },
+    {
+      "start": 3787,
+      "end": 3829,
+      "text": "网页或者改完代码"
+    },
+    {
+      "start": 3829,
+      "end": 3830,
+      "text": null
+    },
+    {
+      "start": 3830,
+      "end": 3871,
+      "text": "它就在浏览器里弹出来"
+    },
+    {
+      "start": 3871,
+      "end": 3872,
+      "text": null
+    },
+    {
+      "start": 3872,
+      "end": 3904,
+      "text": "你像批改作业一样"
+    },
+    {
+      "start": 3904,
+      "end": 3905,
+      "text": null
+    },
+    {
+      "start": 3905,
+      "end": 3974,
+      "text": "直接在上面划线写批注点发送"
+    },
+    {
+      "start": 3974,
+      "end": 3975,
+      "text": null
+    },
+    {
+      "start": 3975,
+      "end": 4007,
+      "text": "AI就照着改"
+    },
+    {
+      "start": 4007,
+      "end": 4008,
+      "text": null
+    },
+    {
+      "start": 4008,
+      "end": 4047,
+      "text": "新出的收件箱更狠"
+    },
+    {
+      "start": 4047,
+      "end": 4048,
+      "text": null
+    },
+    {
+      "start": 4048,
+      "end": 4092,
+      "text": "好几个Agent同时干活"
+    },
+    {
+      "start": 4092,
+      "end": 4148,
+      "text": "问题和文件都送到一个窗口"
+    },
+    {
+      "start": 4148,
+      "end": 4149,
+      "text": null
+    },
+    {
+      "start": 4149,
+      "end": 4202,
+      "text": "你有空再统一回复"
+    },
+    {
+      "start": 4202,
+      "end": 4203,
+      "text": null
+    },
+    {
+      "start": 4203,
+      "end": 4242,
+      "text": "第八名Humanizer"
+    },
+    {
+      "start": 4242,
+      "end": 4303,
+      "text": "一周涨了两千九总星七万"
+    },
+    {
+      "start": 4303,
+      "end": 4304,
+      "text": null
+    },
+    {
+      "start": 4304,
+      "end": 4357,
+      "text": "专门去掉文章里的AI味"
+    },
+    {
+      "start": 4357,
+      "end": 4358,
+      "text": null
+    },
+    {
+      "start": 4358,
+      "end": 4397,
+      "text": "它照着维基百科编辑"
+    },
+    {
+      "start": 4397,
+      "end": 4398,
+      "text": null
+    },
+    {
+      "start": 4398,
+      "end": 4437,
+      "text": "抓AI文章的那份指南"
+    },
+    {
+      "start": 4437,
+      "end": 4438,
+      "text": null
+    },
+    {
+      "start": 4438,
+      "end": 4489,
+      "text": "一共查二十六种AI腔"
+    },
+    {
+      "start": 4489,
+      "end": 4490,
+      "text": null
+    },
+    {
+      "start": 4490,
+      "end": 4533,
+      "text": "比如这不只是一个"
+    },
+    {
+      "start": 4533,
+      "end": 4534,
+      "text": null
+    },
+    {
+      "start": 4534,
+      "end": 4576,
+      "text": "功能而是一场变革"
+    },
+    {
+      "start": 4576,
+      "end": 4578,
+      "text": null
+    },
+    {
+      "start": 4578,
+      "end": 4606,
+      "text": "盲测十六次"
+    },
+    {
+      "start": 4606,
+      "end": 4607,
+      "text": null
+    },
+    {
+      "start": 4607,
+      "end": 4687,
+      "text": "评委十六次都选了它改过的版本"
+    },
+    {
+      "start": 4687,
+      "end": 4688,
+      "text": null
+    },
+    {
+      "start": 4688,
+      "end": 4756,
+      "text": "第九名ffmpeg-skill"
+    },
+    {
+      "start": 4756,
+      "end": 4757,
+      "text": null
+    },
+    {
+      "start": 4757,
+      "end": 4797,
+      "text": "一周涨了两千七"
+    },
+    {
+      "start": 4797,
+      "end": 4798,
+      "text": null
+    },
+    {
+      "start": 4798,
+      "end": 4834,
+      "text": "等于给你的编程"
+    },
+    {
+      "start": 4834,
+      "end": 4835,
+      "text": null
+    },
+    {
+      "start": 4835,
+      "end": 4876,
+      "text": "AI配了一个剪辑师"
+    },
+    {
+      "start": 4876,
+      "end": 4878,
+      "text": null
+    },
+    {
+      "start": 4878,
+      "end": 4939,
+      "text": "加字幕、改竖屏、剪静音"
+    },
+    {
+      "start": 4939,
+      "end": 4940,
+      "text": null
+    },
+    {
+      "start": 4940,
+      "end": 4990,
+      "text": "调音量四十二个工具"
+    },
+    {
+      "start": 4990,
+      "end": 4991,
+      "text": null
+    },
+    {
+      "start": 4991,
+      "end": 5053,
+      "text": "全在你自己电脑上跑不用上传"
+    },
+    {
+      "start": 5053,
+      "end": 5086,
+      "text": "不用API Key"
+    },
+    {
+      "start": 5086,
+      "end": 5088,
+      "text": null
+    },
+    {
+      "start": 5088,
+      "end": 5133,
+      "text": "剪完它还会自己检查"
+    },
+    {
+      "start": 5133,
+      "end": 5134,
+      "text": null
+    },
+    {
+      "start": 5134,
+      "end": 5187,
+      "text": "成品的时长、画面和声音"
+    },
+    {
+      "start": 5187,
+      "end": 5188,
+      "text": null
+    },
+    {
+      "start": 5188,
+      "end": 5258,
+      "text": "确认没问题才告诉你做完了"
+    },
+    {
+      "start": 5258,
+      "end": 5259,
+      "text": null
+    },
+    {
+      "start": 5259,
+      "end": 5311,
+      "text": "第十名是OpenAI官方的"
+    },
+    {
+      "start": 5311,
+      "end": 5312,
+      "text": null
+    },
+    {
+      "start": 5312,
+      "end": 5345,
+      "text": "Codex Security"
+    },
+    {
+      "start": 5345,
+      "end": 5346,
+      "text": null
+    },
+    {
+      "start": 5346,
+      "end": 5387,
+      "text": "一周涨了两千五"
+    },
+    {
+      "start": 5387,
+      "end": 5388,
+      "text": null
+    },
+    {
+      "start": 5388,
+      "end": 5429,
+      "text": "在Codex里说一句"
+    },
+    {
+      "start": 5429,
+      "end": 5485,
+      "text": "帮我扫一遍这个项目的安全问题"
+    },
+    {
+      "start": 5485,
+      "end": 5530,
+      "text": "它就会找漏洞、逐个"
+    },
+    {
+      "start": 5530,
+      "end": 5574,
+      "text": "验证、直接生成补丁"
+    },
+    {
+      "start": 5574,
+      "end": 5620,
+      "text": "再确认补丁真的修好了"
+    },
+    {
+      "start": 5620,
+      "end": 5676,
+      "text": "也能放进GitHub的自动流程里"
+    },
+    {
+      "start": 5676,
+      "end": 5745,
+      "text": "每次改代码都自动扫一遍"
+    },
+    {
+      "start": 5745,
+      "end": 5808,
+      "text": "十个项目Google一口气上了两个"
+    },
+    {
+      "start": 5808,
+      "end": 5809,
+      "text": null
+    },
+    {
+      "start": 5809,
+      "end": 5868,
+      "text": "阿里和OpenAI都在帮你查代码"
+    },
+    {
+      "start": 5868,
+      "end": 5869,
+      "text": null
+    },
+    {
+      "start": 5869,
+      "end": 5938,
+      "text": "剩下的管办公、管记账、管技能"
+    },
+    {
+      "start": 5938,
+      "end": 5939,
+      "text": null
+    },
+    {
+      "start": 5939,
+      "end": 6017,
+      "text": "管批注、管去AI味、管剪视频"
+    },
+    {
+      "start": 6017,
+      "end": 6049,
+      "text": "你最想先试哪一个"
+    },
+    {
+      "start": 6049,
+      "end": 6050,
+      "text": null
+    },
+    {
+      "start": 6050,
+      "end": 6092,
+      "text": "评论区告诉我"
+    },
+    {
+      "start": 6092,
+      "end": 6094,
+      "text": null
+    },
+    {
+      "start": 6094,
+      "end": 6117,
+      "text": "本期视频由"
+    },
+    {
+      "start": 6117,
+      "end": 6118,
+      "text": null
+    },
+    {
+      "start": 6118,
+      "end": 6176,
+      "text": "FredTalk Skill全自动剪辑输出"
+    },
+    {
+      "start": 6176,
+      "end": 6177,
+      "text": null
+    },
+    {
+      "start": 6177,
+      "end": 6224,
+      "text": "有兴趣的话评论区扣Fred"
+    },
+    {
+      "start": 6224,
+      "end": 6313,
+      "text": null
+    }
+  ],
+  "whitePageWindows": [
+    {
+      "start": 375,
+      "end": 532,
+      "mode": "none"
+    },
+    {
+      "start": 565,
+      "end": 659,
+      "mode": "none"
+    },
+    {
+      "start": 790,
+      "end": 909,
+      "mode": "none"
+    },
+    {
+      "start": 1017,
+      "end": 1113,
+      "mode": "none"
+    },
+    {
+      "start": 1564,
+      "end": 1769,
+      "mode": "none"
+    },
+    {
+      "start": 1770,
+      "end": 1997,
+      "mode": "none"
+    },
+    {
+      "start": 2408,
+      "end": 2507,
+      "mode": "none"
+    },
+    {
+      "start": 2755,
+      "end": 2890,
+      "mode": "none"
+    },
+    {
+      "start": 3310,
+      "end": 3490,
+      "mode": "none"
+    },
+    {
+      "start": 3490,
+      "end": 3588,
+      "mode": "none"
+    },
+    {
+      "start": 4008,
+      "end": 4094,
+      "mode": "none"
+    },
+    {
+      "start": 4358,
+      "end": 4489,
+      "mode": "none"
+    },
+    {
+      "start": 4490,
+      "end": 4576,
+      "mode": "none"
+    },
+    {
+      "start": 5480,
+      "end": 5620,
+      "mode": "none"
+    },
+    {
+      "start": 5620,
+      "end": 5676,
+      "mode": "none"
+    }
+  ],
+  "events": [
+    {
+      "type": "flash-card",
+      "start": 0,
+      "end": 6,
+      "rank": 10
+    },
+    {
+      "type": "flash-card",
+      "start": 6,
+      "end": 12,
+      "rank": 9
+    },
+    {
+      "type": "flash-card",
+      "start": 12,
+      "end": 19,
+      "rank": 8
+    },
+    {
+      "type": "flash-card",
+      "start": 19,
+      "end": 24,
+      "rank": 7
+    },
+    {
+      "type": "flash-card",
+      "start": 24,
+      "end": 30,
+      "rank": 6
+    },
+    {
+      "type": "flash-card",
+      "start": 30,
+      "end": 37,
+      "rank": 5
+    },
+    {
+      "type": "flash-card",
+      "start": 37,
+      "end": 43,
+      "rank": 4
+    },
+    {
+      "type": "flash-card",
+      "start": 43,
+      "end": 48,
+      "rank": 3
+    },
+    {
+      "type": "flash-card",
+      "start": 48,
+      "end": 54,
+      "rank": 2
+    },
+    {
+      "type": "flash-card",
+      "start": 54,
+      "end": 60,
+      "rank": 1
+    },
+    {
+      "type": "chapter-corner",
+      "start": 375,
+      "end": 528,
+      "chapter": "c1",
+      "fade": 5
+    },
+    {
+      "type": "chapter-corner",
+      "start": 528,
+      "end": 659,
+      "chapter": "c1",
+      "fade": 0
+    },
+    {
+      "type": "chapter-corner",
+      "start": 660,
+      "end": 789,
+      "chapter": "c1",
+      "fade": 5
+    },
+    {
+      "type": "chapter-corner",
+      "start": 790,
+      "end": 909,
+      "chapter": "c1",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 1017,
+      "end": 1113,
+      "chapter": "c2",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 1114,
+      "end": 1214,
+      "chapter": "c2",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 1215,
+      "end": 1421,
+      "chapter": "c2",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 1564,
+      "end": 1769,
+      "chapter": "c3",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 1770,
+      "end": 1997,
+      "chapter": "c3",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 2158,
+      "end": 2260,
+      "chapter": "c4",
+      "fade": 5
+    },
+    {
+      "type": "chapter-corner",
+      "start": 2261,
+      "end": 2407,
+      "chapter": "c4",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 2408,
+      "end": 2507,
+      "chapter": "c4",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 2508,
+      "end": 2614,
+      "chapter": "c4",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 2755,
+      "end": 2890,
+      "chapter": "c5",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 2891,
+      "end": 2944,
+      "chapter": "c5",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 2945,
+      "end": 3024,
+      "chapter": "c5",
+      "fade": 3
+    },
+    {
+      "type": "chapter-corner",
+      "start": 3025,
+      "end": 3126,
+      "chapter": "c5",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 3310,
+      "end": 3490,
+      "chapter": "c6",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 3491,
+      "end": 3586,
+      "chapter": "c6",
+      "fade": 6
+    },
+    {
+      "type": "chapter-corner",
+      "start": 3586,
+      "end": 3668,
+      "chapter": "c6",
+      "fade": 3
+    },
+    {
+      "type": "chapter-corner",
+      "start": 3746,
+      "end": 4202,
+      "chapter": "c7",
+      "fade": 5
+    },
+    {
+      "type": "chapter-corner",
+      "start": 4358,
+      "end": 4576,
+      "chapter": "c8",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 4577,
+      "end": 4687,
+      "chapter": "c8",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 4877,
+      "end": 4991,
+      "chapter": "c9",
+      "fade": 5
+    },
+    {
+      "type": "chapter-corner",
+      "start": 4991,
+      "end": 5086,
+      "chapter": "c9",
+      "fade": 0
+    },
+    {
+      "type": "chapter-corner",
+      "start": 5087,
+      "end": 5258,
+      "chapter": "c9",
+      "fade": 5
+    },
+    {
+      "type": "chapter-corner",
+      "start": 5388,
+      "end": 5480,
+      "chapter": "c10",
+      "fade": 5
+    },
+    {
+      "type": "chapter-corner",
+      "start": 5480,
+      "end": 5620,
+      "chapter": "c10",
+      "fade": 0
+    },
+    {
+      "type": "chapter-corner",
+      "start": 5621,
+      "end": 5676,
+      "chapter": "c10",
+      "fade": 4
+    },
+    {
+      "type": "chapter-corner",
+      "start": 5676,
+      "end": 5745,
+      "chapter": "c10",
+      "fade": 0
+    },
+    {
+      "type": "transition",
+      "start": 54,
+      "end": 84,
+      "note": "flash-01 becomes lead card; others stagger in"
+    },
+    {
+      "type": "transition",
+      "start": 253,
+      "end": 269,
+      "note": "c1 lead card and background hold through hero entry"
+    },
+    {
+      "type": "transition",
+      "start": 909,
+      "end": 925,
+      "note": "c2 source wall and landed hero overlap"
+    },
+    {
+      "type": "transition",
+      "start": 1421,
+      "end": 1437,
+      "note": "c3 card scales into hero"
+    },
+    {
+      "type": "transition",
+      "start": 1997,
+      "end": 2013,
+      "note": "c4 card scales into hero"
+    },
+    {
+      "type": "transition",
+      "start": 2614,
+      "end": 2632,
+      "note": "c5 card scales into hero"
+    },
+    {
+      "type": "transition",
+      "start": 3126,
+      "end": 3142,
+      "note": "c6 card travels while hero underlay enters"
+    },
+    {
+      "type": "transition",
+      "start": 3668,
+      "end": 3691,
+      "note": "c7 flower card and pink soft focus"
+    },
+    {
+      "type": "transition",
+      "start": 4202,
+      "end": 4225,
+      "note": "c8 card joins warm gray hero"
+    },
+    {
+      "type": "transition",
+      "start": 4687,
+      "end": 4710,
+      "note": "c9 wall moves into indigo hero"
+    },
+    {
+      "type": "transition",
+      "start": 5258,
+      "end": 5281,
+      "note": "c10 wall moves into gray hero"
+    },
+    {
+      "type": "transition",
+      "start": 5745,
+      "end": 5756,
+      "note": "recap wall comes back on the same topology"
+    },
+    {
+      "type": "transition",
+      "start": 6017,
+      "end": 6058,
+      "note": "poll items replace wall with condensed labels"
+    },
+    {
+      "type": "transition",
+      "start": 6092,
+      "end": 6313,
+      "note": "native editorial comment CTA"
+    },
+    {
+      "frame": 3156,
+      "type": "verified-seam",
+      "note": "Chrome hero retained; counter +1,344 → +1,633; no cut at old seat boundary."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "bottom-step-rail",
+  "status": "needs_verification",
+  "duration_seconds": 3.0,
+  "source": {
+    "video": "/Users/sgant/Desktop/录屏2026-10-22 12.48.12.mov",
+    "start_seconds": 24.0,
+    "end_seconds": 27.0
+  },
+  "reference": "reference/index.json",
+  "name": "底部四步玻璃流程轨",
+  "entry": "src/BottomStepRail.tsx",
+  "export_name": "BottomStepRailFrame",
+  "params": "params.default.json",
+  "controls": "controls.json",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "transparent": true
+  },
+  "dependencies": {
+    "react": "19.2.7"
+  },
+  "assets": [],
+  "verification": "verification.json",
+  "notes": "源码和参考已准备；浏览器视觉对照、参数视觉验证、透明视频尚待统一QA。"
+}

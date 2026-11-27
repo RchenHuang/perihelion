@@ -1,0 +1,416 @@
+[
+  {
+    "key": "kicker",
+    "label": "章节英文眉题",
+    "type": "text"
+  },
+  {
+    "key": "header",
+    "label": "章节中文说明",
+    "type": "text"
+  },
+  {
+    "key": "leftTitle",
+    "label": "左侧标题",
+    "type": "text"
+  },
+  {
+    "key": "rightTitle",
+    "label": "右侧标题",
+    "type": "text"
+  },
+  {
+    "key": "leftRows",
+    "label": "左侧条目",
+    "type": "textarea",
+    "rows": 3,
+    "help": "每行一条：短标签|说明，最多三条；可按本期内容增减。"
+  },
+  {
+    "key": "rightRows",
+    "label": "右侧条目",
+    "type": "textarea",
+    "rows": 3,
+    "help": "每行一条：短标签|说明，最多三条；可按本期内容增减。"
+  },
+  {
+    "key": "leftIcon",
+    "label": "左侧图标",
+    "type": "select",
+    "options": [
+      {
+        "label": "自动匹配文案",
+        "value": "auto"
+      },
+      {
+        "label": "cat",
+        "value": "cat"
+      },
+      {
+        "label": "waveform",
+        "value": "waveform"
+      },
+      {
+        "label": "camera",
+        "value": "camera"
+      },
+      {
+        "label": "image",
+        "value": "image"
+      },
+      {
+        "label": "search",
+        "value": "search"
+      },
+      {
+        "label": "code",
+        "value": "code"
+      },
+      {
+        "label": "document",
+        "value": "document"
+      },
+      {
+        "label": "chart",
+        "value": "chart"
+      },
+      {
+        "label": "database",
+        "value": "database"
+      },
+      {
+        "label": "link",
+        "value": "link"
+      },
+      {
+        "label": "sparkles",
+        "value": "sparkles"
+      },
+      {
+        "label": "question",
+        "value": "question"
+      },
+      {
+        "label": "coins",
+        "value": "coins"
+      },
+      {
+        "label": "scale",
+        "value": "scale"
+      },
+      {
+        "label": "target",
+        "value": "target"
+      },
+      {
+        "label": "check",
+        "value": "check"
+      },
+      {
+        "label": "zap",
+        "value": "zap"
+      },
+      {
+        "label": "shield",
+        "value": "shield"
+      },
+      {
+        "label": "globe",
+        "value": "globe"
+      },
+      {
+        "label": "layers",
+        "value": "layers"
+      },
+      {
+        "label": "box",
+        "value": "box"
+      },
+      {
+        "label": "settings",
+        "value": "settings"
+      },
+      {
+        "label": "brain",
+        "value": "brain"
+      }
+    ]
+  },
+  {
+    "key": "leftIconSrc",
+    "label": "左侧自选图标",
+    "type": "text",
+    "help": "可上传图标覆盖内置图形；留空时根据图标名称绘制，auto会按该列标题自动匹配。"
+  },
+  {
+    "key": "rightIcon",
+    "label": "右侧图标",
+    "type": "select",
+    "options": [
+      {
+        "label": "自动匹配文案",
+        "value": "auto"
+      },
+      {
+        "label": "cat",
+        "value": "cat"
+      },
+      {
+        "label": "waveform",
+        "value": "waveform"
+      },
+      {
+        "label": "camera",
+        "value": "camera"
+      },
+      {
+        "label": "image",
+        "value": "image"
+      },
+      {
+        "label": "search",
+        "value": "search"
+      },
+      {
+        "label": "code",
+        "value": "code"
+      },
+      {
+        "label": "document",
+        "value": "document"
+      },
+      {
+        "label": "chart",
+        "value": "chart"
+      },
+      {
+        "label": "database",
+        "value": "database"
+      },
+      {
+        "label": "link",
+        "value": "link"
+      },
+      {
+        "label": "sparkles",
+        "value": "sparkles"
+      },
+      {
+        "label": "question",
+        "value": "question"
+      },
+      {
+        "label": "coins",
+        "value": "coins"
+      },
+      {
+        "label": "scale",
+        "value": "scale"
+      },
+      {
+        "label": "target",
+        "value": "target"
+      },
+      {
+        "label": "check",
+        "value": "check"
+      },
+      {
+        "label": "zap",
+        "value": "zap"
+      },
+      {
+        "label": "shield",
+        "value": "shield"
+      },
+      {
+        "label": "globe",
+        "value": "globe"
+      },
+      {
+        "label": "layers",
+        "value": "layers"
+      },
+      {
+        "label": "box",
+        "value": "box"
+      },
+      {
+        "label": "settings",
+        "value": "settings"
+      },
+      {
+        "label": "brain",
+        "value": "brain"
+      }
+    ]
+  },
+  {
+    "key": "rightIconSrc",
+    "label": "右侧自选图标",
+    "type": "text",
+    "help": "可上传图标覆盖内置图形；留空时根据图标名称绘制，auto会按该列标题自动匹配。"
+  },
+  {
+    "key": "leftTimes",
+    "label": "左侧每条出现秒",
+    "type": "text"
+  },
+  {
+    "key": "rightTimes",
+    "label": "右侧每条出现秒",
+    "type": "text"
+  },
+  {
+    "key": "leftAt",
+    "label": "左列标题出现",
+    "type": "range",
+    "min": 0,
+    "max": 30,
+    "step": 0.01,
+    "unit": "s"
+  },
+  {
+    "key": "rightAt",
+    "label": "右列标题出现",
+    "type": "range",
+    "min": 0,
+    "max": 30,
+    "step": 0.01,
+    "unit": "s"
+  },
+  {
+    "key": "enterDuration",
+    "label": "入场时长",
+    "type": "range",
+    "min": 0.05,
+    "max": 2,
+    "step": 0.01,
+    "unit": "s"
+  },
+  {
+    "key": "showHeader",
+    "label": "显示章节眉题",
+    "type": "toggle"
+  },
+  {
+    "key": "accent",
+    "label": "右列与眉题强调色",
+    "type": "color"
+  },
+  {
+    "key": "textColor",
+    "label": "左列与标题文字",
+    "type": "color"
+  },
+  {
+    "key": "mutedColor",
+    "label": "条目短标签颜色",
+    "type": "color"
+  },
+  {
+    "key": "panelColor",
+    "label": "半透明面板颜色",
+    "type": "color"
+  },
+  {
+    "key": "borderColor",
+    "label": "左列面板边框",
+    "type": "color"
+  },
+  {
+    "key": "panelOpacity",
+    "label": "面板透明度",
+    "type": "range",
+    "min": 0,
+    "max": 1,
+    "step": 0.05
+  },
+  {
+    "key": "width",
+    "label": "整组宽度",
+    "type": "range",
+    "min": 360,
+    "max": 1400,
+    "step": 10
+  },
+  {
+    "key": "columnGap",
+    "label": "两列间距",
+    "type": "range",
+    "min": 10,
+    "max": 150,
+    "step": 2
+  },
+  {
+    "key": "rowHeight",
+    "label": "条目高度",
+    "type": "range",
+    "min": 40,
+    "max": 110,
+    "step": 2
+  },
+  {
+    "key": "rowGap",
+    "label": "条目间距",
+    "type": "range",
+    "min": 4,
+    "max": 40,
+    "step": 1
+  },
+  {
+    "key": "titleSize",
+    "label": "列标题字号",
+    "type": "range",
+    "min": 18,
+    "max": 70,
+    "step": 1
+  },
+  {
+    "key": "bodySize",
+    "label": "条目字号",
+    "type": "range",
+    "min": 16,
+    "max": 56,
+    "step": 1
+  },
+  {
+    "key": "position",
+    "label": "落位",
+    "type": "select",
+    "options": [
+      {
+        "label": "参考左侧",
+        "value": "reference"
+      },
+      {
+        "label": "画布居中",
+        "value": "center"
+      }
+    ]
+  },
+  {
+    "key": "offsetX",
+    "label": "水平偏移",
+    "type": "range",
+    "min": -960,
+    "max": 960,
+    "step": 1
+  },
+  {
+    "key": "offsetY",
+    "label": "垂直偏移",
+    "type": "range",
+    "min": -540,
+    "max": 540,
+    "step": 1
+  },
+  {
+    "key": "scale",
+    "label": "整体大小",
+    "type": "range",
+    "min": 0.25,
+    "max": 3,
+    "step": 0.05
+  }
+]

@@ -1,0 +1,17 @@
+import {imagePopFocusDef} from './image-pop-focus.effect';
+export {imagePopFocusDef};
+import {timelineCardDealDef} from './timeline-card-deal.effect';
+export {timelineCardDealDef};
+import {badgeRiseDef} from './badge-rise.effect';
+export {badgeRiseDef};
+import {pipCameraDef} from './pip-camera.effect';
+export {pipCameraDef};
+import {bottomStepRailDef} from './bottom-step-rail.effect';
+export {bottomStepRailDef};
+import {terminalAgendaDef} from './terminal-agenda.effect';
+export {terminalAgendaDef};
+import {terminalCheckLinesDef} from './terminal-check-lines.effect';
+export {terminalCheckLinesDef};
+import {costCompareBarsDef} from './cost-compare-bars.effect';
+export {costCompareBarsDef};
+export const recordingPackEffects=[imagePopFocusDef,timelineCardDealDef,badgeRiseDef,pipCameraDef,bottomStepRailDef,terminalAgendaDef,terminalCheckLinesDef,costCompareBarsDef];

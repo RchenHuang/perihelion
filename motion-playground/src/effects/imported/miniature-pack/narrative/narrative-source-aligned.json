@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "theme": "dark",
+  "duration": 266.680958,
+  "cards": [
+    {
+      "id": "card-1",
+      "kind": "miniature-story-cards",
+      "start": 104,
+      "end": 111.8,
+      "params": {
+        "cards": "开始|BEGIN|夜里·流水线停了/缺一枚齿轮|0,.25|gear|0|7.1|650|620||0|1\n转折|TURN|广场捡到齿轮/一路推回大楼/戴上工作帽·装好|3,3.8,4.5|none|0|7.18|950|510||0|1\n结束|END|窗户一格一格亮起来|6.1|grid|0|7.26|1320|440||0|1",
+        "x": 140,
+        "y": 410,
+        "width": 1640,
+        "cardHeight": 240,
+        "gap": 30,
+        "columns": 3,
+        "exitAt": 7.1,
+        "exitDuration": 0.55,
+        "sourceScale": 0.04,
+        "gridCells": 9,
+        "gridDuration": 0.65,
+        "duration": 7.8
+      }
+    },
+    {
+      "id": "card-2",
+      "kind": "miniature-metric-cards",
+      "start": 112.7,
+      "end": 125.8,
+      "params": {
+        "cards": "分镜表|table|1|张|景别·运镜·音效·时长|0|1.6|1.6|1300|450||0|1\n新道具|box|3|张|黄铜齿轮·小工作帽·流水线|.09|2.7|2.7|1300|450||0|1\n关键帧|image|8|张|每镜第一张画面|.18|5.3|5.3|1300|450||0|1\n提示词|file|8|条|图生视频·带世界规则|.27|7.4|7.4|1300|450||0|1",
+        "x": 140,
+        "y": 400,
+        "width": 1640,
+        "cardHeight": 280,
+        "gap": 30,
+        "columns": 4,
+        "sourceScale": 0.04,
+        "flyDuration": 0.65,
+        "spreadAt": 0.7,
+        "spreadDuration": 0.6,
+        "focusEvents": "12.1|3",
+        "dimOthersAt": 12.1,
+        "dimOpacity": 0.35,
+        "duration": 13.1
+      }
+    },
+    {
+      "id": "card-3",
+      "kind": "miniature-detail-board",
+      "start": 112.7,
+      "end": 125.8,
+      "params": {
+        "title": "新道具·3张设定图",
+        "badge": "2",
+        "eyebrow": "PROPS / SHORT DRAMA",
+        "items": "/motion-imports/miniature-pack/narrative/reference-gear.png|道具1·黄铜齿轮|9.4|0|1\n/motion-imports/miniature-pack/narrative/reference-cap.png|道具2·小工作帽|10.1|0|1\n/motion-imports/miniature-pack/narrative/reference-scene.png|道具3·停摆流水线|10.8|0|1",
+        "openAt": 8.8,
+        "openDuration": 0.65,
+        "closeAt": 11.8,
+        "closeDuration": 0.65,
+        "anchorCount": 4,
+        "anchorIndex": 2,
+        "anchorLayoutX": 140,
+        "anchorLayoutY": 400,
+        "anchorLayoutWidth": 1640,
+        "anchorCardHeight": 280,
+        "anchorGap": 30,
+        "anchorColumns": 4,
+        "showHandoff": true,
+        "handoffIndex": 3,
+        "handoffHold": 0.8,
+        "sourceWidth": 380,
+        "sourceHeight": 110,
+        "x": 130,
+        "y": 345,
+        "width": 1660,
+        "height": 430,
+        "itemColumns": 3,
+        "dimOpacity": 0.45,
+        "duration": 13.1
+      }
+    }
+  ]
+}

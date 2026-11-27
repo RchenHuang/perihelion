@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="540" viewBox="0 0 440 540">
+  <defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9af4e8"/><stop offset="1" stop-color="#41c9d5"/></linearGradient></defs>
+  <rect x="0" y="0" width="440" height="540" rx="18" fill="#ffffff"/>
+  <rect width="440" height="7" rx="3" fill="#62e6f3"/>
+  <circle cx="83" cy="104" r="43" fill="url(#a)"/>
+  <path d="M64 113q19-22 38 0" fill="none" stroke="#298890" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="70" cy="96" r="4" fill="#298890"/><circle cx="97" cy="96" r="4" fill="#298890"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="40" y="187" font-family="Menlo, monospace" font-size="13" font-weight="700" fill="#65b9b7" letter-spacing="3">PROFILE / DEMO</text>
+    <text x="40" y="237" font-size="34" font-weight="800" fill="#202127">资料卡</text>
+    <text x="40" y="275" font-size="17" fill="#91969a">前景内容 · 独立清晰</text>
+    <rect x="40" y="320" width="360" height="107" rx="12" fill="#f3f5f2"/>
+    <text x="61" y="358" font-size="17" fill="#60666a">可更换整张图片或录屏。</text>
+    <text x="61" y="390" font-size="17" fill="#60666a">入场、聚焦、退场都能调整。</text>
+    <text x="40" y="489" font-size="14" fill="#a0a4a9">通用示意 · 请替换素材</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "countdown": {
+    "kind": "editorial-countdown",
+    "params": {"seconds": 60, "countdownRate": 30, "warningSeconds": 3, "holdAtZero": true, "centerX": 1640, "centerY": 160, "duration": 2.8}
+  },
+  "upgrade": {
+    "kind": "editorial-title",
+    "params": {"layout": "compact", "eyebrow": "UPGRADE TO", "line1": "投研机构", "line2": "", "metaAccent": "EP.02", "footnote": "/ SYSTEM UPGRADE", "showRule": false, "x": 1420, "y": 340, "width": 440, "titleSize": 34, "textColor": "#9d79f2", "eyebrowColor": "#d6d7dc", "eyebrowSize": 24, "eyebrowTracking": 4, "eyebrowGap": 12, "titleTracking": 2, "footnoteSize": 16, "footnoteTracking": 3, "footnoteGap": 16}
+  },
+  "notHappy": {
+    "kind": "editorial-title",
+    "params": {"layout": "statement", "eyebrow": "BUT / NOT HAPPY", "line1": "我一点都", "line2": "高兴不起来", "metaAccent": "", "footnote": "PROBLEM / THE WHOLE STORY", "x": 1150, "y": 280, "width": 650, "eyebrowColor": "#62e6f3", "emphasisColor": "#62e6f3", "eyebrowSize": 23, "eyebrowGap": 28, "titleSize": 82, "emphasisSize": 82, "ruleGap": 24}
+  },
+  "nextMove": {
+    "kind": "editorial-title",
+    "params": {"layout": "statement", "eyebrow": "THIS EPISODE / NEXT MOVE", "line1": "做一件", "line2": "更重要的事", "metaAccent": "", "footnote": "", "x": 1100, "y": 280, "width": 680, "eyebrowColor": "#9d79f2", "emphasisColor": "#9d79f2", "eyebrowSize": 23, "eyebrowGap": 28, "titleSize": 82, "emphasisSize": 82, "ruleGap": 24}
+  }
+}

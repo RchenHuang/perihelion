@@ -1,0 +1,7 @@
+.evidence-card { font-family: var(--ec-font, 'Microsoft YaHei', sans-serif); }
+.evidence-card .ec-panel { fill: var(--ec-panel); fill-opacity: var(--ec-opacity); stroke-width: 2.8px; }
+.evidence-card .ec-shadow { fill: #030308; fill-opacity: 0.42; filter: blur(6px); }
+.evidence-card .ec-dot { fill: var(--ec-accent); filter: drop-shadow(0 0 3px var(--ec-accent)); }
+.evidence-card .ec-title { fill: var(--ec-text); font-size: calc(26px * var(--ec-font-scale)); font-weight: 800; }
+.evidence-card .ec-subtitle { fill: var(--ec-text); font-size: calc(21px * var(--ec-font-scale)); font-weight: 600; }
+.evidence-card .ec-source { fill: #b7a4be; font-size: calc(13px * var(--ec-font-scale)); font-weight: 700; letter-spacing: 2px; }

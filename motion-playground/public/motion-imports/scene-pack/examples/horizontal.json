@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "duration": 12,
+  "theme": "dark",
+  "fps": 30,
+  "cards": [
+    {
+      "id": "scene",
+      "kind": "adaptive-scene",
+      "start": 0,
+      "end": 12,
+      "params": {
+        "layout": "horizontal",
+        "cameraMode": "script",
+        "nodes": "source|paper|资料|本期提供的资料。|document||0|输入\nai|icon|AI|整理资料|sparkles||0|处理\nresult|paper|报告|整理后的报告。|document||0|输出",
+        "edges": "source|ai|整理|5.2\nai|result|生成|5.2",
+        "shots": "0|overview|all|0.8\n0.8|focus|result|0.8\n5.2|unfold|all|0.8",
+        "duration": 12,
+        "nodeGap": 100,
+        "enterDuration": 0.5,
+        "shotDuration": 0.8,
+        "minReadableZoom": 0.65,
+        "fontFamily": "PingFang SC",
+        "fontSize": 28,
+        "panelColor": "#242428",
+        "textColor": "#f4f5f7",
+        "mutedColor": "#b1b4bc",
+        "paperColor": "#f4f3ed",
+        "paperTextColor": "#25272d",
+        "accentColor": "#50d3ee",
+        "highlightColor": "#f5d85b",
+        "localScale": 1,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    }
+  ]
+}

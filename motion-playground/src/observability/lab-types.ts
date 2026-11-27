@@ -1,0 +1,31 @@
+/** Immutable, local-only quality lab contracts shared by the server and workbench. */
+export type LabTaskType = 'writing' | 'motion' | 'review' | 'dispatch';
+export type LabArm = 'baseline' | 'memory' | 'reference' | 'combined';
+export type LabSplit = 'dev' | 'validation' | 'test';
+export type LabComponent = 'writing.prompt' | 'motion.prompt' | 'memory.retrieval' | 'memory.extraction' | 'workflow.review';
+export type LabStatus = 'queued' | 'running' | 'stopping' | 'stopped' | 'interrupted' | 'completed' | 'failed';
+export type LabJson = null | boolean | number | string | LabJson[] | { [key: string]: LabJson };
+export interface LabSnapshot { id: string; hash: string; capturedAt: string; data: LabJson }
+export interface LabRule { id: string; path: string; operator: 'equals' | 'contains' | 'exists' | 'min' | 'max' | 'lengthMin' | 'lengthMax'; expected?: LabJson; critical?: boolean; weight?: number }
+export interface LabRubric { id: string; description: string; weight?: number }
+export interface LabSample { id: string; name: string; taskType: LabTaskType; projectFamily: string; split: LabSplit; snapshot: LabSnapshot; rules: LabRule[]; rubrics: LabRubric[]; /** Kept outside executor and optimizer contexts. */ referenceAnswer?: LabJson; historicalOutput?: LabJson }
+export interface LabDataset { id: string; name: string; createdAt: string; hash: string; samples: LabSample[]; sourceReleaseId?: string; sourceModes?: ('production' | 'live' | 'replay' | 'fixture')[]; sourcePurpose?: 'regression' | 'optimization'; accessError?: string }
+export interface LabBudget { maxTrials: number; maxDurationMs: number; maxCostUsd?: number; maxTokens?: number }
+export interface LabCandidateConfig { component: LabComponent; instructions: string; parameters?: { [key: string]: LabJson } }
+export interface LabCandidate { id: string; createdAt: string; parentId?: string; optimizerId: string; round: number; configuration: LabCandidateConfig; hypothesis: string; failureEvidence: string[]; diff: string; status: 'proposed' | 'rejected' | 'accepted'; reason: string; devRunId?: string; validationRunId?: string; heldoutRunId?: string }
+export interface LabCost { durationMs: number; costUsd?: number; inputTokens?: number; outputTokens?: number; modelCalls?: number }
+export interface LabRuleResult { id: string; passed: boolean; critical: boolean; actual?: LabJson; expected?: LabJson; message: string; weight: number }
+export interface LabJudgeScore { rubricId: string; score: number; evidence: string; confidence?: number }
+export interface LabHumanRating { id: string; at: string; trialId: string; outputHash?: string; rubricId: string; score: number; evidence: string; reviewer?: string }
+export interface LabTrial { id: string; sampleId: string; arm: LabArm; repetition: number; status: 'pending' | 'running' | 'completed' | 'failed' | 'cancelled'; startedAt?: string; completedAt?: string; output?: LabJson; outputHash?: string; rules?: LabRuleResult[]; judge?: LabJudgeScore[]; judgeError?: string; judgeExecution?: { [key: string]: LabJson }; cost?: LabCost; attemptCosts?: LabCost[]; error?: string; execution?: { [key: string]: LabJson } }
+export interface LabSummary { completed: number; failed: number; criticalFailures: number; hardPassRate: number | null; qualityScore: number | null; durationMs: number; costUsd: number; tokens: number; judgeCoverage: number; costCoverage: number; tokenCoverage: number; humanRatings: number }
+export interface LabExperiment { id: string; name: string; createdAt: string; updatedAt: string; datasetId: string; datasetHash: string; snapshot: LabDataset; split: LabSplit; arms: LabArm[]; repetitions: number; mode: 'live' | 'replay'; candidateId?: string; status: LabStatus; budget: LabBudget; trials: LabTrial[]; summary: LabSummary; elapsedMs: number; error?: string; optimizerId?: string; externalJobId?: string; provenance?: import('./platform-runner-types.js').QualityGateMetadata; /** Every execution has an isolated directory; learning is disabled by contract. */ isolation: { namespace: string; learning: false }; ratings: LabHumanRating[] }
+export interface LabProposal { configuration: LabCandidateConfig; hypothesis: string; failureEvidence: string[]; cost?: Partial<LabCost> }
+export interface LabOptimizer { id: string; name: string; createdAt: string; updatedAt: string; datasetId: string; datasetHash: string; snapshot: LabDataset; component: LabComponent; status: LabStatus; budget: LabBudget; maxRounds: number; round: number; candidateIds: string[]; bestCandidateId?: string; initialCandidateId?: string; baselineDevRunId?: string; baselineValidationRunId?: string; baselineTestRunId?: string; heldoutRunId?: string; pendingCandidateId?: string; proposalCalls: number; proposalPending?: boolean; proposalCosts?: LabCost[]; elapsedMs: number; error?: string; history: { at: string; round: number; action: string; reason: string; candidateId?: string }[] }
+export interface LabActivation { at: string; component: LabComponent; candidateId?: string; previousCandidateId?: string; reason: string }
+export interface LabCalibration { ratings: number; paired: number; meanAbsoluteError: number | null; signedBias: number | null }
+export interface LabBlindItem { trialId: string; label: string; sampleId: string; output: LabJson }
+export interface LabState { datasets: LabDataset[]; experiments: LabExperiment[]; optimizers: LabOptimizer[]; candidates: LabCandidate[]; activations: LabActivation[]; active: Partial<Record<LabComponent, string>>; calibration: LabCalibration; capabilities: { execute: boolean; judge: boolean; propose: boolean; capture: boolean; supportedComponents: LabComponent[] }; notes: string[] }
+export interface LabCreateDataset { name: string; samples: Omit<LabSample, 'snapshot'>[] | (Omit<LabSample, 'snapshot'> & { snapshot: LabSnapshot })[] }
+export interface LabExperimentInput { datasetId: string; name?: string; split?: LabSplit; arms?: LabArm[]; repetitions?: number; mode?: 'live' | 'replay'; candidateId?: string; budget?: Partial<LabBudget>; externalJobId?: string }
+export interface LabOptimizeInput { datasetId: string; name?: string; component: LabComponent; maxRounds?: number; budget?: Partial<LabBudget>; parentCandidateId?: string }

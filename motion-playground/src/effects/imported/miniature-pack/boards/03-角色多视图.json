@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "theme": "dark",
+  "projectName": "角色多视图·素材分别替换",
+  "duration": 4,
+  "cards": [
+    {
+      "id": "card-角色多视图",
+      "kind": "miniature-paper-rail",
+      "start": 0,
+      "end": 4,
+      "params": {
+        "cards": "0|角色三视图|views|",
+        "nodes": "",
+        "viewItems": ".4|1|侧面||side\n1.1|1|正面||front\n1.8|1|背面||back",
+        "showTitles": false
+      }
+    }
+  ]
+}

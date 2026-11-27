@@ -1,0 +1,45 @@
+.ep-backdrop { position:fixed; inset:0; z-index:220; background:#0009; display:flex; padding:24px; }
+.ep-workspace { width:min(1380px,100%); max-height:100%; margin:auto; display:flex; flex-direction:column; background:var(--bg-panel,var(--bg,#17191d)); color:var(--ink,#e6e6e6); border:1px solid var(--hairline,#46484e); box-shadow:0 24px 100px #0008; outline:none; }
+.ep-head { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:24px 28px; border-bottom:1px solid var(--hairline,#46484e); }
+.ep-head span { font-size:11px; letter-spacing:.13em; color:var(--ink-muted,#999); }
+.ep-head h1 { font-size:26px; line-height:1.25; font-weight:600; margin:8px 0 0; }
+.ep-head>div:last-child { display:flex; gap:8px; }
+.ep-workspace button,.ep-workspace input,.ep-workspace select,.ep-workspace textarea { font:inherit; border:1px solid var(--hairline,#46484e); border-radius:3px; color:inherit; background:var(--bg-elev,#22252a); }
+.ep-workspace button { padding:9px 13px; cursor:pointer; font-size:12px; }
+.ep-workspace button:disabled { opacity:.45; cursor:default; }
+.ep-workspace :is(button,input,textarea,select):focus-visible { outline:2px solid var(--accent,#ef792b); outline-offset:2px; }
+.ep-workspace input:not([type=checkbox]),.ep-workspace select,.ep-workspace textarea { width:100%; padding:9px 10px; min-width:0; font-size:12px; }
+.ep-workspace textarea { resize:vertical; line-height:1.6; }
+.ep-workspace label { display:flex; flex-direction:column; gap:7px; font-size:11px; line-height:1.4; color:var(--ink-muted,#ccc); }
+.ep-body { display:grid; grid-template-columns:340px minmax(0,1fr); min-height:0; overflow:hidden; }
+.ep-inputs { display:flex; flex-direction:column; gap:16px; padding:24px; border-right:1px solid var(--hairline,#46484e); overflow:auto; }
+.ep-plan { padding:24px 28px 40px; overflow:auto; min-width:0; }
+.ep-pair,.ep-params { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.ep-hint { font-size:11px; line-height:1.6; color:var(--ink-muted,#999); margin:0; }
+.ep-workspace summary { cursor:pointer; font-size:12px; padding:10px 0; }
+.ep-cues { max-height:250px; overflow:auto; }
+.ep-cues label { flex-direction:row; align-items:flex-start; padding:9px 0; border-top:1px solid var(--hairline,#46484e); }
+.ep-cues small { display:block; margin-bottom:5px; font-variant-numeric:tabular-nums; }
+.ep-generate { display:flex; flex-direction:column; gap:8px; }
+.ep-workspace .ep-primary { background:var(--accent,#ef792b); color:var(--on-accent,#161616); border-color:transparent; font-weight:600; }
+.ep-plan-title { display:flex; justify-content:space-between; gap:12px; align-items:center; margin-bottom:24px; }
+.ep-plan-title h2 { font-size:15px; margin:0; font-weight:500; }
+.ep-empty { padding:64px 8px; max-width:520px; line-height:1.8; }
+.ep-empty b { font-size:20px; font-weight:500; }
+.ep-empty p { font-size:13px; color:var(--ink-muted,#999); }
+.ep-segment { padding:20px 0 24px; border-top:1px solid var(--hairline,#46484e); }
+.ep-segment-top { display:flex; gap:14px; align-items:center; font-size:11px; color:var(--ink-muted,#999); }
+.ep-workspace .ep-check { flex-direction:row; align-items:center; gap:7px; }
+.ep-check b { font-variant-numeric:tabular-nums; color:var(--accent,#ef792b); }
+.ep-workspace .ep-time { border:0; background:transparent; padding:0; color:inherit; font-variant-numeric:tabular-nums; }
+.ep-speech { font-size:17px; line-height:1.75; margin:14px 0; }
+.ep-selection { display:grid; gap:8px; }
+.ep-selection small { font-size:11px; line-height:1.6; color:var(--ink-muted,#999); }
+.ep-timing { padding:9px 12px; border-left:2px solid var(--accent,#ef792b); background:#ef792b10; font-size:12px; line-height:1.5; }
+.ep-params { margin-bottom:12px; }
+.ep-feedback { margin-top:12px; }
+.ep-footer { display:flex; justify-content:space-between; align-items:center; gap:24px; padding:15px 28px; border-top:1px solid var(--hairline,#46484e); }
+.ep-footer p { margin:0; font-size:12px; line-height:1.6; }
+.ep-footer>button { flex-shrink:0; }
+.ep-error { color:#ee8e79; }
+@media(max-width:820px) { .ep-backdrop { padding:8px; } .ep-head { padding:16px; } .ep-head h1 { font-size:20px; } .ep-body { grid-template-columns:1fr; overflow:auto; } .ep-inputs,.ep-plan { overflow:visible; } .ep-inputs { border-right:0; border-bottom:1px solid var(--hairline,#46484e); } .ep-footer { padding:12px 16px; gap:12px; } }

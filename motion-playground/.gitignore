@@ -1,0 +1,50 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# 导出用的视频抽帧缓存
+public/_fxframes
+
+# 检查器个人阈值(公共默认在 lint-rules.default.json)
+lint-rules.local.json
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+public/_media
+
+# Local evaluation and tracing artifacts
+.observability/
+.observability-*/
+.memory-evals*/
+.promptfoo/
+.env.observability.local
+tools/promptfoo/node_modules/
+
+public/person-cutouts/
+
+.cache/person-cutout-swift/
+
+# Local quality platform reports and optional visual test dependencies
+reports/
+.midscene/
+midscene_run/
+tools/visual-tests/node_modules/
